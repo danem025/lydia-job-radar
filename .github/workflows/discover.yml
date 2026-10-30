@@ -29,10 +29,15 @@ jobs:
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           BUDGET_USD: ${{ inputs.budget_usd }}
-        run: python3 scripts/discover.py ${{ inputs.mode }} 2>&1 | tee data/raw/discover.log
+        run: |
+          mkdir -p data/raw
+          python3 scripts/discover.py ${{ inputs.mode }} > data/raw/discover.log 2>&1 || echo "FAILED (exit $?)" >> data/raw/discover.log
+          tail -30 data/raw/discover.log
       - name: Build site data
+        if: always()
         run: python3 scripts/build_data.py
       - name: Commit
+        if: always()
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
