@@ -333,7 +333,7 @@ def locprobe():
         "D metro": ["Tel Aviv-Yafo", "Greater Tel Aviv Area"],
     }
     for name, locs in variants.items():
-        st, items = apify(ACTOR_COMPANIES, {"scraperMode": "short", "industryIds": [14], "locations": locs, "takePages": 1, "maxItems": 6})
+        st, items = apify(ACTOR_COMPANIES, {"scraperMode": "short", "searchQuery": "medical", "industryIds": [14, 17], "locations": locs, "takePages": 1, "maxItems": 6})
         total = ((items[0].get("_meta") or {}).get("pagination") or {}).get("totalElements") if items else None
         log(f"LOC {name}: total={total} sample={[get_loc(i) for i in items[:6]]}")
 
