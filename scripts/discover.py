@@ -250,21 +250,44 @@ def merge(existing, new, keyfn):
     return added
 
 
+HEALTH_IND = {"hospitals and health care", "medical equipment manufacturing", "medical device", "medical devices", "biotechnology research", "biotechnology",
+              "pharmaceutical manufacturing", "mental health care", "health", "medical practices", "public health", "telehealth", "digital health"}
+TECH_IND = {"software development", "it services and it consulting", "technology, information and internet", "data infrastructure and analytics",
+            "research services", "computer software", "information technology & services", "internet", "technology", "artificial intelligence",
+            "computer hardware manufacturing", "electrical and electronic manufacturing", "robotics", "engineering services", "business consulting and services",
+            "semiconductor manufacturing", "nanotechnology research", "wireless services"}
+BAD_IND = {"real estate", "environmental services", "non-profit organizations", "alternative medicine", "wellness and fitness services", "retail",
+           "personal care product manufacturing", "food and beverage services", "government administration", "education", "higher education", "restaurants",
+           "primary and secondary education", "individual and family services", "civic and social organizations", "construction", "hospitality",
+           "advertising services", "financial services", "staffing and recruiting", "spectator sports", "consumer services"}
+STRONG = re.compile(r"health|medic|biotech|pharma|clinical|therap|diagnos|patient|medtech|surg|fertil|oncolog|\bbio\b|genom|neuro|cardi|\bivf\b", re.I)
+TECHW = re.compile(r"\bAI\b|software|platform|digital|device|technolog|startup|start-up|innovative|develop|algorithm|machine learning|cloud|robot|sensor|imaging|data", re.I)
+CLINICW = re.compile(r"clinic|dental|orthodont|physio|dentist|private practice|aesthetic|beauty|\bspa\b|treatment center|therapy center|yoga|pilates|nutrition|cannabis|psycholog|counsel", re.I)
+
+
 def build_company(c):
     t = text_of(c)
     loc = get_loc(c)
-    lo, hi, label = get_size(c)
+    lo, hi_, label = get_size(c)
     inds = get_inds(c)
-    ids = {int(i.get("id")) for i in (c.get("industries") or []) if isinstance(i, dict) and str(i.get("id", "")).isdigit()}
-    health = bool(HEALTH.search(t)) or bool(ids & HEALTH_IDS)
+    il = [i.lower() for i in inds]
+    head = (c.get("name", "") + " " + (c.get("summary") or c.get("tagline") or ""))
+    in_health = any(i in HEALTH_IND for i in il)
+    strong = bool(STRONG.search(head))
+    bad = any(i in BAD_IND for i in il)
+    techw, clinicw = bool(TECHW.search(t)), bool(CLINICW.search(t))
+    health = (in_health or (strong and any(i in TECH_IND for i in il))) and not (bad and not in_health)
+    if "medical practices" in il and not techw:
+        health = False
+    if "mental health care" in il and clinicw and not techw:
+        health = False
     z = zone(loc)
-    fit = 0
-    fit += 40 if health else 0
+    fit = 40 if health else 0
+    fit += 15 if techw else 0
+    fit -= 25 if clinicw else 0
     if lo is not None:
         fit += 25 if 5 <= lo <= 200 else 10 if 200 < lo <= 500 else -50 if lo > 1000 else -10 if lo < 5 else 0
     fit += {"Yes": 20, "Borderline": 8, "No": -30}.get(z, 0)
-    if re.search(r"\bAI\b|digital|software|platform|data", t, re.I):
-        fit += 5
     return health, fit, {
         "name": (c.get("name") or "").strip(), "city": city_of(loc), "commute_zone": z,
         "segment": ", ".join(inds[:2]), "headcount": label, "website": (c.get("website") or "").replace("https://", "").replace("http://", "").rstrip("/"),
@@ -276,15 +299,26 @@ def build_company(c):
 
 def main(mode):
     probe = mode == "probe"
-    log("== companies")
-    comp_raw = run_jobs(COMPANY_JOBS, probe=probe, cap=float(os.environ.get('CAP_COMPANIES', '2.0')))
-    json.dump(comp_raw[:30] if probe else comp_raw, open(RAW / "companies_raw.json", "w"), ensure_ascii=False, indent=1)
-    log("== vcs")
-    vc_raw = run_jobs(VC_JOBS, probe=probe, cap=float(os.environ.get('CAP_VC', '0.5')))
-    json.dump(vc_raw[:30] if probe else vc_raw, open(RAW / "vcs_raw.json", "w"), ensure_ascii=False, indent=1)
-    log("== headhunters")
-    hh_raw = run_jobs(HH_JOBS, probe=probe, cap=float(os.environ.get('CAP_HH', '0.5')))
-    json.dump(hh_raw[:30] if probe else hh_raw, open(RAW / "headhunters_raw.json", "w"), ensure_ascii=False, indent=1)
+    rebuild = mode == "rebuild"
+    if rebuild:  # no Apify call: re-filter the saved raw data
+        comp_raw = json.load(open(RAW / "companies_raw.json"))
+        vc_raw = json.load(open(RAW / "vcs_raw.json"))
+        hh_raw = json.load(open(RAW / "headhunters_raw.json"))
+        for n in ("companies", "vcs", "headhunters"):
+            p0 = ROOT / "data" / f"{n}.csv"
+            keep = [r for r in read_csv(p0) if r.get("source") != "linkedin-search"]
+            if p0.exists():
+                write_csv(p0, keep, list(keep[0].keys()) if keep else ["name"])
+    else:
+        log("== companies")
+        comp_raw = run_jobs(COMPANY_JOBS, probe=probe, cap=float(os.environ.get('CAP_COMPANIES', '2.0')))
+        json.dump(comp_raw[:30] if probe else comp_raw, open(RAW / "companies_raw.json", "w"), ensure_ascii=False, indent=1)
+        log("== vcs")
+        vc_raw = run_jobs(VC_JOBS, probe=probe, cap=float(os.environ.get('CAP_VC', '0.5')))
+        json.dump(vc_raw[:30] if probe else vc_raw, open(RAW / "vcs_raw.json", "w"), ensure_ascii=False, indent=1)
+        log("== headhunters")
+        hh_raw = run_jobs(HH_JOBS, probe=probe, cap=float(os.environ.get('CAP_HH', '0.5')))
+        json.dump(hh_raw[:30] if probe else hh_raw, open(RAW / "headhunters_raw.json", "w"), ensure_ascii=False, indent=1)
     log(f"raw: {len(comp_raw)} companies, {len(vc_raw)} vc-ish, {len(hh_raw)} headhunter-ish; spent {spent:.2f} USD")
     if probe:
         for name, raw in (("companies", comp_raw), ("vcs", vc_raw), ("headhunters", hh_raw)):
@@ -313,7 +347,9 @@ def main(mode):
         health, fit, row, loc = build_company(c)
         if not row["name"] or not VC_WORDS.search(t) or not is_israeli(loc):
             continue
-        h = bool(HEALTH.search(t))
+        if re.search(r"capitalist|angel investor|investor\)?$|\bCEO\b|partner at", row["name"], re.I):
+            continue  # individuals, not funds
+        h = bool(STRONG.search(row["name"] + " " + (c.get("summary") or "")))
         lo, _, _ = get_size(c)
         if lo is not None and lo > 500:
             continue
@@ -335,10 +371,12 @@ def main(mode):
         health, fit, row, loc = build_company(c)
         if not row["name"] or not HH_WORDS.search(t) or not is_israeli(loc):
             continue
-        h = bool(HEALTH.search(t))
-        newh.append({"name": row["name"], "type": "Executive search / recruitment", "city": row["city"], "commute_zone": row["commute_zone"],
+        h = bool(STRONG.search(row["name"] + " " + (c.get("summary") or "")))
+        ex = bool(re.search(r"executive search|head ?hunt|executive recruit|search firm|c-level|c-suite|senior (management|leadership) (search|recruit)", t, re.I))
+        person = bool(re.search(r"^[A-Z][a-z]+ [A-Z][a-z]+ ?[-–|]", row["name"]))
+        newh.append({"name": row["name"], "type": "Individual recruiter" if person else ("Executive search" if ex else "Recruitment / HR / staffing"), "city": row["city"], "commute_zone": row["commute_zone"],
                      "focus": "Health / life sciences" if h else "General / tech (check for health)", "headcount": row["headcount"],
-                     "website": row["website"], "linkedin": row["linkedin"], "fit": str(70 if h else 30), "source": "linkedin-search",
+                     "website": row["website"], "linkedin": row["linkedin"], "fit": str((70 if h else 30) + (20 if ex else 0) - (15 if person else 0)), "source": "linkedin-search",
                      "confidence": "Low", "status": "To check", "notes": (c.get("tagline") or "")[:160]})
     hp = ROOT / "data" / "headhunters.csv"
     eh = read_csv(hp)
@@ -361,7 +399,7 @@ def locprobe():
 
 
 if __name__ == "__main__":
-    if not TOKEN:
+    if not TOKEN and (len(sys.argv) < 2 or sys.argv[1] != "rebuild"):
         sys.exit("APIFY_TOKEN missing")
     if len(sys.argv) > 1 and sys.argv[1] == "locprobe":
         locprobe()
