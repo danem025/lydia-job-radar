@@ -64,6 +64,9 @@ def score(item):
             pts += 35
             why.append(f"target role: {t}")
             break
+    if item["kind"] == "job" and not why:
+        pts -= 20
+        why.append("not a target role")
     hits = [k for k in CONFIG["health_keywords"] if k.lower() in text]
     if hits:
         pts += 25
