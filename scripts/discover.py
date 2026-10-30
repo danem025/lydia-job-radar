@@ -394,6 +394,9 @@ def flat(o):
     return json.dumps(o, ensure_ascii=False)
 
 
+OPS_TITLE = re.compile(r"chief operating|\bcoo\b|chief of staff|operations|operating|strategy|chief business|\bcbo\b|general manager|managing director|business development", re.I)
+
+
 def apply_enrichment(rows, top, det, emp):
     by_slug = {slug(r["linkedin"]): r for r in top}
     # company details: size, founding, website, funding
@@ -432,21 +435,28 @@ def apply_enrichment(rows, top, det, emp):
         if lo is not None:
             base += 25 if 5 <= lo <= 200 else 10 if 200 < lo <= 500 else -50 if lo > 1000 else -10 if lo < 5 else 0
         r["fit"] = str(base + (10 if r.get("last_round") else 0))
-    # business leaders
-    checked = {slug(u) for u in os.environ.get("EMP_CHECKED", "").split(",") if u}
+    # business leaders: match each profile's current position to a target company by name
     found = {}
+    name_to_slug = {norm(r["name"]): sl for sl, r in by_slug.items()}
     for p in emp:
-        cp = flat(p.get("currentPosition") or p.get("currentPositions") or p.get("experience", [])[:1])
-        name = " ".join(x for x in [p.get("firstName"), p.get("lastName")] if x) or p.get("name", "")
-        title = p.get("headline") or p.get("position") or ""
-        for sl in by_slug:
-            if f"/company/{sl}" in cp.lower():
-                found.setdefault(sl, []).append(f"{name} ({title[:50]})")
+        who = " ".join(x for x in [p.get("firstName"), p.get("lastName")] if x)
+        for pos in p.get("currentPositions") or []:
+            if pos.get("current") is False:
+                continue
+            cn = norm(pos.get("companyName"))
+            sl = name_to_slug.get(cn) or next((v for k, v in name_to_slug.items() if cn and (cn in k or k in cn) and min(len(cn), len(k)) >= 5), None)
+            if sl and OPS_TITLE.search(pos.get("title") or ""):
+                found.setdefault(sl, []).append(f"{who} ({(pos.get('title') or '')[:60]})")
     for sl, r in by_slug.items():
         if sl in found:
-            r["business_leader_in_place"] = "Yes: " + "; ".join(found[sl][:2])
-        elif not r.get("business_leader_in_place") or r["business_leader_in_place"] == "To check":
-            r["business_leader_in_place"] = "None found on LinkedIn" if sl in EMP_DONE else "To check"
+            r["business_leader_in_place"] = "Yes: " + "; ".join(dict.fromkeys(found[sl]))[:200]
+            if (r.get("why_lydia") or "").startswith("Small company"):
+                r["why_lydia"] = ""
+        elif sl in EMP_DONE:
+            r["business_leader_in_place"] = "None found on LinkedIn (partial check)"
+            if "no COO" not in (r.get("why_lydia") or ""):
+                r["why_lydia"] = f"Small company ({r.get('headcount', '?')}) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target"
+                r["fit"] = str(int(r.get("fit") or 0) + 15)
     return len(found)
 
 

@@ -129,7 +129,8 @@ const VIEWS = {
 };
 let view = (location.hash||"").slice(1) || (D.radar.length ? "radar" : "companies");
 if(!VIEWS[view]) view = "companies";
-const F = {q:"", zone:"", conf:"", status:"", seg:""};
+const F = {q:"", zone:"", conf:"", status:"", seg:"", leader:""};
+const leaderState = r => { const l=r.business_leader_in_place||""; return l.startsWith("None")?"No ops leader found":l.startsWith("Yes")?"Has ops leader":"Not checked yet"; };
 
 function renderTabs(){
   const pipeCount = pipelineRows().length;
@@ -157,6 +158,7 @@ function filterBar(kind, rows){
     ${sel("seg", kind==="vcs"?"All fund types":kind==="headhunters"?"All focus":"All segments", opts(segField))}
     ${sel("status","All statuses",STATUSES)}
     ${sel("conf","Any confidence",["High","Medium","Low"])}
+    ${kind==="companies" ? sel("leader","Ops leader: any",["No ops leader found","Has ops leader","Not checked yet"]) : ""}
   </div>`;
 }
 function applyFilters(kind, rows){
@@ -167,10 +169,11 @@ function applyFilters(kind, rows){
     (!F.zone || r.commute_zone===F.zone) &&
     (!F.seg || r[segField]===F.seg) &&
     (!F.conf || r.confidence===F.conf) &&
+    (!F.leader || leaderState(r)===F.leader) &&
     (!F.status || status(kind,r)===F.status)).sort((a,b)=>fitOf(b)-fitOf(a));
 }
 function bindFilters(){
-  ["q","zone","seg","status","conf"].forEach(id => {
+  ["q","zone","seg","status","conf","leader"].forEach(id => {
     const el = document.getElementById(id); if(!el) return;
     el.oninput = () => { F[id]=el.value; SHOW=150; renderBody(); if(id==="q") { const e=document.getElementById("q"); e.focus(); e.setSelectionRange(e.value.length,e.value.length);} };
   });
@@ -192,13 +195,14 @@ function stats(){
 
 function companyTable(rows){
   if(!rows.length) return `<div class="empty">No company matches these filters.</div>`;
-  return `<table><thead><tr><th>Company</th><th>Zone</th><th class="hide-sm">Stage / last round</th><th class="hide-sm">Investors</th><th>Why Lydia</th><th>Status</th></tr></thead><tbody>
+  return `<table><thead><tr><th>Company</th><th>Zone</th><th class="hide-sm">Size / last round</th><th class="hide-sm">Investors</th><th class="hide-sm">Ops leader</th><th>Why Lydia</th><th>Status</th></tr></thead><tbody>
   ${rows.map((r,i)=>`<tr data-k="companies" data-i="${D.companies.indexOf(r)}">
     <td><div class="name">${esc(r.name)}</div><div class="sub">${esc(r.segment)} · ${esc(r.city)}</div></td>
     <td>${zonePill(r.commute_zone)}</td>
-    <td class="hide-sm">${esc(r.stage)}<div class="sub">${esc(r.last_round)}</div></td>
+    <td class="hide-sm">${esc(r.stage)}${r.headcount?`<div class="sub">${esc(r.headcount)} people</div>`:""}<div class="sub">${esc(r.last_round)}</div></td>
     <td class="hide-sm">${esc(r.investors_known)}${r.warm_path?`<div>${pill("Warm: "+r.warm_path,"warm")}</div>`:""}</td>
-    <td class="why">${esc(r.why_lydia)}${r.signal?`<div class="sub">Signal: ${esc(r.signal)}</div>`:""}</td>
+    <td class="hide-sm">${leaderState(r)==="No ops leader found"?pill("No COO found","warm"):leaderState(r)==="Has ops leader"?`<div class="sub">${esc((r.business_leader_in_place||"").slice(5,90))}</div>`:""}</td>
+    <td class="why">${esc(r.why_lydia)}${r.signal?`<div class="sub">${esc(r.signal.slice(0,110))}</div>`:""}</td>
     <td>${pill(status("companies",r))}<div class="sub">${confPill(r.confidence)}</div></td>
   </tr>`).join("")}</tbody></table>`;
 }
@@ -299,7 +303,7 @@ function bindRows(){ document.querySelectorAll("tbody tr[data-k]").forEach(tr =>
 // ---- drawer ----
 const LABELS = {type:"Type",city:"City",commute_zone:"Commute",health_focus:"Health focus",segment:"Segment",stage:"Stage",ticket:"Ticket",
   known_health_portfolio:"Health portfolio",recent_activity:"Recent activity",last_round:"Last round",investors_known:"Investors",headcount:"Headcount",
-  business_leader_in_place:"COO / CoS in place",signal:"Signal",why_lydia:"Why Lydia",fit_for_lydia:"Fit for Lydia",warm_path:"Warm path",
+  business_leader_in_place:"Ops leader (LinkedIn)",signal:"Signal",why_lydia:"Why Lydia",fit_for_lydia:"Fit for Lydia",warm_path:"Warm path",
   headcount:"Size (LinkedIn)",focus:"Focus",linkedin:"LinkedIn",fit:"Fit score",
   website:"Website",source:"Source",confidence:"Confidence",notes:"Research notes"};
 function openItem(kind, i){
