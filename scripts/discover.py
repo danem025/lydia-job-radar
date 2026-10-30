@@ -101,6 +101,8 @@ def get_loc(c):
         if isinstance(v, str) and v:
             return v
         if isinstance(v, dict):
+            if v.get("linkedinText"):
+                return v["linkedinText"]
             p = (v.get("parsed") or {}).get("text") or ", ".join(x for x in [v.get("city"), v.get("country")] if x)
             if p:
                 return p
@@ -323,7 +325,23 @@ def main(mode):
     log(f"headhunters: +{a}, total {len(eh)}")
 
 
+def locprobe():
+    variants = {
+        "A Israel": ["Israel"],
+        "B districts": ["Tel Aviv District, Israel", "Central District, Israel"],
+        "C cities": ["Tel Aviv", "Herzliya", "Petah Tikva", "Ra'anana", "Kfar Saba", "Hod HaSharon", "Ramat Gan"],
+        "D metro": ["Tel Aviv-Yafo", "Greater Tel Aviv Area"],
+    }
+    for name, locs in variants.items():
+        st, items = apify(ACTOR_COMPANIES, {"scraperMode": "short", "industryIds": [14], "locations": locs, "takePages": 1, "maxItems": 6})
+        total = ((items[0].get("_meta") or {}).get("pagination") or {}).get("totalElements") if items else None
+        log(f"LOC {name}: total={total} sample={[get_loc(i) for i in items[:6]]}")
+
+
 if __name__ == "__main__":
     if not TOKEN:
         sys.exit("APIFY_TOKEN missing")
-    main(sys.argv[1] if len(sys.argv) > 1 else "probe")
+    if len(sys.argv) > 1 and sys.argv[1] == "locprobe":
+        locprobe()
+    else:
+        main(sys.argv[1] if len(sys.argv) > 1 else "probe")
