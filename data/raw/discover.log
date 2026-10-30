@@ -1,0 +1,22 @@
+== companies
+  harvestapi/linkedin-company-search: SUCCEEDED, 0 items, total spent 0.001 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 0 items, total spent 0.002 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 8 items, total spent 0.019 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 0 items, total spent 0.020 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 0 items, total spent 0.021 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 8 items, total spent 0.038 USD
+== vcs
+  harvestapi/linkedin-company-search: SUCCEEDED, 8 items, total spent 0.055 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 8 items, total spent 0.056 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 0 items, total spent 0.057 USD
+== headhunters
+  harvestapi/linkedin-company-search: SUCCEEDED, 8 items, total spent 0.058 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 8 items, total spent 0.075 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 7 items, total spent 0.090 USD
+raw: 16 companies, 16 vc-ish, 22 headhunter-ish; spent 0.09 USD
+companies keys: ['_meta', 'followers', 'id', 'industry', 'linkedinUrl', 'location', 'logo', 'name', 'summary', 'universalName']
+companies sample: {"id": "86296765", "universalName": "data-compass-ai", "linkedinUrl": "https://www.linkedin.com/company/data-compass-ai/", "name": "Data Compass AI", "industry": "Software Development", "location": {"linkedinText": "Tel-Aviv"}, "followers": "2K followers", "summary": "At Data Compass AI, we're more than just a data science service provider. We're your strategic partner, guiding...", "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHL48Kl8MiUyg/company-logo_100_100/B4DZ43Lo3IG4AI-/0/1779042258719/data_compass_ai_logo?e=1795046400&v=beta&t=VNvIL-eG8MLzEB63cY8wiXnjt71SVyrerh7Dga0wCU4", "_meta
+vcs keys: ['_meta', 'followers', 'id', 'industry', 'linkedinUrl', 'location', 'logo', 'name', 'summary', 'universalName']
+vcs sample: {"id": "32988", "universalName": "giza-venture-capital", "linkedinUrl": "https://www.linkedin.com/company/giza-venture-capital/", "name": "Giza Venture Capital", "industry": "Venture Capital and Private Equity Principals", "location": {"linkedinText": "Tel Aviv"}, "followers": "4K followers", "summary": "Giza Venture Capital", "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQEImcGDcB-jTA/company-logo_100_100/company-logo_100_100/0/1630490424829/giza_venture_capital_logo?e=1795046400&v=beta&t=lhgyTO84N1MQa4CnjhYqB9WyUCCAvJMybKrz_ts1sUk", "_meta": {"pagination": {"totalElements": 260, "total
+headhunters keys: ['_meta', 'followers', 'id', 'industry', 'linkedinUrl', 'location', 'logo', 'name', 'summary', 'universalName']
+headhunters sample: {"id": "3165611", "universalName": "elitebraincareercoachingadvisory", "linkedinUrl": "https://www.linkedin.com/company/elitebraincareercoachingadvisory/", "name": "Executive Positioning • Career Strategy • Global Opportunities", "industry": "Professional Training and Coaching", "location": {"linkedinText": "Miramar, FL"}, "followers": "2K followers", "summary": "...in today’s evolving global market.  Backed by over 41 years of executive search and international talent experience...", "logo": "https://media.licdn.com/dms/image/v2/C560BAQGIitinC-yANQ/company-logo_100_100/company-logo_100_100/0/
