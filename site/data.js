@@ -1060,20 +1060,6 @@ window.RADAR_DATA = {
    "why": "target role: Business Operations; near home: Tel Aviv"
   },
   {
-   "id": "7172985b84a0f8eb",
-   "kind": "job",
-   "source": "LinkedIn",
-   "title": "Medical Manager",
-   "company": "Navina",
-   "location": "Ramat Gan, Tel Aviv District, Israel",
-   "date": "2026-10-21",
-   "url": "https://il.linkedin.com/jobs/view/medical-manager-at-navina-4479414524",
-   "query": "Chief Business Officer medical",
-   "found": "2026-10-30",
-   "score": 35,
-   "why": "not a target role; health: medical; on her map: Navina; near home: Tel Aviv"
-  },
-  {
    "id": "1aff294e1e1b956d",
    "kind": "job",
    "source": "LinkedIn",
