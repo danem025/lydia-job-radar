@@ -59,7 +59,7 @@ def score(item):
     text = f"{item.get('title','')} {item.get('company','')} {item.get('summary','')}".lower()
     pts, why = 0, []
 
-    for t in CONFIG["target_titles"]:
+    for t in (CONFIG["target_titles"] if item["kind"] != "news" else []):
         if re.search(r"\b" + re.escape(t.lower()) + r"\b", text):
             pts += 35
             why.append(f"target role: {t}")
@@ -83,7 +83,10 @@ def score(item):
     if signals and item["kind"] == "news":
         pts += 15
         why.append("signal: " + signals[0])
-    if any(k.lower() in text for k in CONFIG["exclude_keywords"]):
+    if item["kind"] == "news" and not mapped and not re.search(r"\bisrael", text):
+        pts -= 60
+        why.append("not about Israel")
+    if any(re.search(r"\b" + re.escape(k.lower()) + r"\b", text) for k in CONFIG["exclude_keywords"]):
         pts -= 40
         why.append("seniority/role mismatch")
     item["score"] = max(0, min(100, pts))
