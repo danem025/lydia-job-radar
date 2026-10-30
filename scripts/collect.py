@@ -56,7 +56,7 @@ def item_id(*parts):
 # ---------------- scoring ----------------
 def score(item):
     """Simple, explainable score (0-100) plus a short 'why' line."""
-    text = f"{item.get('title','')} {item.get('company','')} {item.get('summary','')}".lower()
+    text = f"{item.get('title','')} {item.get('company','')} {item.get('location','')} {item.get('summary','')}".lower()
     pts, why = 0, []
 
     for t in (CONFIG["target_titles"] if item["kind"] != "news" else []):
@@ -227,6 +227,7 @@ def main():
     keep_after = (NOW - timedelta(days=60)).date().isoformat()
     mins = CONFIG.get("min_score", {})
     keep = lambda i: i.get("score", 0) >= mins.get(i["kind"], 40)
+    old = [score(i) for i in old]  # rescore with current rules
     merged = [i for i in old + new if i.get("found", "") >= keep_after and keep(i)]
     merged.sort(key=lambda i: (i.get("found", ""), i.get("score", 0)), reverse=True)
     OUT.write_text(json.dumps(merged, ensure_ascii=False, indent=1), encoding="utf-8")
