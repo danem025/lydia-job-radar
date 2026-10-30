@@ -122,5 +122,9 @@
   "lever_boards": [],
   "apify_posts_actor": "",
   "apify_posts_input": {},
-  "min_score": 40
+  "min_score": {
+    "job": 35,
+    "news": 40,
+    "post": 40
+  }
 }

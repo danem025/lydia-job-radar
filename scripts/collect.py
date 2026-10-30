@@ -95,11 +95,15 @@ def score(item):
 
 
 # ---------------- sources ----------------
+# first run looks back a month, then a week
+WINDOW = "r604800" if (OUT.exists() and json.loads(OUT.read_text() or "[]")) else "r2592000"
+
+
 def linkedin_jobs():
     items = []
     for kw in CONFIG["linkedin_queries"]:
         url = ("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
-               f"?keywords={quote_plus(kw)}&location=Israel&f_TPR=r604800&start=0")
+               f"?keywords={quote_plus(kw)}&location=Israel&f_TPR={WINDOW}&start=0")
         try:
             r = requests.get(url, headers=UA, timeout=20)
             if r.status_code != 200:
@@ -221,11 +225,12 @@ def main():
             it["found"] = NOW.date().isoformat()
             new.append(score(it))
     keep_after = (NOW - timedelta(days=60)).date().isoformat()
-    min_score = CONFIG.get("min_score", 30)
-    merged = [i for i in old + new if i.get("found", "") >= keep_after and i.get("score", 0) >= min_score]
+    mins = CONFIG.get("min_score", {})
+    keep = lambda i: i.get("score", 0) >= mins.get(i["kind"], 40)
+    merged = [i for i in old + new if i.get("found", "") >= keep_after and keep(i)]
     merged.sort(key=lambda i: (i.get("found", ""), i.get("score", 0)), reverse=True)
     OUT.write_text(json.dumps(merged, ensure_ascii=False, indent=1), encoding="utf-8")
-    log(f"new kept: {sum(1 for i in new if i['score'] >= min_score)} / total: {len(merged)}")
+    log(f"new kept: {sum(1 for i in new if keep(i))} / total: {len(merged)}")
 
 
 if __name__ == "__main__":

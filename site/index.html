@@ -207,7 +207,7 @@ function pipelineView(){
     <td class="name">${esc(r.name)}</td><td>${kind==="vcs"?"VC":"Company"}</td><td>${pill(s, s==="In discussion"||s==="Interview"?"ok":"")}</td>
     <td>${esc(t.followup||"")}</td><td class="why">${esc(t.notes||r.notes||"")}</td></tr>`;}).join("")}</tbody></table>`;
 }
-const RF = {kind:"", hide:true, min:30};
+const RF = {kind:"", hide:true, min:0};
 function radarState(it){ return (track["radar:"+it.id]||{}).state || ""; }
 function radarView(){
   const items = D.radar || [];
@@ -218,7 +218,7 @@ function radarView(){
   const rows = items.filter(i => (!RF.kind || i.kind===RF.kind) && (!RF.hide || radarState(i)!=="dismissed") && (i.score||0)>=RF.min);
   return `<div class="filters">
       <select id="rk"><option value="">All types</option>${["job","news","post"].map(k=>`<option ${RF.kind===k?"selected":""} value="${k}">${k==="job"?"Jobs":k==="news"?"News & signals":"LinkedIn posts"}</option>`).join("")}</select>
-      <select id="rm">${[30,50,70].map(v=>`<option ${RF.min===v?"selected":""} value="${v}">Score ≥ ${v}</option>`).join("")}</select>
+      <select id="rm">${[0,50,70].map(v=>`<option ${RF.min===v?"selected":""} value="${v}">${v?"Score ≥ "+v:"All scores"}</option>`).join("")}</select>
       <label style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="rh" ${RF.hide?"checked":""}> Hide dismissed</label>
       <span class="note" style="margin-left:auto">Last update: ${esc(last)} · ${rows.length} items</span>
     </div>
