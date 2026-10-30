@@ -1,7 +1,7 @@
   harvestapi/linkedin-company-search: SUCCEEDED, 6 items, total spent 0.001 USD
-LOC A Israel: total=1000 sample=['San Francisco, CA', 'New York, New York', 'Boston, Massachusetts', 'Dallas, Texas', 'Needham Heights, Massachusetts', 'San Francisco, CA']
+LOC A Israel: total=441 sample=['Aliso Viejo, California', 'Encino, California', 'Brookline, Massachusetts', 'Salt Lake City, Utah', 'Singapore', 'Eden Prairie, MN']
   harvestapi/linkedin-company-search: SUCCEEDED, 6 items, total spent 0.014 USD
-LOC B districts: total=1000 sample=['Boston, Massachusetts', 'Framingham, Massachusetts', 'Miami, Florida', 'San Francisco, CA', 'New York, New York', 'Brookline, Massachusetts']
+LOC B districts: total=680 sample=['Tel Aviv', '', 'Tel Aviv, Tel-Aviv District', 'Bethpage, NY, New York', 'Aliso Viejo, California', 'Tel Aviv']
   harvestapi/linkedin-company-search: SUCCEEDED, 0 items, total spent 0.015 USD
 LOC C cities: total=None sample=[]
   harvestapi/linkedin-company-search: SUCCEEDED, 0 items, total spent 0.016 USD
