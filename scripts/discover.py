@@ -95,6 +95,16 @@ def zone(text):
     return "To check"
 
 
+ISRAELI_PLACES = ["israel", "tel aviv", "tel-aviv", "herzliya", "ramat", "petah", "petach", "ra'anana", "raanana", "kfar", "hod ha", "rosh ha", "airport city",
+                  "givatayim", "bnei brak", "or yehuda", "yehud", "netanya", "rehovot", "rishon", "holon", "haifa", "jerusalem", "beer sheva", "be'er sheva",
+                  "yokneam", "caesarea", "modiin", "modi'in", "lod", "ness ziona", "nes ziona", "kiryat", "bat yam", "yavne", "hadera", "tzur", "tirat"]
+
+
+def is_israeli(loc):
+    t = (loc or "").lower()
+    return any(p in t for p in ISRAELI_PLACES)
+
+
 def get_loc(c):
     for k in ("location", "headquarters", "headquarter", "hq", "headquartersLocation"):
         v = c.get(k)
@@ -149,32 +159,45 @@ def city_of(loc):
 
 
 # ---------------- search jobs ----------------
-LOC = ["Israel"]
+LOC = ["Tel Aviv District, Israel", "Central District, Israel"]
+
+
+def q(query, ids=None, pages=5):
+    j = {"searchQuery": query, "locations": LOC, "takePages": pages}
+    if ids:
+        j["industryIds"] = ids
+    return j
+
+
+# ordered by value: if the budget runs out, the least useful searches are the ones skipped
 COMPANY_JOBS = [
-    {"searchQuery": 'digital health OR healthtech OR telemedicine OR "remote monitoring" OR "digital therapeutics"', "locations": LOC, "takePages": 10},
-    {"searchQuery": 'medical device OR medtech OR diagnostics OR "medical imaging" OR surgical', "locations": LOC, "takePages": 10},
-    {"searchQuery": 'AI healthcare OR "clinical data" OR "patient" OR "hospital" OR "electronic health"', "locations": LOC, "takePages": 10},
-    {"searchQuery": 'biotech OR "drug discovery" OR therapeutics OR "life sciences" OR genomics', "locations": LOC, "takePages": 10},
-    {"searchQuery": 'femtech OR fertility OR "women\'s health" OR oncology OR "mental health" OR "digital pathology"', "locations": LOC, "takePages": 6},
-    {"industryIds": [14, 17, 12, 15], "locations": LOC, "takePages": 20},
+    q("digital health", pages=8), q("healthtech", pages=8), q("medtech", pages=8), q("health", [14], 10), q("medical", [17], 10),
+    q("medical device", pages=6), q("diagnostics", pages=6), q("AI", [14], 6), q("telemedicine", pages=4), q("remote patient monitoring", pages=4),
+    q("digital therapeutics", pages=4), q("biotech", [12], 6), q("pharma", [15], 4), q("fertility", pages=4), q("femtech", pages=3),
+    q("oncology", pages=4), q("mental health", pages=4), q("medical imaging", pages=4), q("surgical", pages=3), q("clinical", pages=4),
+    q("genomics", pages=3), q("wearable", pages=3), q("healthcare AI", pages=6), q("hospital", pages=4), q("patients", pages=6),
 ]
 VC_JOBS = [
-    {"searchQuery": "venture capital", "industryIds": [106], "locations": LOC, "takePages": 10},
-    {"searchQuery": 'health OR healthtech OR "life sciences" OR medtech venture fund', "locations": LOC, "takePages": 5},
-    {"searchQuery": '"venture studio" OR "venture builder" OR "incubator" OR accelerator health', "locations": LOC, "takePages": 4},
+    q("venture capital", [106], 8), q("venture", pages=6), q("health venture", pages=4), q("fund", [106], 6),
+    q("incubator", pages=3), q("accelerator", pages=3), q("venture studio", pages=2), q("seed investor", pages=3),
 ]
 HH_JOBS = [
-    {"searchQuery": '"executive search" OR headhunter OR headhunting', "locations": LOC, "takePages": 6},
-    {"searchQuery": "recruitment healthcare OR medtech OR biotech OR \"life sciences\" OR healthtech", "locations": LOC, "takePages": 6},
-    {"searchQuery": "talent acquisition startups executive recruitment", "industryIds": [104], "locations": LOC, "takePages": 8},
+    q("executive search", pages=4), q("headhunter", pages=3), q("recruitment healthcare", pages=3), q("recruitment medtech", pages=2),
+    q("recruitment biotech", pages=2), q("talent acquisition startups", pages=3), q("executive recruitment", [104], 4),
+    q("HR consulting startups", pages=2), q("management consulting healthcare", pages=3),
 ]
 HH_WORDS = re.compile(r"executive search|head ?hunt|recruit|talent|staffing|placement|search firm|human capital|manpower|hr ", re.I)
 VC_WORDS = re.compile(r"venture|capital|fund|investor|investment|incubat|accelerat|studio|seed|angel|vc\b|equity|private", re.I)
 
 
-def run_jobs(jobs, mode="short", probe=False):
+def run_jobs(jobs, mode="short", probe=False, cap=1.0):
+    global spent
+    start_spent = spent
     seen, out = set(), []
     for j in jobs:
+        if spent - start_spent >= cap:
+            log(f"section cap {cap} USD reached, skipping the rest")
+            break
         inp = {"scraperMode": mode, **j}
         if probe:
             inp["takePages"] = 1
@@ -254,13 +277,13 @@ def build_company(c):
 def main(mode):
     probe = mode == "probe"
     log("== companies")
-    comp_raw = run_jobs(COMPANY_JOBS, probe=probe)
+    comp_raw = run_jobs(COMPANY_JOBS, probe=probe, cap=float(os.environ.get('CAP_COMPANIES', '2.0')))
     json.dump(comp_raw[:30] if probe else comp_raw, open(RAW / "companies_raw.json", "w"), ensure_ascii=False, indent=1)
     log("== vcs")
-    vc_raw = run_jobs(VC_JOBS, probe=probe)
+    vc_raw = run_jobs(VC_JOBS, probe=probe, cap=float(os.environ.get('CAP_VC', '0.5')))
     json.dump(vc_raw[:30] if probe else vc_raw, open(RAW / "vcs_raw.json", "w"), ensure_ascii=False, indent=1)
     log("== headhunters")
-    hh_raw = run_jobs(HH_JOBS, probe=probe)
+    hh_raw = run_jobs(HH_JOBS, probe=probe, cap=float(os.environ.get('CAP_HH', '0.5')))
     json.dump(hh_raw[:30] if probe else hh_raw, open(RAW / "headhunters_raw.json", "w"), ensure_ascii=False, indent=1)
     log(f"raw: {len(comp_raw)} companies, {len(vc_raw)} vc-ish, {len(hh_raw)} headhunter-ish; spent {spent:.2f} USD")
     if probe:
@@ -274,8 +297,7 @@ def main(mode):
     new = []
     for c in comp_raw:
         health, fit, row, loc = build_company(c)
-        israeli = "israel" in loc.lower() or row["commute_zone"] != "To check" or not loc
-        if health and israeli and row["name"] and fit >= 15:
+        if health and is_israeli(loc) and row["name"] and fit >= 15:
             new.append(row)
     cp = ROOT / "data" / "companies.csv"
     existing = read_csv(cp)
@@ -289,7 +311,7 @@ def main(mode):
     for c in vc_raw:
         t = text_of(c)
         health, fit, row, loc = build_company(c)
-        if not row["name"] or not VC_WORDS.search(t) or ("israel" not in loc.lower() and not loc):
+        if not row["name"] or not VC_WORDS.search(t) or not is_israeli(loc):
             continue
         h = bool(HEALTH.search(t))
         lo, _, _ = get_size(c)
@@ -311,7 +333,7 @@ def main(mode):
     for c in hh_raw:
         t = text_of(c)
         health, fit, row, loc = build_company(c)
-        if not row["name"] or not HH_WORDS.search(t) or ("israel" not in loc.lower() and not loc):
+        if not row["name"] or not HH_WORDS.search(t) or not is_israeli(loc):
             continue
         h = bool(HEALTH.search(t))
         newh.append({"name": row["name"], "type": "Executive search / recruitment", "city": row["city"], "commute_zone": row["commute_zone"],

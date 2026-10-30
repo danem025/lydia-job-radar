@@ -125,13 +125,11 @@
     "searchQueries": [
       "hiring \"chief of staff\" Israel health",
       "hiring COO healthtech Israel",
-      "hiring \"head of operations\" medtech Israel",
-      "looking for \"VP operations\" OR \"business operations\" digital health Israel",
-      "\"venture partner\" OR \"entrepreneur in residence\" health Israel"
+      "hiring \"head of operations\" medtech Israel"
     ],
     "postedLimit": "24h",
     "sortBy": "date",
-    "maxPosts": 15
+    "maxPosts": 8
   },
   "min_score": {
     "job": 35,

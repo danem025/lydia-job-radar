@@ -29,6 +29,9 @@ jobs:
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           BUDGET_USD: ${{ inputs.budget_usd }}
+          CAP_COMPANIES: "2.0"
+          CAP_VC: "0.5"
+          CAP_HH: "0.5"
         run: |
           mkdir -p data/raw
           python3 scripts/discover.py ${{ inputs.mode }} > data/raw/discover.log 2>&1 || echo "FAILED (exit $?)" >> data/raw/discover.log
