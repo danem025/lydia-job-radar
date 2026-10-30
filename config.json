@@ -120,8 +120,19 @@
   ],
   "greenhouse_boards": [],
   "lever_boards": [],
-  "apify_posts_actor": "",
-  "apify_posts_input": {},
+  "apify_posts_actor": "harvestapi/linkedin-post-search",
+  "apify_posts_input": {
+    "searchQueries": [
+      "hiring \"chief of staff\" Israel health",
+      "hiring COO healthtech Israel",
+      "hiring \"head of operations\" medtech Israel",
+      "looking for \"VP operations\" OR \"business operations\" digital health Israel",
+      "\"venture partner\" OR \"entrepreneur in residence\" health Israel"
+    ],
+    "postedLimit": "24h",
+    "sortBy": "date",
+    "maxPosts": 15
+  },
   "min_score": {
     "job": 35,
     "news": 40,

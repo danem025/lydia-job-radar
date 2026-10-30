@@ -201,13 +201,20 @@ def apify_posts():
         r = requests.post(
             f"https://api.apify.com/v2/acts/{actor.replace('/', '~')}/run-sync-get-dataset-items?token={token}",
             json=CONFIG.get("apify_posts_input", {}), timeout=300)
+        if not r.ok:
+            log("apify http", r.status_code, r.text[:200])
         for p in r.json() if r.ok else []:
-            text = p.get("text") or p.get("content") or ""
-            url = p.get("url") or p.get("postUrl") or ""
+            if p.get("type", "post") != "post":
+                continue
+            text = p.get("content") or p.get("text") or ""
+            url = p.get("linkedinUrl") or p.get("url") or ""
+            author = p.get("author") if isinstance(p.get("author"), dict) else {}
+            posted = p.get("postedAt")
+            date = (posted.get("date") if isinstance(posted, dict) else posted or NOW.isoformat())[:10]
             items.append({"id": item_id("ap", url or text[:80]), "kind": "post", "source": "LinkedIn post",
-                          "title": text[:140], "summary": text[:400],
-                          "company": (p.get("author") or {}).get("name", "") if isinstance(p.get("author"), dict) else str(p.get("authorName", "")),
-                          "location": "", "date": (p.get("postedAt") or p.get("date") or NOW.isoformat())[:10], "url": url})
+                          "title": text[:140].replace("\n", " "), "summary": text[:600],
+                          "company": author.get("name", ""), "location": author.get("info", ""),
+                          "date": date, "url": url})
     except Exception as e:
         log("apify error", e)
     return items
