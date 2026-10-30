@@ -1,0 +1,42 @@
+name: Discover companies, VCs, headhunters
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "probe (tiny test) or full (real run, uses Apify credit)"
+        default: "probe"
+        type: choice
+        options: [probe, full]
+      budget_usd:
+        description: "Max Apify spend for this run (USD)"
+        default: "3.0"
+
+permissions:
+  contents: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Discover
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          BUDGET_USD: ${{ inputs.budget_usd }}
+        run: python3 scripts/discover.py ${{ inputs.mode }} 2>&1 | tee data/raw/discover.log
+      - name: Build site data
+        run: python3 scripts/build_data.py
+      - name: Commit
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add data site/data.js
+          git diff --cached --quiet || git commit -m "Discovery run (${{ inputs.mode }})"
+          git pull --rebase origin main
+          git push
