@@ -801,5 +801,81 @@ window.RADAR_DATA = {
   }
  ],
  "headhunters": [],
- "radar": []
+ "radar": [
+  {
+   "id": "58b4b7793eff4a44",
+   "kind": "news",
+   "source": "Simply Wall Street",
+   "title": "Is Alpha Tau Medical (DRTS) Overvalued After FDA Approval Expanded Its REGAIN Trial? - Simply Wall Street",
+   "company": "",
+   "location": "",
+   "summary": "Is Alpha Tau Medical (DRTS) Overvalued After FDA Approval Expanded Its REGAIN Trial? Simply Wall Street",
+   "date": "2026-10-28",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNlJjdEltQ0YtS0ZKZGRMYWtnMXRMTDhQRGxYRUswNEtfUnNPaWNydzg5Qzc0a0ptY3J5eTltSk44alhjaHRWSzc2TFdiaVhFZDRCOW9OOXlmbWdtX3VZVVl3Uy1iT1lWZXg4ZFRYSEVjbHZEZkdmTXRuTDhCdFlldU1fQWs0ZzQ0bWRQdXJCNXdrRDN1UHkyMW5ucW9TenFwNG5EdGNvOHc3bV91SnNCVTRTQzk4aGdPMUZGMktnd2JITDlKbXo4NjhTZi1lYUctdFpjY3lGTEc2Z9IB2gFBVV95cUxPNlJjdEltQ0YtS0ZKZGRMYWtnMXRMTDhQRGxYRUswNEtfUnNPaWNydzg5Qzc0a0ptY3J5eTltSk44alhjaHRWSzc2TFdiaVhFZDRCOW9OOXlmbWdtX3VZVVl3Uy1iT1lWZXg4ZFRYSEVjbHZEZkdmTXRuTDhCdFlldU1fQWs0ZzQ0bWRQdXJCNXdrRDN1UHkyMW5ucW9TenFwNG5EdGNvOHc3bV91SnNCVTRTQzk4aGdPMUZGMktnd2JITDlKbXo4NjhTZi1lYUctdFpjY3lGTEc2Zw?oc=5",
+   "query": "\"TailorMed\" OR \"PulseNmore\" OR \"Alpha Tau Medical\" OR \"IMMA Health\"",
+   "found": "2026-10-30",
+   "score": 60,
+   "why": "health: medical, FDA; on her map: Alpha Tau Medical; signal: FDA approval"
+  },
+  {
+   "id": "09b2edf6e7156469",
+   "kind": "news",
+   "source": "Medtech Insight",
+   "title": "Biobeat Says Chest Patch Could Provide Alternative To Cuff-Based BP Monitoring - Medtech Insight",
+   "company": "",
+   "location": "",
+   "summary": "Biobeat Says Chest Patch Could Provide Alternative To Cuff-Based BP Monitoring Medtech Insight",
+   "date": "2026-10-28",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQREdjWkNGcmRHY1lOWUh2MF9OUnplbTRUUzhDdjRJZlhEMGlYR1hUallKWEkwNVEtaHRjUnVfUU1EQWV0dEZCZ0M3R1B3N25OUmV5WlcwS2RhNDdEbGFxc01CdFhTZW9xT2VZRHI0MVJ4ZU4yWHFYbmU5eThRVy1ZUlNEbGZKRTFGdkY0dTIxSWdja2dwTVFrOWN5alJWV1AzcFlrakMzdTdSbWVpQmpFNm1kakJSZVJyNWlNVXhOQlVtV3lxZy1ETFZwQXBwUnFCankwQU1SQVBpcEsyZnV6cFNuV3VOdllsYjZUT2RUQjV2Ri0tVXk3d09FMXRwTFo0X0x0UDJB?oc=5",
+   "query": "\"Navina\" OR \"Diagnostic Robotics\" OR \"Healthy.io\" OR \"TytoCare\" OR \"Biobeat\" OR \"Theranica\"",
+   "found": "2026-10-30",
+   "score": 45,
+   "why": "health: medtech; on her map: Biobeat"
+  },
+  {
+   "id": "6bd83146f4bdcde4",
+   "kind": "news",
+   "source": "Stock Titan",
+   "title": "Only three biomedical companies will be in an Israeli index after Alpha Tau Medical (NASDAQ: DRTS) joins. - Stock Titan",
+   "company": "",
+   "location": "",
+   "summary": "Only three biomedical companies will be in an Israeli index after Alpha Tau Medical (NASDAQ: DRTS) joins. Stock Titan",
+   "date": "2026-10-29",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDRuWnRlUWF6RHQ3Z3lzdXlXOW9abHQtOHd3eXdPclg5Xy1LNUo0MEJYNXVXalVpTGpQcjRvRDlHNWVKLU1mSkVhOVN1UFRkckJ6S0c2X0M5RUo3NG44OGUyek5ka3ljQUh6Yl9tRUR0MjZxa2hFbnlWdzRKOXJsX193ZE5ZQUM2YmNNc1E1Rl84T25SYm1HM1dXQVFKcHlRbTZJX1dDTHd4UVVpSXg2VFpxY2I0WFI5?oc=5",
+   "query": "\"TailorMed\" OR \"PulseNmore\" OR \"Alpha Tau Medical\" OR \"IMMA Health\"",
+   "found": "2026-10-30",
+   "score": 45,
+   "why": "health: medical; on her map: Alpha Tau Medical"
+  },
+  {
+   "id": "f2dd2265dd6d1b37",
+   "kind": "news",
+   "source": "Yahoo Finance UK",
+   "title": "Alpha Tau Medical Ltd. (DRTS) Seasonal returns chart - Yahoo Finance UK",
+   "company": "",
+   "location": "",
+   "summary": "Alpha Tau Medical Ltd. (DRTS) Seasonal returns chart Yahoo Finance UK",
+   "date": "2026-10-30",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xbEpRcEdfSFZKZUM2Xy02ZE50RXRjMXJlcEZZTVNsQ1MtTjJNcUl1TjZwQjZUd1pJellGeDVIRmJuM1NHLTAtUE9tOFpYNkRfdUhhWXdqSmlGZmJweW9wSDJR?oc=5",
+   "query": "\"TailorMed\" OR \"PulseNmore\" OR \"Alpha Tau Medical\" OR \"IMMA Health\"",
+   "found": "2026-10-30",
+   "score": 45,
+   "why": "health: medical; on her map: Alpha Tau Medical"
+  },
+  {
+   "id": "bb7fb406673d353d",
+   "kind": "news",
+   "source": "Simply Wall St",
+   "title": "How Expanded Glioblastoma Trial Will Impact Alpha Tau Medical Stock (DRTS) - Simply Wall St",
+   "company": "",
+   "location": "",
+   "summary": "How Expanded Glioblastoma Trial Will Impact Alpha Tau Medical Stock (DRTS) Simply Wall St",
+   "date": "2026-10-27",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYnhEVXpTeTZ0bTE4UTAzUmh1M0lFMHZmeHBuVTdBMGE3aUxBX1Z3WmhYbEJnTmdNRDhlT2c3Vkhmb21RZU9hNVVreHBTdGVuSTA0dnJaR1ptRlhIcHlmVVlMeUwycmRhdkJzTFpxbDFZaGpocXdnTEJ6elpoalVkUjFvaWh0WGhWeE5BMWlOTlFDcEpJa01OUjdVU0M0ZnNJSEJHbzFaaU9iQ1NrV21fWDZ5bFFYaG9BUGJjakRmd3BFZVF5bUFxZjgwMW52NVJrVTJBT9IB2gFBVV95cUxNZ1Y3MXFkLTBCSWpVZXNOSWJjdWxoYjJ4ODB4R2g5OU8wMVlRTTdGc1ZYV1BrM3I3WmR0TjctdkNSN2U1UE5VSjhtYTJ4ckMzRXZNU1JfM2l6cDYxNmZaUHhaN2ctbWk2bUNkaUVkMUt1R0dkSU5iNkhoRE5Rc1NETDJBQUg1MmFnQzh6dHgyTFJPMEtaY2U3Y1VkbXFOVkMxVHJSSmZEZzRTOVNoRDY2RGtGM2MxTDlnbUU3YmJhSWtadHB5c204UWZaM25rTkoxdVVhUS01eFcydw?oc=5",
+   "query": "\"TailorMed\" OR \"PulseNmore\" OR \"Alpha Tau Medical\" OR \"IMMA Health\"",
+   "found": "2026-10-30",
+   "score": 45,
+   "why": "health: medical; on her map: Alpha Tau Medical"
+  }
+ ]
 };
