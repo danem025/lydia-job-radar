@@ -84,6 +84,25 @@ const KEY = "radar-tracking-v1";
 let track = {};
 try { track = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch(e) { track = {}; }
 function save(){ try { localStorage.setItem(KEY, JSON.stringify(track)); } catch(e) {} }
+// Server sync (Cloudflare KV). Falls back to this browser only if the API is not available.
+let SYNC = false;
+const pending = {};
+function push(k){
+  if(!SYNC) return;
+  clearTimeout(pending[k]);
+  pending[k] = setTimeout(() => fetch("api/track", {method:"POST", headers:{"content-type":"application/json"},
+    body: JSON.stringify({key:k, value: track[k] ?? null})}).catch(()=>{}), 600);
+}
+async function loadServer(){
+  try {
+    const r = await fetch("api/track", {cache:"no-store"});
+    if(!r.ok) return;
+    const server = await r.json();
+    // first sync: send anything only stored locally
+    Object.keys(track).forEach(k => { if(!(k in server)) { server[k]=track[k]; SYNC=true; push(k); } });
+    track = server; SYNC = true; save(); render();
+  } catch(e) {}
+}
 const tid = (kind, row) => kind + ":" + row.name;
 const status = (kind, row) => (track[tid(kind,row)]||{}).status || row.status || "To check";
 
@@ -241,7 +260,7 @@ function bindRadar(){
   if(rh) rh.onchange=()=>{RF.hide=rh.checked;render();};
   document.querySelectorAll(".rb").forEach(b=>b.onclick=()=>{
     const k="radar:"+b.dataset.id; const cur=(track[k]||{}).state;
-    track[k]={state: cur===b.dataset.s ? "" : b.dataset.s}; save(); render();
+    track[k]={state: cur===b.dataset.s ? "" : b.dataset.s}; save(); push(k); render();
   });
 }
 function headhuntersView(rows){
@@ -290,10 +309,10 @@ function openItem(kind, i){
       <label>Status</label><select id="st">${STATUSES.map(s=>`<option ${s===status(kind,r)?"selected":""}>${s}</option>`).join("")}</select>
       <label>Follow up on</label><input type="date" id="fu" value="${esc(t.followup||"")}">
       <label>My notes</label><textarea id="nt" placeholder="Who I talked to, next step…">${esc(t.notes||"")}</textarea>
-      <div class="note">Saved in this browser for now. Sync across devices comes with the next version.</div>
+      <div class="note">${SYNC ? "Synced: Dany and Lydia see the same notes on every device." : "Saved in this browser only (sync not available)."}</div>
     </div>`;
   document.body.classList.add("open");
-  const upd = () => { track[tid(kind,r)] = {status:st.value, followup:fu.value, notes:nt.value}; save(); renderTabs(); };
+  const upd = () => { track[tid(kind,r)] = {status:st.value, followup:fu.value, notes:nt.value}; save(); push(tid(kind,r)); renderTabs(); };
   const st=document.getElementById("st"), fu=document.getElementById("fu"), nt=document.getElementById("nt");
   st.onchange = upd; fu.onchange = upd; nt.oninput = upd;
   document.getElementById("x").onclick = closeItem;
@@ -304,6 +323,7 @@ document.getElementById("shade").onclick = closeItem;
 document.addEventListener("keydown", e => { if(e.key==="Escape") closeItem(); });
 window.addEventListener("hashchange", () => { const v=location.hash.slice(1); if(VIEWS[v]){ view=v; render(); } });
 render();
+loadServer();
 </script>
 </body>
 </html>
