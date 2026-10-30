@@ -22,6 +22,7 @@ RAW.mkdir(parents=True, exist_ok=True)
 TOKEN = os.environ.get("APIFY_TOKEN", "")
 BUDGET = float(os.environ.get("BUDGET_USD", "3.0"))
 ACTOR_COMPANIES = "harvestapi/linkedin-company-search"
+ACTOR_EMPLOYEES = "harvestapi/linkedin-company-employees"
 BASE = "https://api.apify.com/v2"
 spent = 0.0
 
@@ -385,6 +386,101 @@ def main(mode):
     log(f"headhunters: +{a}, total {len(eh)}")
 
 
+EMP_TITLES = ["COO", "Chief Operating Officer", "Chief of Staff", "VP Operations", "VP Business Operations", "Head of Operations",
+              "Chief Business Officer", "VP Strategy", "Head of Strategy", "General Manager", "Business Operations Manager"]
+
+
+def flat(o):
+    return json.dumps(o, ensure_ascii=False)
+
+
+def apply_enrichment(rows, top, det, emp):
+    by_slug = {slug(r["linkedin"]): r for r in top}
+    # company details: size, founding, website, funding
+    for d in det:
+        r = by_slug.get(slug(d.get("linkedinUrl", "")) or (d.get("universalName") or "").lower())
+        if not r:
+            continue
+        lo, hi, label = get_size(d)
+        if label:
+            r["headcount"] = label
+        if d.get("website") and not r.get("website"):
+            r["website"] = d["website"].replace("https://", "").replace("http://", "").rstrip("/")
+        f = (d.get("foundedOn") or {}).get("year") if isinstance(d.get("foundedOn"), dict) else None
+        fd = d.get("fundingData")
+        if isinstance(fd, dict) and fd:
+            lr = fd.get("lastFundingRound") or fd.get("lastRound") or {}
+            if isinstance(lr, dict) and lr:
+                r["last_round"] = " ".join(str(x) for x in [lr.get("fundingType") or lr.get("roundType") or lr.get("type"), lr.get("moneyRaised") or lr.get("amount"),
+                                                           lr.get("announcedOn") or lr.get("date")] if x)[:80]
+                inv = lr.get("leadInvestors") or lr.get("investors") or []
+                names = [i.get("name") if isinstance(i, dict) else str(i) for i in inv]
+                if names:
+                    r["investors_known"] = ", ".join(n for n in names if n)[:160]
+            elif fd.get("numFundingRounds") or fd.get("totalFundingRaised"):
+                r["last_round"] = f"funding rounds: {fd.get('numFundingRounds', '?')}"
+        extra = []
+        if f:
+            extra.append(f"founded {f}")
+        if d.get("specialities"):
+            extra.append("specialities: " + ", ".join((d.get("specialities") or [])[:5]))
+        if extra:
+            r["notes"] = "Auto-found; " + "; ".join(extra)
+        r["confidence"] = "Medium" if (label and (r.get("last_round") or r.get("investors_known"))) else "Low"
+        # a better fit score now that we know the size
+        base = int(r.get("fit") or 0)
+        if lo is not None:
+            base += 25 if 5 <= lo <= 200 else 10 if 200 < lo <= 500 else -50 if lo > 1000 else -10 if lo < 5 else 0
+        r["fit"] = str(base + (10 if r.get("last_round") else 0))
+    # business leaders
+    checked = {slug(u) for u in os.environ.get("EMP_CHECKED", "").split(",") if u}
+    found = {}
+    for p in emp:
+        cp = flat(p.get("currentPosition") or p.get("currentPositions") or p.get("experience", [])[:1])
+        name = " ".join(x for x in [p.get("firstName"), p.get("lastName")] if x) or p.get("name", "")
+        title = p.get("headline") or p.get("position") or ""
+        for sl in by_slug:
+            if f"/company/{sl}" in cp.lower():
+                found.setdefault(sl, []).append(f"{name} ({title[:50]})")
+    for sl, r in by_slug.items():
+        if sl in found:
+            r["business_leader_in_place"] = "Yes: " + "; ".join(found[sl][:2])
+        elif not r.get("business_leader_in_place") or r["business_leader_in_place"] == "To check":
+            r["business_leader_in_place"] = "None found on LinkedIn" if sl in EMP_DONE else "To check"
+    return len(found)
+
+
+EMP_DONE = set()
+
+
+def enrich(mode):
+    cp = ROOT / "data" / "companies.csv"
+    rows = read_csv(cp)
+    cand = [r for r in rows if r.get("source") == "linkedin-search" and r.get("linkedin") and r.get("commute_zone") in ("Yes", "Borderline", "To check")]
+    cand.sort(key=lambda r: -int(r.get("fit") or 0))
+    top = cand[:100]
+    urls = [r["linkedin"] for r in top]
+    if mode == "enrich":
+        _, det = apify("harvestapi/linkedin-company", {"companies": urls})
+        json.dump(det, open(RAW / "details_raw.json", "w"), ensure_ascii=False, indent=1)
+        _, emp = apify(ACTOR_EMPLOYEES, {"profileScraperMode": "Short ($4 per 1k)", "companies": urls[:70], "jobTitles": EMP_TITLES, "maxItems": 90})
+        json.dump(emp, open(RAW / "employees_raw.json", "w"), ensure_ascii=False, indent=1)
+    else:
+        det = json.load(open(RAW / "details_raw.json"))
+        emp = json.load(open(RAW / "employees_raw.json"))
+    for r in top[:70]:
+        EMP_DONE.add(slug(r["linkedin"]))
+    n = apply_enrichment(rows, top, det, emp)
+    write_csv(cp, rows, list(rows[0].keys()))
+    log(f"enrich: {len(det)} details, {len(emp)} profiles, {n} companies with a business leader; spent {spent:.3f} USD")
+    if det:
+        log("details keys:", sorted(det[0].keys()))
+        log("fundingData sample:", flat([d.get("fundingData") for d in det if d.get("fundingData")][:2])[:700])
+    if emp:
+        log("employee keys:", sorted(emp[0].keys()))
+        log("employee sample:", flat(emp[0])[:700])
+
+
 def locprobe():
     variants = {
         "A Israel": ["Israel"],
@@ -399,9 +495,11 @@ def locprobe():
 
 
 if __name__ == "__main__":
-    if not TOKEN and (len(sys.argv) < 2 or sys.argv[1] != "rebuild"):
+    if not TOKEN and (len(sys.argv) < 2 or sys.argv[1] not in ("rebuild", "enrich_parse")):
         sys.exit("APIFY_TOKEN missing")
     if len(sys.argv) > 1 and sys.argv[1] == "locprobe":
         locprobe()
+    elif len(sys.argv) > 1 and sys.argv[1] in ("enrich", "enrich_parse"):
+        enrich(sys.argv[1])
     else:
         main(sys.argv[1] if len(sys.argv) > 1 else "probe")

@@ -120,7 +120,7 @@
   ],
   "greenhouse_boards": [],
   "lever_boards": [],
-  "apify_posts_actor": "harvestapi/linkedin-post-search",
+  "apify_posts_actor": "",
   "apify_posts_input": {
     "searchQueries": [
       "hiring \"chief of staff\" Israel health",

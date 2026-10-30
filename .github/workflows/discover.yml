@@ -7,7 +7,7 @@ on:
         description: "probe (tiny test) or full (real run, uses Apify credit)"
         default: "probe"
         type: choice
-        options: [probe, locprobe, full]
+        options: [probe, locprobe, full, enrich]
       budget_usd:
         description: "Max Apify spend for this run (USD)"
         default: "3.0"
