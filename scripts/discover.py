@@ -481,6 +481,40 @@ def enrich(mode):
         log("employee sample:", flat(emp[0])[:700])
 
 
+def enrich_emp(mode):
+    """Look for COO / Chief of Staff / ops leaders at the best-fit companies. Free Apify plan: 20 companies and 25 profiles per run."""
+    cp = ROOT / "data" / "companies.csv"
+    rows = read_csv(cp)
+    for r in rows:  # undo the wrong "None found" labels from the first attempt
+        if (r.get("business_leader_in_place") or "").startswith("None found") and r.get("source") == "linkedin-search":
+            r["business_leader_in_place"] = "To check"
+    cand = [r for r in rows if r.get("source") == "linkedin-search" and r.get("linkedin") and r.get("headcount") and r.get("commute_zone") in ("Yes", "Borderline")]
+    cand.sort(key=lambda r: -int(r.get("fit") or 0))
+    top = cand[:40]
+    chunks = [top[i:i + 20] for i in range(0, len(top), 20)]
+    if mode == "enrich_emp":
+        emp = []
+        for ch in chunks:
+            st, items = apify(ACTOR_EMPLOYEES, {"profileScraperMode": "Short ($4 per 1k)", "companies": [r["linkedin"] for r in ch],
+                                                "jobTitles": EMP_TITLES, "maxItems": 25})
+            emp += items
+            if items:
+                for r in ch:
+                    EMP_DONE.add(slug(r["linkedin"]))
+        json.dump(emp, open(RAW / "employees_raw.json", "w"), ensure_ascii=False, indent=1)
+    else:
+        emp = json.load(open(RAW / "employees_raw.json"))
+        if emp:
+            for r in top:
+                EMP_DONE.add(slug(r["linkedin"]))
+    n = apply_enrichment(rows, top, [], emp)
+    write_csv(cp, rows, list(rows[0].keys()))
+    log(f"enrich_emp: {len(emp)} profiles, {n} companies with a business leader; spent {spent:.3f} USD")
+    if emp:
+        log("employee keys:", sorted(emp[0].keys()))
+        log("employee sample:", flat(emp[0])[:900])
+
+
 def locprobe():
     variants = {
         "A Israel": ["Israel"],
@@ -499,7 +533,9 @@ if __name__ == "__main__":
         sys.exit("APIFY_TOKEN missing")
     if len(sys.argv) > 1 and sys.argv[1] == "locprobe":
         locprobe()
-    elif len(sys.argv) > 1 and sys.argv[1] in ("enrich", "enrich_parse"):
+    elif len(sys.argv) > 1 and sys.argv[1] in ("enrich", "enrich_parse_old"):
         enrich(sys.argv[1])
+    elif len(sys.argv) > 1 and sys.argv[1] in ("enrich_emp", "enrich_parse"):
+        enrich_emp(sys.argv[1])
     else:
         main(sys.argv[1] if len(sys.argv) > 1 else "probe")
