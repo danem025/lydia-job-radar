@@ -1,8 +1,43 @@
-  harvestapi/linkedin-company-search: SUCCEEDED, 6 items, total spent 0.001 USD
-LOC A Israel: total=441 sample=['Aliso Viejo, California', 'Encino, California', 'Brookline, Massachusetts', 'Salt Lake City, Utah', 'Singapore', 'Eden Prairie, MN']
-  harvestapi/linkedin-company-search: SUCCEEDED, 6 items, total spent 0.014 USD
-LOC B districts: total=680 sample=['Tel Aviv', '', 'Tel Aviv, Tel-Aviv District', 'Bethpage, NY, New York', 'Aliso Viejo, California', 'Tel Aviv']
-  harvestapi/linkedin-company-search: SUCCEEDED, 0 items, total spent 0.015 USD
-LOC C cities: total=None sample=[]
-  harvestapi/linkedin-company-search: SUCCEEDED, 0 items, total spent 0.016 USD
-LOC D metro: total=None sample=[]
+== companies
+  harvestapi/linkedin-company-search: SUCCEEDED, 5 items, total spent 0.001 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 6 items, total spent 0.002 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 12 items, total spent 0.003 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 318 items, total spent 0.630 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 300 items, total spent 1.231 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 4 items, total spent 1.232 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 6 items, total spent 1.245 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 18 items, total spent 1.246 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 2 items, total spent 1.247 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 23 items, total spent 1.294 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 0 items, total spent 1.295 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 10 items, total spent 1.296 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 30 items, total spent 1.297 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 29 items, total spent 1.356 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 3 items, total spent 1.363 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 101 items, total spent 1.564 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 142 items, total spent 1.811 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 78 items, total spent 1.968 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 104 items, total spent 2.167 USD
+section cap 2.0 USD reached, skipping the rest
+== vcs
+  harvestapi/linkedin-company-search: SUCCEEDED, 198 items, total spent 2.468 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 48 items, total spent 2.469 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 51 items, total spent 2.570 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 28 items, total spent 2.571 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 5 items, total spent 2.582 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 143 items, total spent 2.783 USD
+section cap 0.5 USD reached, skipping the rest
+== headhunters
+  harvestapi/linkedin-company-search: SUCCEEDED, 100 items, total spent 2.904 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 16 items, total spent 2.905 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 21 items, total spent 2.948 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 2 items, total spent 2.953 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 18 items, total spent 2.954 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 27 items, total spent 2.955 USD
+  harvestapi/linkedin-company-search: SUCCEEDED, 40 items, total spent 3.036 USD
+budget reached (3.04 USD), skipping harvestapi/linkedin-company-search
+budget reached (3.04 USD), skipping harvestapi/linkedin-company-search
+raw: 962 companies, 401 vc-ish, 169 headhunter-ish; spent 3.04 USD
+companies: +745, total 768
+vcs: +298, total 318
+headhunters: +108, total 108
