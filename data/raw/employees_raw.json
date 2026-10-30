@@ -1,1 +1,4198 @@
-[]
+[
+ {
+  "id": "ACwAAABUnOoB9F2k1zXn-lXoZDNgmv3_jvWR0Kg",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAABUnOoB9F2k1zXn-lXoZDNgmv3_jvWR0Kg",
+  "firstName": "Mike",
+  "lastName": "Telem",
+  "openProfile": false,
+  "premium": true,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 7,
+     "numMonths": 3
+    },
+    "companyName": "Kemtai",
+    "description": "Kemtai is a computer vision exercise platform for fitness, physiotherapy & recovery. It analyzes human motion, provides real-time feedback, corrective guidance and runs on any device with a camera. Kemtai provides partners with a rich API framework and thousands of potential exercises.",
+    "title": "Co-Founder & Chief Business Officer",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:42125918",
+     "name": "Kemtai",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQFrw5VJeA1GQg/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630521371634?e=1795046400&v=beta&t=FeCJyKbxf3msclUem-yQznZkRITYuHCzZ73KsbBcqZY",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630521371634?e=1795046400&v=beta&t=7w56Xp7IG3rIDjgSjB3V2t5tmn4mncftLiUcUPyWdYo",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630521371634?e=1795046400&v=beta&t=apV8ZoiAVZLk5-HgLexs-hz9GwSYCSwh5FClcPXCHbA",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "Petah Tikva, Center District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 7,
+     "numMonths": 3
+    },
+    "startedOn": {
+     "month": 8,
+     "year": 2019
+    },
+    "companyId": "42125918",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/42125918"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4D03AQEbAcsSvIJcwQ/profile-displayphoto-crop_800_800/B4DZe7ycdsH4AQ-/0/1751202253282?e=1795046400&v=beta&t=mCFWJpJCljkkAVn4SuboPG77eYgZqLTwg_gXYB4mCc0",
+  "location": {
+   "linkedinText": "Givat Shmuel, Center District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 14,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/nanox-ai/",
+     "https://www.linkedin.com/company/dover-medical-&-scientific-equipment/",
+     "https://www.linkedin.com/company/cognishine-therapy-and-education-ltd/",
+     "https://www.linkedin.com/company/sweetch/",
+     "https://www.linkedin.com/company/ht-bioimaging/",
+     "https://www.linkedin.com/company/kemtai/",
+     "https://www.linkedin.com/company/medial-earlysign/",
+     "https://www.linkedin.com/company/mentaily/",
+     "https://www.linkedin.com/company/outsense/",
+     "https://www.linkedin.com/company/cordio-medical/",
+     "https://www.linkedin.com/company/wotch-health/",
+     "https://www.linkedin.com/company/avamindme/",
+     "https://www.linkedin.com/company/monitor-innovative-telemedicine/",
+     "https://www.linkedin.com/company/medisparks/",
+     "https://www.linkedin.com/company/medlife-dhs/",
+     "https://www.linkedin.com/company/vectorious-medical-technologies/",
+     "https://www.linkedin.com/company/oxitone-medical/",
+     "https://www.linkedin.com/company/laminate-medical/",
+     "https://www.linkedin.com/company/append-medical/",
+     "https://www.linkedin.com/company/ivt-medical/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:06.941Z"
+  }
+ },
+ {
+  "id": "ACwAADqZ-rEBRS8vmTe2Ezlilua8JK_GAAOHDUo",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAADqZ-rEBRS8vmTe2Ezlilua8JK_GAAOHDUo",
+  "firstName": "Chen",
+  "lastName": "Markus",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 1,
+     "numMonths": 4
+    },
+    "companyName": "Mentaily",
+    "title": "General Manager",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:105768023",
+     "name": "Mentaily",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D4D0BAQEYA6RWDYqX9w/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1734338338124?e=1795046400&v=beta&t=JgLzEbHY60ouFh5KtNwGkWUYJakYr4KqglynKzSFek8",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1734338338124?e=1795046400&v=beta&t=2MeS1GW-1CQ0RlKfdeIkGytTobqhLYk3XiNV6evmx3o",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1734338338124?e=1795046400&v=beta&t=hPRIwX7yZWTKz_s5YyBQ40qB85tjoslntuTg-Lh24LU",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Mental Health Care",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 1,
+     "numMonths": 6
+    },
+    "startedOn": {
+     "month": 7,
+     "year": 2025
+    },
+    "companyId": "105768023",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/105768023"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C4E03AQH1BjnglBUXkg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1647840062126?e=1795046400&v=beta&t=nFS7BD4VFjKFiwI6qSzapvfDjxtaI2Ax_FsXgtetB1o",
+  "location": {
+   "linkedinText": "Tel Aviv District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 14,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/nanox-ai/",
+     "https://www.linkedin.com/company/dover-medical-&-scientific-equipment/",
+     "https://www.linkedin.com/company/cognishine-therapy-and-education-ltd/",
+     "https://www.linkedin.com/company/sweetch/",
+     "https://www.linkedin.com/company/ht-bioimaging/",
+     "https://www.linkedin.com/company/kemtai/",
+     "https://www.linkedin.com/company/medial-earlysign/",
+     "https://www.linkedin.com/company/mentaily/",
+     "https://www.linkedin.com/company/outsense/",
+     "https://www.linkedin.com/company/cordio-medical/",
+     "https://www.linkedin.com/company/wotch-health/",
+     "https://www.linkedin.com/company/avamindme/",
+     "https://www.linkedin.com/company/monitor-innovative-telemedicine/",
+     "https://www.linkedin.com/company/medisparks/",
+     "https://www.linkedin.com/company/medlife-dhs/",
+     "https://www.linkedin.com/company/vectorious-medical-technologies/",
+     "https://www.linkedin.com/company/oxitone-medical/",
+     "https://www.linkedin.com/company/laminate-medical/",
+     "https://www.linkedin.com/company/append-medical/",
+     "https://www.linkedin.com/company/ivt-medical/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:07.024Z"
+  }
+ },
+ {
+  "id": "ACwAAAjS1hsBCMsM9ok2V_LlOfcbH-pndy6c6_w",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAjS1hsBCMsM9ok2V_LlOfcbH-pndy6c6_w",
+  "firstName": "Adi",
+  "lastName": "Topaz",
+  "summary": "As a COO and Managing Director for the United Kingdom and Ireland (UK&I) at Cognishine, I lead the company's operations and growth. Cognishine is an intervention platform that serves speech-language pathologists, occupational therapists, and healthcare practitioners who specialize in clients facing challenges in cognition, language, speech, and social-emotional development. \n\nWith over 10 years of experience in product leadership, AI, and digital marketing, I am passionate about creating and delivering impactful and personalised solutions that enhance therapeutic outcomes and customer satisfaction. I have developed a global consumer behavior dashboard to visualize the impact of various factors on shopping trends, and established a trusted guide to help customers adapt to Apple Mail Privacy Protection. I am also an external advisor to ExperiRace, a pioneering startup that aims to become the world's premier collaborative broadcasting platform for outdoor events.",
+  "openProfile": false,
+  "premium": true,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 2,
+     "numMonths": 6
+    },
+    "companyName": "Cognishine",
+    "description": "As a COO at Cognishine, I am responsible for overseeing and driving the company's operations and growth globally.\n\nCognishine serves as an intervention platform catering to speech language therapists, occupational therapists, and other healthcare practitioners specializing in clients facing challenges in four core domains: Cognition, Language, Speech, and Social-Emotional development. Crafted to enhance therapeutic outcomes, Cognishine's activities integrate a rich array of readily accessible materials, featuring real-life images and videos tailored to the unique needs, preferences, and areas of interest of individual clients.",
+    "title": "Chief Operating Officer",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:43301375",
+     "name": "Cognishine",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D4E0BAQGE1509Fj6QAQ/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B4EZdEjhkSHQAY-/0/1749201853036/cognishine_therapy_and_education_ltd_logo?e=1795046400&v=beta&t=L-14dlpFtojQd39f8KuvVEit1xyRL0feeGs-BXqmLjc",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B4EZdEjhkSHQAI-/0/1749201853036/cognishine_therapy_and_education_ltd_logo?e=1795046400&v=beta&t=uLyPTgYVWrwK4DCJ621XhK_t8eLwJaQRo5S48nSH5Uw",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B4EZdEjhkSHQAQ-/0/1749201853036/cognishine_therapy_and_education_ltd_logo?e=1795046400&v=beta&t=U5KyRzq5QF-9uOBee_wJS7aVgBTrledRdKP4sjNxzhA",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 3
+    },
+    "startedOn": {
+     "month": 5,
+     "year": 2024
+    },
+    "companyId": "43301375",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/43301375"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4E03AQH0Zv_wJeP12A/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1687167586820?e=1795046400&v=beta&t=YI5SNETZ0CngtBONJ7dtXHlHeP3Kg-YLJX47CwcXz0k",
+  "location": {
+   "linkedinText": "London Area, United Kingdom"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 14,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/nanox-ai/",
+     "https://www.linkedin.com/company/dover-medical-&-scientific-equipment/",
+     "https://www.linkedin.com/company/cognishine-therapy-and-education-ltd/",
+     "https://www.linkedin.com/company/sweetch/",
+     "https://www.linkedin.com/company/ht-bioimaging/",
+     "https://www.linkedin.com/company/kemtai/",
+     "https://www.linkedin.com/company/medial-earlysign/",
+     "https://www.linkedin.com/company/mentaily/",
+     "https://www.linkedin.com/company/outsense/",
+     "https://www.linkedin.com/company/cordio-medical/",
+     "https://www.linkedin.com/company/wotch-health/",
+     "https://www.linkedin.com/company/avamindme/",
+     "https://www.linkedin.com/company/monitor-innovative-telemedicine/",
+     "https://www.linkedin.com/company/medisparks/",
+     "https://www.linkedin.com/company/medlife-dhs/",
+     "https://www.linkedin.com/company/vectorious-medical-technologies/",
+     "https://www.linkedin.com/company/oxitone-medical/",
+     "https://www.linkedin.com/company/laminate-medical/",
+     "https://www.linkedin.com/company/append-medical/",
+     "https://www.linkedin.com/company/ivt-medical/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:07.071Z"
+  }
+ },
+ {
+  "id": "ACwAAASEAQEBRGTwEkstaFdcNmrFNMdXaPE4Co0",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAASEAQEBRGTwEkstaFdcNmrFNMdXaPE4Co0",
+  "firstName": "Amihay",
+  "lastName": "Shraga",
+  "summary": "VP Operations &amp; Technology Engineering | 20+ Years ExperienceWith over two decades of experience in the Medical Device industry, I bridge the gap between advanced engineering and operational scale-up. ",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 4
+    },
+    "companyName": "Vectorious Medical Technologies",
+    "description": "Leading engineering, supply chain, and manufacturing, specializing in advanced technology and process engineering.\n\nCore Responsibilities:\nOverseeing engineering teams in developing cutting-edge technologies.\nManaging complex supply chains with subcontractors and vendors.\nDirecting manufacturing to ensure efficiency and quality.\nLeading high-performing multidisciplinary teams.\nEnsuring regulatory compliance and enhancing quality.\nDriving productivity and operational efficiency.\nManaging large budgets.\n\nKey Achievements:\nIncreased productivity tenfold.\nLed innovation and quality enhancement.\nImplemented advanced test methods and process validations, significantly improving product quality and production processes.",
+    "title": "VP Operations",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:5395385",
+     "name": "Vectorious Medical Technologies",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQEaLcMRDBLw0g/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630484063821/vectorious_medical_technologies_logo?e=1795046400&v=beta&t=fEbNGetLps-WESXoLvtnYOmTZSt_nwlC1gCvbMcSH50",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630484063821/vectorious_medical_technologies_logo?e=1795046400&v=beta&t=3biwyOdJXqH-uRSAaJBzpJ0QkKYz0Y_E-o-2fmyA9z8",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630484063821/vectorious_medical_technologies_logo?e=1795046400&v=beta&t=e1AqWJ4jo7Lw-HjF95-KWyDcjheF5ep7q7CLh2DV2DQ",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 5,
+     "numMonths": 2
+    },
+    "startedOn": {
+     "month": 11,
+     "year": 2022
+    },
+    "companyId": "5395385",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/5395385"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4D03AQE-sEoRi-OzCw/profile-displayphoto-crop_800_800/B4DZlH_iaLH0AI-/0/1757849462840?e=1795046400&v=beta&t=rqHxoIOdLkkcPYxdDbodMdPcI99eClfneYDqcAb3Qfk",
+  "location": {
+   "linkedinText": "Tel Aviv District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 14,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/nanox-ai/",
+     "https://www.linkedin.com/company/dover-medical-&-scientific-equipment/",
+     "https://www.linkedin.com/company/cognishine-therapy-and-education-ltd/",
+     "https://www.linkedin.com/company/sweetch/",
+     "https://www.linkedin.com/company/ht-bioimaging/",
+     "https://www.linkedin.com/company/kemtai/",
+     "https://www.linkedin.com/company/medial-earlysign/",
+     "https://www.linkedin.com/company/mentaily/",
+     "https://www.linkedin.com/company/outsense/",
+     "https://www.linkedin.com/company/cordio-medical/",
+     "https://www.linkedin.com/company/wotch-health/",
+     "https://www.linkedin.com/company/avamindme/",
+     "https://www.linkedin.com/company/monitor-innovative-telemedicine/",
+     "https://www.linkedin.com/company/medisparks/",
+     "https://www.linkedin.com/company/medlife-dhs/",
+     "https://www.linkedin.com/company/vectorious-medical-technologies/",
+     "https://www.linkedin.com/company/oxitone-medical/",
+     "https://www.linkedin.com/company/laminate-medical/",
+     "https://www.linkedin.com/company/append-medical/",
+     "https://www.linkedin.com/company/ivt-medical/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:07.113Z"
+  }
+ },
+ {
+  "id": "ACwAAAKB788Bn6X3aT5qF-1LYuJiFlIGcVtcQis",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAKB788Bn6X3aT5qF-1LYuJiFlIGcVtcQis",
+  "firstName": "Oren",
+  "lastName": "Dover",
+  "openProfile": false,
+  "premium": true,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 8
+    },
+    "companyName": "Dover medical & Scientific Equipment Ltd",
+    "title": "General Manager",
+    "current": true,
+    "tenureAtCompany": {
+     "numYears": 8
+    },
+    "startedOn": {
+     "month": 11,
+     "year": 2018
+    }
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C4E03AQHePI7_tk_kdg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1564462430591?e=1795046400&v=beta&t=ed6PyhUhJ-0vqMoMMxvtKEwrGyRSNHBpgII9M6yK-8Y",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 14,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/nanox-ai/",
+     "https://www.linkedin.com/company/dover-medical-&-scientific-equipment/",
+     "https://www.linkedin.com/company/cognishine-therapy-and-education-ltd/",
+     "https://www.linkedin.com/company/sweetch/",
+     "https://www.linkedin.com/company/ht-bioimaging/",
+     "https://www.linkedin.com/company/kemtai/",
+     "https://www.linkedin.com/company/medial-earlysign/",
+     "https://www.linkedin.com/company/mentaily/",
+     "https://www.linkedin.com/company/outsense/",
+     "https://www.linkedin.com/company/cordio-medical/",
+     "https://www.linkedin.com/company/wotch-health/",
+     "https://www.linkedin.com/company/avamindme/",
+     "https://www.linkedin.com/company/monitor-innovative-telemedicine/",
+     "https://www.linkedin.com/company/medisparks/",
+     "https://www.linkedin.com/company/medlife-dhs/",
+     "https://www.linkedin.com/company/vectorious-medical-technologies/",
+     "https://www.linkedin.com/company/oxitone-medical/",
+     "https://www.linkedin.com/company/laminate-medical/",
+     "https://www.linkedin.com/company/append-medical/",
+     "https://www.linkedin.com/company/ivt-medical/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:07.161Z"
+  }
+ },
+ {
+  "id": "ACwAAABQE3MBWTn0OsCYR6ktANwfk_96sn16OnY",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAABQE3MBWTn0OsCYR6ktANwfk_96sn16OnY",
+  "firstName": "Itai",
+  "lastName": "Katzir",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 6,
+     "numMonths": 11
+    },
+    "companyName": "Medial EarlySign",
+    "description": "Medial Earlysign helps clients via machine learning and AI ,with their early detection and prevention of high-burden diseases using existing, routine EHR data.\n\nOperational and Financial Oversight:\nEnsuring the smooth running of day-to-day business operations.\nOverseeing financial management, budgeting, and reporting.\nManaging IT and legal aspects of the business, ensuring compliance and operational efficiency.\n\nUK Sales and Business Development:\n\nLeading the UK sales team to drive revenue growth.\nFostering relationships with key stakeholders, particularly within the NHS (National Health Service).\nIdentifying new business opportunities and expanding the company's presence within the UK healthcare market.\n\nGlobal Channel and Distributor Management:\n\nManaging relationships with global distribution partners, especially Roche.\nOverseeing distribution strategies to ensure alignment with corporate goals and market demands.\nMonitoring and enhancing the effectiveness of global channels.",
+    "title": "COO, CFO , Chief Commercial Officer EU",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:7959149",
+     "name": "Medial EarlySign",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C560BAQHJodHkqR6yYg/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1631315092445?e=1795046400&v=beta&t=n5Gi0PCGFwfFJX6z7PermewwX73l1WSYoMtbwQUlBXs",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1631315092445?e=1795046400&v=beta&t=S-c8KILZhvGUiYFI-e7ovt-_pbMKyL4raO6iuLaNnvs",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1631315092445?e=1795046400&v=beta&t=e_0gwzFjSIrVtCOCSfRF_2v_ggd0b3OTlGxZIgmJPLk",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "Hod HaSharon, Center District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 9,
+     "numMonths": 4
+    },
+    "startedOn": {
+     "month": 12,
+     "year": 2019
+    },
+    "companyId": "7959149",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/7959149"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4E03AQG-kc_idvo_Tw/profile-displayphoto-crop_800_800/B4EZ7BTpTAJgAM-/0/1781359613359?e=1795046400&v=beta&t=sWsTJMnCERPnvQNNqeu15XOqsd_DL39XWh7j3qgSCro",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 14,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/nanox-ai/",
+     "https://www.linkedin.com/company/dover-medical-&-scientific-equipment/",
+     "https://www.linkedin.com/company/cognishine-therapy-and-education-ltd/",
+     "https://www.linkedin.com/company/sweetch/",
+     "https://www.linkedin.com/company/ht-bioimaging/",
+     "https://www.linkedin.com/company/kemtai/",
+     "https://www.linkedin.com/company/medial-earlysign/",
+     "https://www.linkedin.com/company/mentaily/",
+     "https://www.linkedin.com/company/outsense/",
+     "https://www.linkedin.com/company/cordio-medical/",
+     "https://www.linkedin.com/company/wotch-health/",
+     "https://www.linkedin.com/company/avamindme/",
+     "https://www.linkedin.com/company/monitor-innovative-telemedicine/",
+     "https://www.linkedin.com/company/medisparks/",
+     "https://www.linkedin.com/company/medlife-dhs/",
+     "https://www.linkedin.com/company/vectorious-medical-technologies/",
+     "https://www.linkedin.com/company/oxitone-medical/",
+     "https://www.linkedin.com/company/laminate-medical/",
+     "https://www.linkedin.com/company/append-medical/",
+     "https://www.linkedin.com/company/ivt-medical/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:07.221Z"
+  }
+ },
+ {
+  "id": "ACwAAADIe_EBEhOgbEkrWEZpRcd4BXB0ThoSt8M",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAADIe_EBEhOgbEkrWEZpRcd4BXB0ThoSt8M",
+  "firstName": "Iddo Michael",
+  "lastName": "Gescheit",
+  "summary": "A customer-centric business leader with a strong technical background and over 15 years of experience in building complex multidisciplinary ventures. I had the privilege of being part of a full venture-building cycle: from establishing a startup, building a product, raising $30M, growing the company to 150 employees, and eventually selling the company to a multinational for $200M. With a passion to continue and create, I co-founded a company based on IP licensed from academia and grew it as CEO toward commercialization. In recent years, I’ve been focusing on building SAAS solutions - both as an operator and as an investor and currently work with companies as a consultant to help them grow their business.  \n\nWhen I’m not at work, I enjoy being with my family, playing the piano, and practicing yoga.\n\nAlways curious to meet new people and learn new things! \nFeel free to send me a message or reach out via email: iddo.gescheit@gmail.com.\n\nSpecialties: strategy development, business development, sales, partnerships development, account management, team building, executive leadership, strategic thinking, and communication.",
+  "openProfile": false,
+  "premium": true,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 3,
+     "numMonths": 4
+    },
+    "companyName": "Wotch Health",
+    "title": "General Manager, North America",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:80519563",
+     "name": "Wotch",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQHdelaDkwBpqQ/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1648716791125/wotch_health_logo?e=1795046400&v=beta&t=ri6fTdUNJ0a1S1oo2WLrYc8jYMaHrKqk1MxTiA_8XB4",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1648716791125/wotch_health_logo?e=1795046400&v=beta&t=DoYZip9OKfxwdWDjT7oXlS4kOS64LVSh-MRROIBP3_E",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1648716791125/wotch_health_logo?e=1795046400&v=beta&t=JzaxICLwn-V4kfqKYqGPYxadHRjkD8ROpFbbaoclERU",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 3,
+     "numMonths": 4
+    },
+    "startedOn": {
+     "month": 7,
+     "year": 2023
+    },
+    "companyId": "80519563",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/80519563"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4D03AQFzJczANwU0qA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1728873800130?e=1795046400&v=beta&t=Nm5ahTDREZohvgR3qTheAZMz0hm_1UN4OH5h38nBNls",
+  "location": {
+   "linkedinText": "United States"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 14,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/nanox-ai/",
+     "https://www.linkedin.com/company/dover-medical-&-scientific-equipment/",
+     "https://www.linkedin.com/company/cognishine-therapy-and-education-ltd/",
+     "https://www.linkedin.com/company/sweetch/",
+     "https://www.linkedin.com/company/ht-bioimaging/",
+     "https://www.linkedin.com/company/kemtai/",
+     "https://www.linkedin.com/company/medial-earlysign/",
+     "https://www.linkedin.com/company/mentaily/",
+     "https://www.linkedin.com/company/outsense/",
+     "https://www.linkedin.com/company/cordio-medical/",
+     "https://www.linkedin.com/company/wotch-health/",
+     "https://www.linkedin.com/company/avamindme/",
+     "https://www.linkedin.com/company/monitor-innovative-telemedicine/",
+     "https://www.linkedin.com/company/medisparks/",
+     "https://www.linkedin.com/company/medlife-dhs/",
+     "https://www.linkedin.com/company/vectorious-medical-technologies/",
+     "https://www.linkedin.com/company/oxitone-medical/",
+     "https://www.linkedin.com/company/laminate-medical/",
+     "https://www.linkedin.com/company/append-medical/",
+     "https://www.linkedin.com/company/ivt-medical/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:07.265Z"
+  }
+ },
+ {
+  "id": "ACwAAAEump4BcwAR_JXOpnkV4JuX5Z1MFkAA1-c",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAEump4BcwAR_JXOpnkV4JuX5Z1MFkAA1-c",
+  "firstName": "Miki",
+  "lastName": "Shilinger",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 11
+    },
+    "companyName": "Vectorious Medical Technologies",
+    "title": "VP Operations",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:5395385",
+     "name": "Vectorious Medical Technologies",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQEaLcMRDBLw0g/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630484063821/vectorious_medical_technologies_logo?e=1795046400&v=beta&t=fEbNGetLps-WESXoLvtnYOmTZSt_nwlC1gCvbMcSH50",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630484063821/vectorious_medical_technologies_logo?e=1795046400&v=beta&t=3biwyOdJXqH-uRSAaJBzpJ0QkKYz0Y_E-o-2fmyA9z8",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630484063821/vectorious_medical_technologies_logo?e=1795046400&v=beta&t=e1AqWJ4jo7Lw-HjF95-KWyDcjheF5ep7q7CLh2DV2DQ",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 11
+    },
+    "startedOn": {
+     "month": 11,
+     "year": 2015
+    },
+    "companyId": "5395385",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/5395385"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C4E03AQFC2xErmb-tjw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1517697928677?e=1795046400&v=beta&t=ubMeHwHUI2L6Yk9XRcIfORcFS0HFdKABzSB3Q3eTlmQ",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 14,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/nanox-ai/",
+     "https://www.linkedin.com/company/dover-medical-&-scientific-equipment/",
+     "https://www.linkedin.com/company/cognishine-therapy-and-education-ltd/",
+     "https://www.linkedin.com/company/sweetch/",
+     "https://www.linkedin.com/company/ht-bioimaging/",
+     "https://www.linkedin.com/company/kemtai/",
+     "https://www.linkedin.com/company/medial-earlysign/",
+     "https://www.linkedin.com/company/mentaily/",
+     "https://www.linkedin.com/company/outsense/",
+     "https://www.linkedin.com/company/cordio-medical/",
+     "https://www.linkedin.com/company/wotch-health/",
+     "https://www.linkedin.com/company/avamindme/",
+     "https://www.linkedin.com/company/monitor-innovative-telemedicine/",
+     "https://www.linkedin.com/company/medisparks/",
+     "https://www.linkedin.com/company/medlife-dhs/",
+     "https://www.linkedin.com/company/vectorious-medical-technologies/",
+     "https://www.linkedin.com/company/oxitone-medical/",
+     "https://www.linkedin.com/company/laminate-medical/",
+     "https://www.linkedin.com/company/append-medical/",
+     "https://www.linkedin.com/company/ivt-medical/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:07.328Z"
+  }
+ },
+ {
+  "id": "ACwAADpsMtwBrv5RI8ZSLxzqU0RBhDsjnMOpCwM",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAADpsMtwBrv5RI8ZSLxzqU0RBhDsjnMOpCwM",
+  "firstName": "Alexandra",
+  "lastName": "Sirotkin",
+  "summary": "I build the systems that help revenue teams grow.As Head of Revenue Operations at HT VET, I own our HubSpot ecosystem and the processes that connect Marketing, Sales and our pre-sales team, which I manage directly. My focus is giving every team the data, automation and visibility they need to hit our growth targets.I came to RevOps from the other side of the customer journey. For years I led Customer Success, Support and Business Operations, working closely with veterinary clinics using VISTA iQ, our AI-based cancer screening device. That experience taught me how customers actually use our product, and it shapes every process I build today.Along the way, I led the implementation of HubSpot as our central CRM, introducing automation that cut manual work by 60% and improved data consistency across teams. I also built automated Power BI dashboards that gave Customer Success and R&amp;D real-time visibility into customer usage.I love turning messy, manual work into clean, scalable processes, and building strong relationships across departments to make change happen. I’ve been recognized twice as Employee of the Year (IDF and HT VET) for excellence in execution and leadership.Background in Technology Management and Logistics. Fluent in Hebrew and English, with working proficiency in Russian.Same mission, new side of the journey: helping vets catch cancer earlier 🐾",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numMonths": 1
+    },
+    "companyName": "HT BioImaging (HTVet)",
+    "description": "- Lead Revenue Operations across Sales, Marketing, and SDR\n- Own the company's CRM strategy and HubSpot ecosystem end-to-end\n- Manage the SDR team and drive pipeline generation\n- Design go-to-market processes, from lead management to closed deals\n- Provide leadership with the data, dashboards, and KPIs behind revenue decisions\n- Drive automation and AI initiatives that scale operations across the company",
+    "title": "Head of Revenue Operations",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:10690472",
+     "name": "HT BioImaging (HTVet)",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D4D0BAQE_NDbUTVPGrw/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1666168466701/ht_bioimaging_logo?e=1795046400&v=beta&t=SznU0tFoIZAf8tPVT_PbxAMcwtYYzKCfXdD_WWf6yQc",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1666168466701/ht_bioimaging_logo?e=1795046400&v=beta&t=a6VXxXyfsfLHxEj7OZVHHmMCi7N3twap4NGDnbRMBaQ",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1666168466701/ht_bioimaging_logo?e=1795046400&v=beta&t=KXvUjOQIaq0fB83Jrm0yu70gXuIoU8OwqtGoKbqVwSU",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "Hod HaSharon, Center District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 4,
+     "numMonths": 5
+    },
+    "startedOn": {
+     "month": 10,
+     "year": 2026
+    },
+    "companyId": "10690472",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/10690472"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4D03AQHnPmaB5xY4OA/profile-displayphoto-crop_800_800/B4DZjgvcSsGsAQ-/0/1756117190303?e=1795046400&v=beta&t=91hpnrgQAYsDWKWgIuFkYSqhrcTqKF2eckd7Ni2AOdo",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 14,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/nanox-ai/",
+     "https://www.linkedin.com/company/dover-medical-&-scientific-equipment/",
+     "https://www.linkedin.com/company/cognishine-therapy-and-education-ltd/",
+     "https://www.linkedin.com/company/sweetch/",
+     "https://www.linkedin.com/company/ht-bioimaging/",
+     "https://www.linkedin.com/company/kemtai/",
+     "https://www.linkedin.com/company/medial-earlysign/",
+     "https://www.linkedin.com/company/mentaily/",
+     "https://www.linkedin.com/company/outsense/",
+     "https://www.linkedin.com/company/cordio-medical/",
+     "https://www.linkedin.com/company/wotch-health/",
+     "https://www.linkedin.com/company/avamindme/",
+     "https://www.linkedin.com/company/monitor-innovative-telemedicine/",
+     "https://www.linkedin.com/company/medisparks/",
+     "https://www.linkedin.com/company/medlife-dhs/",
+     "https://www.linkedin.com/company/vectorious-medical-technologies/",
+     "https://www.linkedin.com/company/oxitone-medical/",
+     "https://www.linkedin.com/company/laminate-medical/",
+     "https://www.linkedin.com/company/append-medical/",
+     "https://www.linkedin.com/company/ivt-medical/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:07.381Z"
+  }
+ },
+ {
+  "id": "ACwAAAEyoCMBXXXwckyJz-kV4pbjjMUkewATUJ8",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAEyoCMBXXXwckyJz-kV4pbjjMUkewATUJ8",
+  "firstName": "Amir",
+  "lastName": "Cohn",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 4
+    },
+    "companyName": "OutSense",
+    "title": "Head of Operations",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:67880845",
+     "name": "OutSense",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQEQFEOGzax_Ug/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630557626863/outsense_logo?e=1795046400&v=beta&t=FATdjDcfe4ok8wj4LajJ4lyT3n--98tvxkzPPh2JXjo",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630557626863/outsense_logo?e=1795046400&v=beta&t=oJkwxFU9GyYTDC6G_XpPBVy0IMsEbwaXffH-YJNKUZE",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630557626863/outsense_logo?e=1795046400&v=beta&t=SnXQHZZvMp6UIT4Pf9K3luO0EkkuOFwPjNfFqTG6BDo",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 4
+    },
+    "startedOn": {
+     "month": 11,
+     "year": 2022
+    },
+    "companyId": "67880845",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/67880845"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C5603AQH5VvxLeOESRg/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1587301632980?e=1795046400&v=beta&t=EEo6f6Nx7vTjl32mhKjpDXPx8P_tCJ51OvOvOb7yr4U",
+  "location": {
+   "linkedinText": "Yaziz, Center District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 14,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/nanox-ai/",
+     "https://www.linkedin.com/company/dover-medical-&-scientific-equipment/",
+     "https://www.linkedin.com/company/cognishine-therapy-and-education-ltd/",
+     "https://www.linkedin.com/company/sweetch/",
+     "https://www.linkedin.com/company/ht-bioimaging/",
+     "https://www.linkedin.com/company/kemtai/",
+     "https://www.linkedin.com/company/medial-earlysign/",
+     "https://www.linkedin.com/company/mentaily/",
+     "https://www.linkedin.com/company/outsense/",
+     "https://www.linkedin.com/company/cordio-medical/",
+     "https://www.linkedin.com/company/wotch-health/",
+     "https://www.linkedin.com/company/avamindme/",
+     "https://www.linkedin.com/company/monitor-innovative-telemedicine/",
+     "https://www.linkedin.com/company/medisparks/",
+     "https://www.linkedin.com/company/medlife-dhs/",
+     "https://www.linkedin.com/company/vectorious-medical-technologies/",
+     "https://www.linkedin.com/company/oxitone-medical/",
+     "https://www.linkedin.com/company/laminate-medical/",
+     "https://www.linkedin.com/company/append-medical/",
+     "https://www.linkedin.com/company/ivt-medical/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:07.444Z"
+  }
+ },
+ {
+  "id": "ACwAAARtVhgBl-YFykYBZ6MvlIW05Sz1iLj-70c",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAARtVhgBl-YFykYBZ6MvlIW05Sz1iLj-70c",
+  "firstName": "Ran",
+  "lastName": "Agam",
+  "summary": "* Experience in managerial (direct and matrix management) and technical positions in global multidisciplinary companies – Engineering, MIS and O&M. \n* Experienced in Information systems implementation - PDM/PLM and ERP\n* Managed business applications – Configuration and documentation control.\n* Defined and executed business work processes – cross functions and with subcontractors.\n* Worked with distributed production facilities in Israel and India.\n* Lead transfer of engineering design ownership activities to India.\n\n* Experienced in highly regulated medical device industries.\n* Lead preparations for successful quality audits (including FDA audit simulation).\n\nI have excellent interpersonal relationships with internal and external partners \nI am accountable to successful and professional deliverables and inclusive environment. \nMy clear thinking promotes simplifying complex challenges to manageable solutions.\n\neMail: RanAgam@Gmail.Com\nMobile: 054-6670763",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 10,
+     "numMonths": 10
+    },
+    "companyName": "Laminate Medical Technologies Ltd.",
+    "title": "VP Operations",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:8668149",
+     "name": "Laminate Medical Technologies Ltd.",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D560BAQGg_UzHctVfeA/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B56ZxyeGV.JAAY-/0/1771447019232/laminate_medical_logo?e=1795046400&v=beta&t=F8a3iXA6YFtvfKBUelcoUaF8DNwWglR5IZFjSULAKHU",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B56ZxyeGV.JAAI-/0/1771447019232/laminate_medical_logo?e=1795046400&v=beta&t=v96mbXvM0GNuf2wG9-x_KBhvRVz2wPIiKVTeX4559EE",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B56ZxyeGV.JAAQ-/0/1771447019232/laminate_medical_logo?e=1795046400&v=beta&t=ae1WylO-pD6BKU2DvJPZ1kz6efnJXpRHXjuf2JaYNWU",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 11,
+     "numMonths": 11
+    },
+    "startedOn": {
+     "month": 1,
+     "year": 2016
+    },
+    "companyId": "8668149",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/8668149"
+   },
+   {
+    "tenureAtPosition": {
+     "numYears": 11,
+     "numMonths": 11
+    },
+    "companyName": "Laminate Medical Technologies Ltd.",
+    "title": "Operations Manager",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:8668149",
+     "name": "Laminate Medical Technologies Ltd.",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D560BAQGg_UzHctVfeA/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B56ZxyeGV.JAAY-/0/1771447019232/laminate_medical_logo?e=1795046400&v=beta&t=F8a3iXA6YFtvfKBUelcoUaF8DNwWglR5IZFjSULAKHU",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B56ZxyeGV.JAAI-/0/1771447019232/laminate_medical_logo?e=1795046400&v=beta&t=v96mbXvM0GNuf2wG9-x_KBhvRVz2wPIiKVTeX4559EE",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B56ZxyeGV.JAAQ-/0/1771447019232/laminate_medical_logo?e=1795046400&v=beta&t=ae1WylO-pD6BKU2DvJPZ1kz6efnJXpRHXjuf2JaYNWU",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 11,
+     "numMonths": 11
+    },
+    "startedOn": {
+     "month": 12,
+     "year": 2014
+    },
+    "companyId": "8668149",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/8668149"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C4D03AQGwmam335zGig/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516922918300?e=1795046400&v=beta&t=N-NmD_uLD70dQkzrXdt2KKebzr_lWqC6FPE0OkV2viY",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 14,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/nanox-ai/",
+     "https://www.linkedin.com/company/dover-medical-&-scientific-equipment/",
+     "https://www.linkedin.com/company/cognishine-therapy-and-education-ltd/",
+     "https://www.linkedin.com/company/sweetch/",
+     "https://www.linkedin.com/company/ht-bioimaging/",
+     "https://www.linkedin.com/company/kemtai/",
+     "https://www.linkedin.com/company/medial-earlysign/",
+     "https://www.linkedin.com/company/mentaily/",
+     "https://www.linkedin.com/company/outsense/",
+     "https://www.linkedin.com/company/cordio-medical/",
+     "https://www.linkedin.com/company/wotch-health/",
+     "https://www.linkedin.com/company/avamindme/",
+     "https://www.linkedin.com/company/monitor-innovative-telemedicine/",
+     "https://www.linkedin.com/company/medisparks/",
+     "https://www.linkedin.com/company/medlife-dhs/",
+     "https://www.linkedin.com/company/vectorious-medical-technologies/",
+     "https://www.linkedin.com/company/oxitone-medical/",
+     "https://www.linkedin.com/company/laminate-medical/",
+     "https://www.linkedin.com/company/append-medical/",
+     "https://www.linkedin.com/company/ivt-medical/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:07.512Z"
+  }
+ },
+ {
+  "id": "ACwAACHn_3kBXcmcwZxrlCF2kg0CkzS1w7fCx-E",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAACHn_3kBXcmcwZxrlCF2kg0CkzS1w7fCx-E",
+  "firstName": "Yael",
+  "lastName": "Kessler",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 1,
+     "numMonths": 1
+    },
+    "companyName": "Mentaily",
+    "title": "Vice President, US Commercialization Strategy and Customer Sucess",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:105768023",
+     "name": "Mentaily",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D4D0BAQEYA6RWDYqX9w/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1734338338124?e=1795046400&v=beta&t=JgLzEbHY60ouFh5KtNwGkWUYJakYr4KqglynKzSFek8",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1734338338124?e=1795046400&v=beta&t=2MeS1GW-1CQ0RlKfdeIkGytTobqhLYk3XiNV6evmx3o",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1734338338124?e=1795046400&v=beta&t=hPRIwX7yZWTKz_s5YyBQ40qB85tjoslntuTg-Lh24LU",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Mental Health Care",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 1,
+     "numMonths": 1
+    },
+    "startedOn": {
+     "month": 10,
+     "year": 2025
+    },
+    "companyId": "105768023",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/105768023"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C5603AQHNt1KWscwjVg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1599067772701?e=1795046400&v=beta&t=t-AZl2A6Ygue53Xf088RuQRnYXSzChT65up5x6_HBZg",
+  "location": {
+   "linkedinText": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 14,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/nanox-ai/",
+     "https://www.linkedin.com/company/dover-medical-&-scientific-equipment/",
+     "https://www.linkedin.com/company/cognishine-therapy-and-education-ltd/",
+     "https://www.linkedin.com/company/sweetch/",
+     "https://www.linkedin.com/company/ht-bioimaging/",
+     "https://www.linkedin.com/company/kemtai/",
+     "https://www.linkedin.com/company/medial-earlysign/",
+     "https://www.linkedin.com/company/mentaily/",
+     "https://www.linkedin.com/company/outsense/",
+     "https://www.linkedin.com/company/cordio-medical/",
+     "https://www.linkedin.com/company/wotch-health/",
+     "https://www.linkedin.com/company/avamindme/",
+     "https://www.linkedin.com/company/monitor-innovative-telemedicine/",
+     "https://www.linkedin.com/company/medisparks/",
+     "https://www.linkedin.com/company/medlife-dhs/",
+     "https://www.linkedin.com/company/vectorious-medical-technologies/",
+     "https://www.linkedin.com/company/oxitone-medical/",
+     "https://www.linkedin.com/company/laminate-medical/",
+     "https://www.linkedin.com/company/append-medical/",
+     "https://www.linkedin.com/company/ivt-medical/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:07.572Z"
+  }
+ },
+ {
+  "id": "ACwAAC3C2EIBYH2CVswIE9VRjE3kVXBDgGWjPdY",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAC3C2EIBYH2CVswIE9VRjE3kVXBDgGWjPdY",
+  "firstName": "Natalie",
+  "lastName": "Yona",
+  "summary": "I am a Speech-Language Pathologist with extensive experience in pediatric and adult communication disorders, specializing in neurological rehabilitation and early childhood development. In my private practice, I provide personalized therapy for language, speech, articulation, and fluency, with a focus on helping both children and adults overcome communication challenges. I also have significant expertise in home-based rehabilitation, particularly for individuals recovering from neurological conditions.\n\nIn my previous role as a Regional Speech-Language Pathologist at Meuhedet Health Services, I led district-wide services, expanded clinical programs, and developed home-based therapy offerings. I am passionate about delivering evidence-based care, working collaboratively within multidisciplinary teams, and continuously improving patient outcomes through innovation and leadership in the field.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 1,
+     "numMonths": 3
+    },
+    "companyName": "Cognishine",
+    "title": "VP of Clinical Strategy  ",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:43301375",
+     "name": "Cognishine",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D4E0BAQGE1509Fj6QAQ/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B4EZdEjhkSHQAY-/0/1749201853036/cognishine_therapy_and_education_ltd_logo?e=1795046400&v=beta&t=L-14dlpFtojQd39f8KuvVEit1xyRL0feeGs-BXqmLjc",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B4EZdEjhkSHQAI-/0/1749201853036/cognishine_therapy_and_education_ltd_logo?e=1795046400&v=beta&t=uLyPTgYVWrwK4DCJ621XhK_t8eLwJaQRo5S48nSH5Uw",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B4EZdEjhkSHQAQ-/0/1749201853036/cognishine_therapy_and_education_ltd_logo?e=1795046400&v=beta&t=U5KyRzq5QF-9uOBee_wJS7aVgBTrledRdKP4sjNxzhA",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 2,
+     "numMonths": 2
+    },
+    "startedOn": {
+     "month": 8,
+     "year": 2025
+    },
+    "companyId": "43301375",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/43301375"
+   },
+   {
+    "tenureAtPosition": {
+     "numYears": 2,
+     "numMonths": 2
+    },
+    "companyName": "Cognishine",
+    "title": "Head of Speech Language Pathology at Cognishine",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:43301375",
+     "name": "Cognishine",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D4E0BAQGE1509Fj6QAQ/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B4EZdEjhkSHQAY-/0/1749201853036/cognishine_therapy_and_education_ltd_logo?e=1795046400&v=beta&t=L-14dlpFtojQd39f8KuvVEit1xyRL0feeGs-BXqmLjc",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B4EZdEjhkSHQAI-/0/1749201853036/cognishine_therapy_and_education_ltd_logo?e=1795046400&v=beta&t=uLyPTgYVWrwK4DCJ621XhK_t8eLwJaQRo5S48nSH5Uw",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B4EZdEjhkSHQAQ-/0/1749201853036/cognishine_therapy_and_education_ltd_logo?e=1795046400&v=beta&t=U5KyRzq5QF-9uOBee_wJS7aVgBTrledRdKP4sjNxzhA",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 2,
+     "numMonths": 2
+    },
+    "startedOn": {
+     "month": 9,
+     "year": 2024
+    },
+    "companyId": "43301375",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/43301375"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D5603AQGZ1kaOiHS4Uw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1727291285592?e=1795046400&v=beta&t=zWOXQVjby1zSDkJsOcgFa5FBpmEAv5-3FEtANca5T8A",
+  "location": {
+   "linkedinText": "Center District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 14,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/nanox-ai/",
+     "https://www.linkedin.com/company/dover-medical-&-scientific-equipment/",
+     "https://www.linkedin.com/company/cognishine-therapy-and-education-ltd/",
+     "https://www.linkedin.com/company/sweetch/",
+     "https://www.linkedin.com/company/ht-bioimaging/",
+     "https://www.linkedin.com/company/kemtai/",
+     "https://www.linkedin.com/company/medial-earlysign/",
+     "https://www.linkedin.com/company/mentaily/",
+     "https://www.linkedin.com/company/outsense/",
+     "https://www.linkedin.com/company/cordio-medical/",
+     "https://www.linkedin.com/company/wotch-health/",
+     "https://www.linkedin.com/company/avamindme/",
+     "https://www.linkedin.com/company/monitor-innovative-telemedicine/",
+     "https://www.linkedin.com/company/medisparks/",
+     "https://www.linkedin.com/company/medlife-dhs/",
+     "https://www.linkedin.com/company/vectorious-medical-technologies/",
+     "https://www.linkedin.com/company/oxitone-medical/",
+     "https://www.linkedin.com/company/laminate-medical/",
+     "https://www.linkedin.com/company/append-medical/",
+     "https://www.linkedin.com/company/ivt-medical/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:07.632Z"
+  }
+ },
+ {
+  "id": "ACwAAADnnZEBJNin9hAc1bWkju9lGyxZGPZpQSM",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAADnnZEBJNin9hAc1bWkju9lGyxZGPZpQSM",
+  "firstName": "Gideon",
+  "lastName": "Zach",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {},
+    "companyName": "Dover Medical ltd",
+    "title": "Deputy General Manager",
+    "current": true,
+    "tenureAtCompany": {}
+   }
+  ],
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 14,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/nanox-ai/",
+     "https://www.linkedin.com/company/dover-medical-&-scientific-equipment/",
+     "https://www.linkedin.com/company/cognishine-therapy-and-education-ltd/",
+     "https://www.linkedin.com/company/sweetch/",
+     "https://www.linkedin.com/company/ht-bioimaging/",
+     "https://www.linkedin.com/company/kemtai/",
+     "https://www.linkedin.com/company/medial-earlysign/",
+     "https://www.linkedin.com/company/mentaily/",
+     "https://www.linkedin.com/company/outsense/",
+     "https://www.linkedin.com/company/cordio-medical/",
+     "https://www.linkedin.com/company/wotch-health/",
+     "https://www.linkedin.com/company/avamindme/",
+     "https://www.linkedin.com/company/monitor-innovative-telemedicine/",
+     "https://www.linkedin.com/company/medisparks/",
+     "https://www.linkedin.com/company/medlife-dhs/",
+     "https://www.linkedin.com/company/vectorious-medical-technologies/",
+     "https://www.linkedin.com/company/oxitone-medical/",
+     "https://www.linkedin.com/company/laminate-medical/",
+     "https://www.linkedin.com/company/append-medical/",
+     "https://www.linkedin.com/company/ivt-medical/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:07.710Z"
+  }
+ },
+ {
+  "id": "ACwAAALWBKUBbu5UKdGdOnzZcJpkbbUmtQiXyX0",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAALWBKUBbu5UKdGdOnzZcJpkbbUmtQiXyX0",
+  "firstName": "Harel",
+  "lastName": "Hershkovitz",
+  "summary": "Directed full-spectrum supply chain and operational functions across procurement, logistics, inventory control, production planning, forecasting, and distributor management. Drove operational excellence initiatives by developing scalable supply chain strategies that improved efficiency, optimized costs, and supported organizational growth objectives.  Partnered closely with commercial, finance, and production stakeholders to align demand forecasting, inventory planning, and execution schedules with market requirements and sales targets. Managed strategic supplier and distributor partnerships, including negotiations, contract management, KPI tracking, and service performance optimization.  Led logistics and warehouse operations to ensure seamless product flow, high service levels, and regulatory compliance while leveraging ERP systems and operational analytics to support data-driven decision making and continuous process improvement. Additionally, managed customer credit and collection processes in collaboration with finance teams to strengthen cash flow management and reduce exposure to financial risk.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 2,
+     "numMonths": 7
+    },
+    "companyName": "Momentis Surgical™",
+    "title": "VP of Global Operations/ Supply Chain  at Momentis Surgical.",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:51962065",
+     "name": "Momentis Surgical™",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C560BAQGEhVjJTq52Og/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1657036697036/memic_innovative_surgery_logo?e=1795046400&v=beta&t=6rbbShyN1PxaD4XG1i-uCjG7uCySnH01MaxbuPam1Do",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1657036697036/memic_innovative_surgery_logo?e=1795046400&v=beta&t=kRU2KYcvocIxXj13a42RWC9TK12gZ-m8mWUjMT9wx6A",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1657036697036/memic_innovative_surgery_logo?e=1795046400&v=beta&t=b0y3-ab1HmyPGQXXb-Tq3eL4SC8Y60s0y3p1MHVf4GU",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Or Yehuda, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 4,
+     "numMonths": 5
+    },
+    "startedOn": {
+     "month": 4,
+     "year": 2024
+    },
+    "companyId": "51962065",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/51962065"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C4D03AQHbaiC92d1iJA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1643548602144?e=1795046400&v=beta&t=W45SlKUFnHG-WbnGtqPDOpGd69C5QwPYDV9i6qbjuTI",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:16.435Z"
+  }
+ },
+ {
+  "id": "ACwAACBoFzoBmgy2oe67L47VpiaAikuSrBn8Ej4",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAACBoFzoBmgy2oe67L47VpiaAikuSrBn8Ej4",
+  "firstName": "Arik",
+  "lastName": "Kochanovski",
+  "summary": "VP Operations with vast experience in operations strategies setting and implementation, Factories establishment scale up manufacturing and ramp up management, Lean , Automation and Cost reduction,  Projects managment,  ERP processes setting,  IT & BI teams managment.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numMonths": 4
+    },
+    "companyName": "Inovytec",
+    "description": "VP of Operations of Inovytec,  Manufacturing at Subcontractors in Israel China and Europe, Supply Chain , Engineering , Planning and Logistics , RMA and Spare parts managment.",
+    "title": "Vice President Operations",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:17885747",
+     "name": "Inovytec",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQFGyFeZnANaTg/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630532496435/inovytec_medical_solutions_logo?e=1795046400&v=beta&t=3cvs48TYP-0FKYCNeGBiqDgv1IVsNy41910Tx1HyIpw",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630532496435/inovytec_medical_solutions_logo?e=1795046400&v=beta&t=jMaCFr_7CCI01Jjzud2xg112rQNYSsRKPVRE8-yLc5Y",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630532496435/inovytec_medical_solutions_logo?e=1795046400&v=beta&t=A8EMWKCjmUqdtytH0K-Ep70S2piAWwNfl_wVQR32lkU",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Raanana, Center District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 1,
+     "numMonths": 10
+    },
+    "startedOn": {
+     "month": 7,
+     "year": 2026
+    },
+    "companyId": "17885747",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/17885747"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C4D03AQH07aI2gzysQw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1518682400568?e=1795046400&v=beta&t=QQ3GXCnadNCXAalmHiNwjX7SIQPKPJGf3WqJuRv_Snw",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:16.544Z"
+  }
+ },
+ {
+  "id": "ACwAABeim2IB-rNwWZd0K7kUwxEbMFR3Syxssl0",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAABeim2IB-rNwWZd0K7kUwxEbMFR3Syxssl0",
+  "firstName": "Eran",
+  "lastName": "Weissman",
+  "summary": "Broad Experience in the Medical Devices Industry. Commercializing therapies and innovative solutions that improve people’s lives. Creating change through leadership. Skilled in Clinical Support, Sales, Marketing, Strategic Planning and Cross-functional Team Leadership.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 4
+    },
+    "companyName": "Neopharm Medical Supplies",
+    "title": "Executive VP",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:7205494",
+     "name": "Neopharm Medical Supplies",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQGiIH1D8iQTgQ/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630479153703/neopharm_medical_logo?e=1795046400&v=beta&t=czySKHcWF83HZ0EL4g3Jg4rAv7_V1T7SIzWALVzbtcY",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630479153703/neopharm_medical_logo?e=1795046400&v=beta&t=NUFxkc89LVFymhHbPBaD43mQ8LwfbjKy2c-Mg0uQbKU",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630479153703/neopharm_medical_logo?e=1795046400&v=beta&t=-adyB4QfLc_2kADYGPCiPftY_lezgkFqm4ZFKS2NjuY",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Herzliya, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 4
+    },
+    "startedOn": {
+     "month": 11,
+     "year": 2022
+    },
+    "companyId": "7205494",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/7205494"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C4D03AQGtpZK-b7AfXg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1544200357268?e=1795046400&v=beta&t=nXy2GjHBr0AqNDJ5234SkjV_HsQbMhNfQBlDO5vtJlc",
+  "location": {
+   "linkedinText": "Herzliya, Tel Aviv District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:16.603Z"
+  }
+ },
+ {
+  "id": "ACwAAAEoppgBqLsUdqj0-EsfAI0yO0yKD3g0CtI",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAEoppgBqLsUdqj0-EsfAI0yO0yKD3g0CtI",
+  "firstName": "Tzvika (Mike)",
+  "lastName": "Fisher",
+  "summary": "I’m a senior executive who works at the intersection of strategy, business planning and execution, helping early-stage companies turn ambitious goals into focused, executable plans.Throughout my career, I’ve worked closely with CEOs, boards and leadership teams to shape company strategy, define priorities and translate them into company goals, budgets, organizational structures and operating plans. My experience spans P&amp;L and financial planning, operations, people, legal and IP, organizational design, international expansion and cross-functional leadership.I’m typically at my best in environments where there is significant complexity and not yet a clear playbook - helping management decide what matters most, where to focus resources, what needs to change, and then taking ownership of making it happen.My experience includes establishing a US operation and commercial team from the ground up, building and leading new corporate functions, developing market-entry plans, creating and implementing company-wide OKR frameworks, managing multimillion-dollar budgets and P&amp;Ls, reshaping product portfolios around strategic priorities, and leading organizations through both growth and restructuring.I currently serve as COO of CorNeat Vision, working alongside the CEO and board on company strategy and key business decisions while leading Finance, Operations, HR, Legal and IP. I have also been appointed CEO of CorNeat China as the company prepares to develop its activities in the Chinese market.Alongside executive roles, I work with founders and leadership teams on a fractional basis, particularly at early-stage companies that need experienced senior management before they are ready - or need - to build a full executive organization.My approach is simple: think strategically, prioritize rigorously, and stay close enough to execution to make sure the plan actually becomes reality.",
+  "openProfile": false,
+  "premium": true,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 1,
+     "numMonths": 5
+    },
+    "companyName": "CorNeat Vision",
+    "description": "Senior member of the executive team and the CEO’s #2, actively shaping company strategy with executive ownership of Finance, Operations, HR, Legal and IP.\n\n• Partner with the CEO, board and shareholders on company strategy, priorities, resource allocation and major business decisions.\n• Lead annual planning, company budgeting and P&L management, including multimillion-dollar operating budgets.\n• Translate strategic priorities into company goals, operating plans, budgets, organizational structures and execution frameworks.\n• Lead and coordinate cross-functional execution across R&D, regulatory, clinical, operations and commercial activities.\n• Drive organizational scaling and restructuring decisions based on company priorities, funding and stage of development.\n• Lead preparation of management materials for board and shareholder meetings and participate in ongoing strategic discussions.\n• Own key corporate functions including Finance, Operations, HR, Legal and IP.\n• Drive fundraising efforts, including direct engagement with potential investors and VCs and participation in financing strategy and investor discussions.",
+    "title": "Chief Operating Officer",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:18006267",
+     "name": "CorNeat Vision",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4E0BAQGNO2We9zqtCw/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630585157400/corneat_vision_logo?e=1795046400&v=beta&t=nY-5_HAm-iyEJeOToJHc8PhXLjLuIykomisAx_slWoM",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630585157400/corneat_vision_logo?e=1795046400&v=beta&t=E5s06nU_FioM8xxfx7w8V71yEInqUecZij2pzUEu-HE",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630585157400/corneat_vision_logo?e=1795046400&v=beta&t=aq1ipcB7kSj6gyBR_4WzPieSMcnzqc42mGIxFO3BFLA",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Raanana, Center District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 1,
+     "numMonths": 5
+    },
+    "startedOn": {
+     "month": 6,
+     "year": 2025
+    },
+    "companyId": "18006267",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/18006267"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4D03AQEohQZSoz1wgw/profile-displayphoto-crop_800_800/B4DZfMr3pKHAAQ-/0/1751485742294?e=1795046400&v=beta&t=x3AJ6gbYTrETbN97_sq8XCKbbE8-9UCPpM_X14YGLUM",
+  "location": {
+   "linkedinText": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:16.642Z"
+  }
+ },
+ {
+  "id": "ACwAABftyqwBHU6tLtyTgoI0d7fa57JQ5Kz-UgQ",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAABftyqwBHU6tLtyTgoI0d7fa57JQ5Kz-UgQ",
+  "firstName": "Dolev",
+  "lastName": "Amrani",
+  "summary": "Cybersecurity leader with a broad business and technical view, combining cybersecurity strategy, security architecture and GRC. Experienced in turning business needs into practical security direction across IT, cloud, IoT/IoMT and OT-oriented environments.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numMonths": 6
+    },
+    "companyName": "Clalit Biomedical Engineering",
+    "description": "Leading the company’s Cyber, Information Systems, IT and Business Processes functions. Responsible for strategy, teams, budgets and vendors as a member of the senior management team.",
+    "title": "Acting Head of Cyber, Information Systems and Business Processes Department",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:79987287",
+     "name": "Clalit Biomedical Engineering",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D4E0BAQFNHJ170Ru5ow/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B4EZ2Qs_aWJsAc-/0/1776249207385?e=1795046400&v=beta&t=ElK5AagcmyllUDHMdtNeEUhDjIvlWdajx_DZRFnmD7Q",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B4EZ2Qs_aWJsAM-/0/1776249207385?e=1795046400&v=beta&t=47WGwsmz9OP1ulNX7dHTmWymLNU26azQSiIYBDPXLWc",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B4EZ2Qs_aWJsAU-/0/1776249207385?e=1795046400&v=beta&t=y61-e5Dnfpxq4IrI2QjzyfjmuyGZA4q_kvRGLDBqago",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "Or Yehuda, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 2,
+     "numMonths": 1
+    },
+    "startedOn": {
+     "month": 5,
+     "year": 2026
+    },
+    "companyId": "79987287",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/79987287"
+   },
+   {
+    "tenureAtPosition": {
+     "numYears": 2,
+     "numMonths": 1
+    },
+    "companyName": "Clalit Biomedical Engineering",
+    "description": "Leading information security strategy and medical device cybersecurity operations. Managing security architecture, GRC, privacy compliance and incident response across a large healthcare organization.",
+    "title": "Chief Information Security Officer (CISO) & Head of Medical Device Cybersecurity Team",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:79987287",
+     "name": "Clalit Biomedical Engineering",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D4E0BAQFNHJ170Ru5ow/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B4EZ2Qs_aWJsAc-/0/1776249207385?e=1795046400&v=beta&t=ElK5AagcmyllUDHMdtNeEUhDjIvlWdajx_DZRFnmD7Q",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B4EZ2Qs_aWJsAM-/0/1776249207385?e=1795046400&v=beta&t=47WGwsmz9OP1ulNX7dHTmWymLNU26azQSiIYBDPXLWc",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B4EZ2Qs_aWJsAU-/0/1776249207385?e=1795046400&v=beta&t=y61-e5Dnfpxq4IrI2QjzyfjmuyGZA4q_kvRGLDBqago",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "Or Yehuda, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 2,
+     "numMonths": 1
+    },
+    "startedOn": {
+     "month": 10,
+     "year": 2024
+    },
+    "companyId": "79987287",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/79987287"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4D03AQEaVXlhtoeppw/profile-displayphoto-crop_800_800/B4DaArZnkQGkAI-/0/1787434533036?e=1795046400&v=beta&t=NEb3cvLGHVf6PhjbzWJC8Y0Uw8ZCZ81bjvfKbJfeNcU",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:16.701Z"
+  }
+ },
+ {
+  "id": "ACwAAAA7c8wBvYdS0wvByRxLik64rPOtil43lLs",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAA7c8wBvYdS0wvByRxLik64rPOtil43lLs",
+  "firstName": "Benny",
+  "lastName": "Harati",
+  "summary": "•\tOver 25 years operations and supply chain manager in global and local companies.•\tManagement of 70 employees and managers and a procurement budget of tens of millions of dollars in global companies•\tLeading an improvement of about 30% in service, 20% in customer response time and about 25% in cost reduction•\tExtensive experience in managing NPI, production , logistics centers in the world, implementing information systems: ERP CRM, PRIORITY•\tExtensive experience in managing operations in a medical company",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 2,
+     "numMonths": 8
+    },
+    "companyName": "Inovytec Medical Solutions Ltd.",
+    "title": "VP Operations",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:17885747",
+     "name": "Inovytec",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQFGyFeZnANaTg/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630532496435/inovytec_medical_solutions_logo?e=1795046400&v=beta&t=3cvs48TYP-0FKYCNeGBiqDgv1IVsNy41910Tx1HyIpw",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630532496435/inovytec_medical_solutions_logo?e=1795046400&v=beta&t=jMaCFr_7CCI01Jjzud2xg112rQNYSsRKPVRE8-yLc5Y",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630532496435/inovytec_medical_solutions_logo?e=1795046400&v=beta&t=A8EMWKCjmUqdtytH0K-Ep70S2piAWwNfl_wVQR32lkU",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Raanana, Center District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 2,
+     "numMonths": 8
+    },
+    "startedOn": {
+     "month": 3,
+     "year": 2024
+    },
+    "companyId": "17885747",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/17885747"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4E03AQF51lRqU9oaTA/profile-displayphoto-crop_800_800/B4EZ6iD1.cJMAI-/0/1780835377329?e=1795046400&v=beta&t=KjU_ohQbYsa3Ix55edOuD5t2IWQQeGCEiRjVNB57A5w",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:16.736Z"
+  }
+ },
+ {
+  "id": "ACwAAB6IfNMBUcybnff17C5Oe0efhDTTvuKLT0Y",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAB6IfNMBUcybnff17C5Oe0efhDTTvuKLT0Y",
+  "firstName": "Iris",
+  "lastName": "Bar-Shlomo",
+  "summary": "Contact: iris.barshlomo@gmail.com\n• Over 25 years of experience in executive management in global markets, with worldwide sites, multidisciplinary products (electronics, mechanics, optics, software) and several product lines.\n• Experience in establishing companies and operations from concept, including new production lines in new markets, business planning and operations budget.\n• Develop strategies, S&OP processes, policy writing and procedures implementation to improve performance, service, efficiency and excellence. Negotiations with international customers, subcontractors and suppliers. \n• Management of all aspects within budget allocation and control (P&L), including development, marketing, purchasing, production, logistics, quality management and customer support. \n• Leadership skills, a broad vision, analytical decision-making and problem solving ability, service orientation and excellent interpersonal communication. Exceptional ability to multi-task and work under pressure. High performance computing.\n• Both oral and written ability to present and articulate strategic business directions, take initiative and \naccept new challenges. Fluent in verbal and written Hebrew, English and French.\n\n",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 6,
+     "numMonths": 8
+    },
+    "companyName": "Flight Medical Innovations Ltd.",
+    "description": "* Member of the senior management team\n* Design and implement business strategies, plans and procedures\n* Set the goals for performance and growth\n* Establish policies that promote company culture and vision\n* Oversee daily operations of the company \n* Establish and manage worldwide subcontractors\n* Lead employees to encourage maximum performance and dedication\n\n",
+    "title": "Chief Operating Officer (COO)",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:1457064",
+     "name": "Flight Medical Innovations Ltd.",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4E0BAQGesbAp8hC4cA/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1631316734019?e=1795046400&v=beta&t=5rF5FcqxQsBTX5LfvKcSo3QVkS2j0rR6rAca-G97t64",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1631316734019?e=1795046400&v=beta&t=rhw5NazFKEgB3WStmB8xFMkc7qRToVdbXlVQrr6TltU",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1631316734019?e=1795046400&v=beta&t=xUChmkX7WfYaKHM5wnm5vm1zRgBj6N7QvgMAaOzNC4Q",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Device",
+     "location": "Petah Tikva, Center District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 6,
+     "numMonths": 8
+    },
+    "startedOn": {
+     "month": 3,
+     "year": 2020
+    },
+    "companyId": "1457064",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/1457064"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C5103AQEFKREd1WXWbQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1517268801831?e=1795046400&v=beta&t=dcduoD9nZiMw8IWzf2ayRvrWD18QovwyB7t3C4JTtzM",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:16.785Z"
+  }
+ },
+ {
+  "id": "ACwAAAAcD64BsMh-pMPhg4RYOcAs79QnWwGBzbQ",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAAcD64BsMh-pMPhg4RYOcAs79QnWwGBzbQ",
+  "firstName": "Duncan",
+  "lastName": "Moffat",
+  "summary": "I am now Executive Vice President of Corporate Operations for Memic Innovative Surgery. I had been consulting on Manufacturing operations for my own consultancy company for 6 years.  I was Vice President of Operations Stryker for 6 months of integration after the acquisition of MAKO on 12/17/13. I had been  Senior VP of Operations on MAKO surgical from April 2008. From 2001 to 2008, I served as VP of Operations for the nuclear medicine business of Philips Medical Systems, a worldwide manufacturer of medical imaging equipment. From 1998 to 2001, I served as Vice President of Operations for Lumisys, a start-up company providing digital x-ray products that was sold to Eastman Kodak in 2001. Beginning in 1982, I held various positions with the Lucas companies, first with two Lucas affiliates in England, followed by a position as project manager with Lucas Control Systems Products, Hampton, Virginia, and then by a position as Director of Operations with Lucas Deeco Systems, Hayward, California, from 1995 to1998. I hold a Bachelor of Science in Electrical and Electronic Engineering from Strathclyde University, Glasgow, Scotland.\n\nSpecialties: \nStrategic Planning\nOrganizational development,\nTeam Building,\nOutsourcing,\nFactory relocations,\nNew Product introduction,\nProgram management.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 5,
+     "numMonths": 2
+    },
+    "companyName": "Momentis Surgical™",
+    "title": "Executive Vice President of Coporate Operations",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:51962065",
+     "name": "Momentis Surgical™",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C560BAQGEhVjJTq52Og/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1657036697036/memic_innovative_surgery_logo?e=1795046400&v=beta&t=6rbbShyN1PxaD4XG1i-uCjG7uCySnH01MaxbuPam1Do",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1657036697036/memic_innovative_surgery_logo?e=1795046400&v=beta&t=kRU2KYcvocIxXj13a42RWC9TK12gZ-m8mWUjMT9wx6A",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1657036697036/memic_innovative_surgery_logo?e=1795046400&v=beta&t=b0y3-ab1HmyPGQXXb-Tq3eL4SC8Y60s0y3p1MHVf4GU",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Or Yehuda, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 5,
+     "numMonths": 2
+    },
+    "startedOn": {
+     "month": 9,
+     "year": 2021
+    },
+    "companyId": "51962065",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/51962065"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C4D03AQFwjvJEsmoY1Q/profile-displayphoto-shrink_100_100/profile-displayphoto-shrink_100_100/0/1516251334575?e=1795046400&v=beta&t=sdVBZPSAWYFKW6btlle-HIJX5pVWBe6SC0R8z36undc",
+  "location": {
+   "linkedinText": "Fort Lauderdale, Florida, United States"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:16.842Z"
+  }
+ },
+ {
+  "id": "ACwAAAZCTYAB98heH_eqxwhd4K_GuitGgLhwO3Y",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAZCTYAB98heH_eqxwhd4K_GuitGgLhwO3Y",
+  "firstName": "Alon",
+  "lastName": "Segal",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 11,
+     "numMonths": 10
+    },
+    "companyName": "Neopharm Medical Supplies",
+    "title": "General Manager",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:7205494",
+     "name": "Neopharm Medical Supplies",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQGiIH1D8iQTgQ/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630479153703/neopharm_medical_logo?e=1795046400&v=beta&t=czySKHcWF83HZ0EL4g3Jg4rAv7_V1T7SIzWALVzbtcY",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630479153703/neopharm_medical_logo?e=1795046400&v=beta&t=NUFxkc89LVFymhHbPBaD43mQ8LwfbjKy2c-Mg0uQbKU",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630479153703/neopharm_medical_logo?e=1795046400&v=beta&t=-adyB4QfLc_2kADYGPCiPftY_lezgkFqm4ZFKS2NjuY",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Herzliya, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 20,
+     "numMonths": 8
+    },
+    "startedOn": {
+     "month": 1,
+     "year": 2015
+    },
+    "companyId": "7205494",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/7205494"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4E03AQFu_dF7mA8H_g/profile-displayphoto-crop_800_800/B4EaCaiFgXHMAI-/0/1789299022620?e=1795046400&v=beta&t=fk6rWU4sYTZ44dkVwYvlvX-uPMsmF6WTDXKyQDGHtoE",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:16.884Z"
+  }
+ },
+ {
+  "id": "ACwAAACXusgBfekUM6p2PbZMNukwIs8jiW_1cOc",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAACXusgBfekUM6p2PbZMNukwIs8jiW_1cOc",
+  "firstName": "Ofir",
+  "lastName": "Koren",
+  "summary": "Ofir  is a driven executive with a track record of success in a diverse mix of organisations; ranging from large cap, global leading multi-national to a pre-IPO to publicly listed start-ups.\n\nOfir has a vast experience in different industries such as Medical Devices and Communication systems, managing multi-disciplinary operations including Site Management, R&D groups and has an excellent business orientation.\n\n\n* General Manager Israel, VP R&D and Regulation   \n   Affairs at ReWalk Robotics\n* R&D Manager consulting for Medical device \n   companies at Orcanos\n* General Manager and Site manager at RuggedCom \n  (50+ team members)  \n* VP R&D at Alvarion, multi sites R&D management  \n   with 200+ team members. \n* Director Multi program manager at Alvarion (100+)\n* Software group manager at Terayon (30+)\n\nSpecialties: \n* Strategic and Tactical Planning\n* Multi-site R&D Management\n* Medical device development and Regulatory \n   affairs knowledge  \n* Establishment and managing off-shore R&D \n   centers (India, Romania)\n* Communication, RF, Apparel, Control and \n   Robotics, Software \n* Multi-disciplinary knowledge and experience in \n   Software, Electrical Hardware, Mechanics, \n   Industrial Design, RF",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 4,
+     "numMonths": 10
+    },
+    "companyName": "Nanox Vision",
+    "description": "The ARC division is responsible for selling marketing developing and manufacturing tomosynthesis X-ray full body machine using MASAA (Scan as a service) methodology based on cloud data hosting a 3D image reconstruction.\n\nLeadership and Vision:\n•\tLead the division with a strong, visionary approach, setting and communicating a clear strategy and \n        vision for the Division.\n•\tBuild and manage high-performance teams, fostering a culture of innovation and excellence.\n•\tOversee all operations and business activities including P&L to ensure they produce desired results \n        and are consistent with the overall strategy and mission.\n\nStrategic Development:\n•\tSet comprehensive goals for performance and growth, and develop and implement strategic \n        initiatives to achieve these goals.\n•\tEnsure the development and execution of effective go-to-market strategies, particularly for MSAAS \n        (pay per scan) models and B2B solutions.\n\nMarket Penetration and Expansion:\n•\tDeeply understand the American market, including market dynamics, customer behavior, and \n        regulatory environment.\n•\tSuccessfully launched and scaled products and services in the US market, leveraging established \n        connections with key stakeholders in the XRAY imaging sectors.\n\nSales and Revenue Management:\n•\tOwn and drive revenue goals, developing and executing effective sales strategies.\n•\tLead sales teams, achieve or exceed revenue targets, and develop strong customer acquisition and \n        relationship management strategies.\n\nOperational Excellence:\n•\tOversee cross-functional teams, including sales, marketing, product development, and operations, \n        ensuring cohesive and efficient execution of company strategies.",
+    "title": "General Manager, Arc Division",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:10283431",
+     "name": "Nanox Vision",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQFz1fbPImO6Rw/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630503006130/nanox_imaging_logo?e=1795046400&v=beta&t=3u8aw-DNOLpFfV2s5JvRJFzOtfurKvvVdKaiq66EuV4",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100-alternative/company-logo_100_100-alternative/0/1630503006142/nanox_imaging_logo?e=1795046400&v=beta&t=xXyD5YUGWzjd-yIyemol8Oz_xQ4RGZRwfv6kDEvi7hs",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630503006130/nanox_imaging_logo?e=1795046400&v=beta&t=1R67U8pNUcE57lh7q4GrMs27D8_gSTicF2nbDC-LEHg",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200-alternative/company-logo_200_200-alternative/0/1630503006142/nanox_imaging_logo?e=1795046400&v=beta&t=TGGgdJk0RVQG1YOkdM6Dba42uHDOSF9zHWC6BexgyIg",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630503006130/nanox_imaging_logo?e=1795046400&v=beta&t=2J5D3amtiqRcs5-yNW1xSMG0CcsdH2BdAcMCHa3jm4w",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400-alternative/company-logo_400_400-alternative/0/1630503006142/nanox_imaging_logo?e=1795046400&v=beta&t=EE-5kw1K9FVhV74VX6SEKK4umj0FkErKglpLGt6FvAk",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Petah Tikva, Center District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 5,
+     "numMonths": 10
+    },
+    "startedOn": {
+     "month": 1,
+     "year": 2022
+    },
+    "companyId": "10283431",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/10283431"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C4E03AQF4jlZ-ARacnA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516303019952?e=1795046400&v=beta&t=bGb_wSGbS60xxZyM1UgluKjjYqzXdLFg6Z4reXXm_fg",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:16.928Z"
+  }
+ },
+ {
+  "id": "ACwAAEMKqiABMub4PBYQ3LyyeHvm_4mLJTurORw",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAEMKqiABMub4PBYQ3LyyeHvm_4mLJTurORw",
+  "firstName": "Liav",
+  "lastName": "Young",
+  "summary": "PROFESSIONAL VALUE PROPOSITION:20 years in senior professional and executive strategic positions - development, implementation and management of multidisciplinary activities for international markets.MAIN EXPERTISE:// Technology – Cyber, IT, AI Security/Defense technologies// Strategy - strategic analysis and decision making// Business Development and marketingMAIN COMPETENCIES:// Vast international experience – Europe, East Asia and Africa// Multidisciplinary approach// Task-orientation and practical planning// Excellent interpersonal skills// Enterprise platforms- Oracle, SAP, Salesforce, CrowdStrike, Cisco, AWS, Azure, Open AI, Anthropic, CheckPoint, WIZ// Cross compliance expertise- ISO, SOC2, HIPAA, GDPR, NISTMOTTO:Harnessing people &amp; technology to drive impact &amp; business success.CONTACT:liavyoung@gmail.com",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 3,
+     "numMonths": 10
+    },
+    "companyName": "Nanox Vision",
+    "description": "•\tManaging IT & Cyber in a Medical product company traded in NASDAQ and its subsidiaries across the globe\n•\tSetting Information security policy according to HIPAA, GDPR, ISO and more\n•\tManaging Cyber steering committee and “C” level executives\n•\tImplementing IT systems (SAP, SalesForce, Office 365, Oracle, AWS, Azure, LMS…) across the corporate and the Business and S/W developing centers and production environments\n•\tAI Governance, policy and implementation acroos global entities\n•\tStratigic Business planning and excution",
+    "title": "VP IT & Cyber (Israel, USA & Korea)",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:10283431",
+     "name": "Nanox Vision",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQFz1fbPImO6Rw/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630503006130/nanox_imaging_logo?e=1795046400&v=beta&t=3u8aw-DNOLpFfV2s5JvRJFzOtfurKvvVdKaiq66EuV4",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100-alternative/company-logo_100_100-alternative/0/1630503006142/nanox_imaging_logo?e=1795046400&v=beta&t=xXyD5YUGWzjd-yIyemol8Oz_xQ4RGZRwfv6kDEvi7hs",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630503006130/nanox_imaging_logo?e=1795046400&v=beta&t=1R67U8pNUcE57lh7q4GrMs27D8_gSTicF2nbDC-LEHg",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200-alternative/company-logo_200_200-alternative/0/1630503006142/nanox_imaging_logo?e=1795046400&v=beta&t=TGGgdJk0RVQG1YOkdM6Dba42uHDOSF9zHWC6BexgyIg",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630503006130/nanox_imaging_logo?e=1795046400&v=beta&t=2J5D3amtiqRcs5-yNW1xSMG0CcsdH2BdAcMCHa3jm4w",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400-alternative/company-logo_400_400-alternative/0/1630503006142/nanox_imaging_logo?e=1795046400&v=beta&t=EE-5kw1K9FVhV74VX6SEKK4umj0FkErKglpLGt6FvAk",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Petah Tikva, Center District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 3,
+     "numMonths": 10
+    },
+    "startedOn": {
+     "month": 1,
+     "year": 2023
+    },
+    "companyId": "10283431",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/10283431"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4D03AQG3FDojfd9gqQ/profile-displayphoto-crop_800_800/B4DZqiZAIqIkAQ-/0/1763661056611?e=1795046400&v=beta&t=MNmdjFYmnG_ly2FlNEE9Aiji1RuDD-cVTnBSbRr4Zog",
+  "location": {
+   "linkedinText": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:16.979Z"
+  }
+ },
+ {
+  "id": "ACwAAADv4xIB4_pj3Upx8jeCPMMl2ZG08ewPVcg",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAADv4xIB4_pj3Upx8jeCPMMl2ZG08ewPVcg",
+  "firstName": "Moti",
+  "lastName": "Greisas",
+  "summary": " Proven, time-honored experience in the establishment, management, and on-going\n        technological upgrade of Global Operations at leading international high-tech companies.\n  \n\tExpertise in Manufacturing, Supply Chain, NPI, Manufacturing Engineering ATE, Purchasing,\n        Planning & Control, Sales Administration & Information Technologies \n\n\tLeader in the cross-company implementation of quality procedures for FDA and ISO approvals\n\tHighly proficient in international business negotiations & cost reduction\n \n\tExpert in the implementation of DHR, PLM, ERP & CRM applications\n \n\tStrong decision-making capabilities for superior qualitative and quantitative results \n,",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 15,
+     "numMonths": 1
+    },
+    "companyName": "Flight Medical Innovations Ltd.",
+    "description": "•\tRestructured and managed a heterogenous Operations team comprising Manufacturing, Mechanical Development, NPI, Configuration Control, Product Certification, Testing Technologies, Purchasing, Supply Chain, Sales Administartion, and Customer Support; \n•\tOff-Shore management of international logistic activities and Contract Manufacturers in Israel and China, achieving a steady production ramp-up and doubling production volumes; \n•\tDefined and led the cross-company implementation of ERP (MFG PRO), PLM (Arena), CRM (Microsoft Dynamics) and Budget Control (Bizdoc) systems, and their interfaces;\n•\tRevamped the Production line by introducing modern, innovative technologies; \n•\tDeveloped and installed a breakthrough DHR tracking system;\n•\tOptimized the Supply Chain flow, significanly shortening time-to-market.",
+    "title": "COO",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:1457064",
+     "name": "Flight Medical Innovations Ltd.",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4E0BAQGesbAp8hC4cA/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1631316734019?e=1795046400&v=beta&t=5rF5FcqxQsBTX5LfvKcSo3QVkS2j0rR6rAca-G97t64",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1631316734019?e=1795046400&v=beta&t=rhw5NazFKEgB3WStmB8xFMkc7qRToVdbXlVQrr6TltU",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1631316734019?e=1795046400&v=beta&t=xUChmkX7WfYaKHM5wnm5vm1zRgBj6N7QvgMAaOzNC4Q",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Device",
+     "location": "Petah Tikva, Center District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 15,
+     "numMonths": 1
+    },
+    "startedOn": {
+     "month": 10,
+     "year": 2011
+    },
+    "companyId": "1457064",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/1457064"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C4E03AQGTZ-bVL4aTSg/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1517737225414?e=1795046400&v=beta&t=BR5TXhVn6PMVWoV8ImyT2np-8Xxd-rt1xvkTdTwuGU0",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:17.029Z"
+  }
+ },
+ {
+  "id": "ACwAAA_-cdsBwQ-TZ4ghvLaSgOF5kGIUYeByxCY",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAA_-cdsBwQ-TZ4ghvLaSgOF5kGIUYeByxCY",
+  "firstName": "Naftali",
+  "lastName": "Schapiro",
+  "summary": "Certified Physical Therapist & Sport Therapist with a passion for innovation and \r\na strong commitment to improving patient well-being through finding creative \r\nsolutions. \r\nCurrently seeking a new professional challange in the rehabilitation technology \r\nspace. My mission is to leverage my clinical expertise, leadership skills, and passion \r\nfor technology in order to contribute to the development of products that make \r\npositive impacts on patients' lives.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 1,
+     "numMonths": 6
+    },
+    "companyName": "EyeControl",
+    "title": "VP Clinical Operations and customer success ",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:18089088",
+     "name": "EyeControl",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D4D0BAQHwUlKEuIkSrQ/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B4DZu847v1JcAM-/0/1768400600456/eyecontrol_logo?e=1795046400&v=beta&t=LHhpfrNmAwazkv-klbXVD5aJJMN17i3deO4z8rTlFow",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B4DZu847v1JcAU-/0/1768400600456/eyecontrol_logo?e=1795046400&v=beta&t=WTxaE9R01l2_i3SAT59_vQ9Rb-AgE5LUCOIVZitV12A",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B4DZu847v1JcAc-/0/1768400600456/eyecontrol_logo?e=1795046400&v=beta&t=O-E9U2Q0CUSVNN9WBBtmDtNCaE-GgSReqRlxqCbF7Iw",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Device",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 4,
+     "numMonths": 8
+    },
+    "startedOn": {
+     "month": 5,
+     "year": 2025
+    },
+    "companyId": "18089088",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/18089088"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4D03AQFGbHt6oP4QAQ/profile-displayphoto-crop_800_800/B4DZtVlYKGI4AI-/0/1766667420861?e=1795046400&v=beta&t=yMDMn3fIl-bqrevIurYS8jiGteVGHikcScNKS0-45CI",
+  "location": {
+   "linkedinText": "Zikhron Yaakov, Haifa District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:17.075Z"
+  }
+ },
+ {
+  "id": "ACwAAALGjpEB29KDZAQTyy43OranIWKRRL16jf0",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAALGjpEB29KDZAQTyy43OranIWKRRL16jf0",
+  "firstName": "Tali",
+  "lastName": "Lavi",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 4
+    },
+    "companyName": "Neopharm Medical Supplies",
+    "title": "Vice President Operations",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:7205494",
+     "name": "Neopharm Medical Supplies",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQGiIH1D8iQTgQ/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630479153703/neopharm_medical_logo?e=1795046400&v=beta&t=czySKHcWF83HZ0EL4g3Jg4rAv7_V1T7SIzWALVzbtcY",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630479153703/neopharm_medical_logo?e=1795046400&v=beta&t=NUFxkc89LVFymhHbPBaD43mQ8LwfbjKy2c-Mg0uQbKU",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630479153703/neopharm_medical_logo?e=1795046400&v=beta&t=-adyB4QfLc_2kADYGPCiPftY_lezgkFqm4ZFKS2NjuY",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Herzliya, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 21,
+     "numMonths": 7
+    },
+    "startedOn": {
+     "month": 11,
+     "year": 2022
+    },
+    "companyId": "7205494",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/7205494"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4D03AQEjxnRJ3loMEQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1669221915957?e=1795046400&v=beta&t=L9BUJ-EeRYKg_Mei_GFcPCNY2w9rZrTYnJyKwTjXHFg",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:17.121Z"
+  }
+ },
+ {
+  "id": "ACwAACcNo88B0venu4nsWRPmFEcF7PyrMRWSrow",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAACcNo88B0venu4nsWRPmFEcF7PyrMRWSrow",
+  "firstName": "Lilach",
+  "lastName": "Zaks",
+  "summary": "Operations &amp; People professional with 15+ years of experience across operations, employee experience, marketing, and communications. I partner with leadership to turn business priorities into efficient operations, strong employee experiences, and scalable processes.Passionate about building people-centered workplaces where culture, engagement, and business performance go hand in hand. Known for connecting the dots, bringing structure to complexity, and driving initiatives from strategy to execution. I bring a hands-on, business-oriented mindset, strong stakeholder management, and a genuine passion for making organizations and people thrive.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 7,
+     "numMonths": 9
+    },
+    "companyName": "CorNeat Vision",
+    "description": "Lead Operations & Employee Experience across the organization, partnering with executive leadership and cross-functional teams to build effective processes, strengthen organizational effectiveness, and create an engaging workplace.\n\n• Operations & Process Improvement: Lead cross-functional initiatives, building scalable processes, policies, and workflows that improve efficiency and consistency.\n• Employee Experience & Engagement: Lead employee experience, engagement, wellness, and well-being programs that strengthen culture, connection, and employee engagement.\n• Executive & Cross-Functional Partnership: Partner with leadership to identify needs, develop solutions, and drive initiatives from idea to execution.\n• Vendor & Resource Management: Manage vendors, contracts, budgets, and external partnerships, balancing cost, quality, and business needs.\n• Organizational Effectiveness: Identify opportunities to simplify and improve employee-facing processes and build solutions that support business growth.",
+    "title": "Head of Operations & HR",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:18006267",
+     "name": "CorNeat Vision",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4E0BAQGNO2We9zqtCw/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630585157400/corneat_vision_logo?e=1795046400&v=beta&t=nY-5_HAm-iyEJeOToJHc8PhXLjLuIykomisAx_slWoM",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630585157400/corneat_vision_logo?e=1795046400&v=beta&t=E5s06nU_FioM8xxfx7w8V71yEInqUecZij2pzUEu-HE",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630585157400/corneat_vision_logo?e=1795046400&v=beta&t=aq1ipcB7kSj6gyBR_4WzPieSMcnzqc42mGIxFO3BFLA",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Raanana, Center District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 7,
+     "numMonths": 9
+    },
+    "startedOn": {
+     "month": 2,
+     "year": 2019
+    },
+    "companyId": "18006267",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/18006267"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C4D03AQFZrmOkEKJdiQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1660059439858?e=1795046400&v=beta&t=f01qWTGZsQTWySdrY7IrerGXp4D7DJx2rk7A1mrKsyY",
+  "location": {
+   "linkedinText": "Herzliya, Tel Aviv District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:17.180Z"
+  }
+ },
+ {
+  "id": "ACwAAAnrbAEBqiQ6Zu5vDD1g7rIWYys3Jfr8cvg",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAnrbAEBqiQ6Zu5vDD1g7rIWYys3Jfr8cvg",
+  "firstName": "Anat",
+  "lastName": "Kaphan",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 6
+    },
+    "companyName": "Nanox Vision",
+    "title": "Chief Product Officer",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:10283431",
+     "name": "Nanox Vision",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQFz1fbPImO6Rw/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630503006130/nanox_imaging_logo?e=1795046400&v=beta&t=3u8aw-DNOLpFfV2s5JvRJFzOtfurKvvVdKaiq66EuV4",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100-alternative/company-logo_100_100-alternative/0/1630503006142/nanox_imaging_logo?e=1795046400&v=beta&t=xXyD5YUGWzjd-yIyemol8Oz_xQ4RGZRwfv6kDEvi7hs",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630503006130/nanox_imaging_logo?e=1795046400&v=beta&t=1R67U8pNUcE57lh7q4GrMs27D8_gSTicF2nbDC-LEHg",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200-alternative/company-logo_200_200-alternative/0/1630503006142/nanox_imaging_logo?e=1795046400&v=beta&t=TGGgdJk0RVQG1YOkdM6Dba42uHDOSF9zHWC6BexgyIg",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630503006130/nanox_imaging_logo?e=1795046400&v=beta&t=2J5D3amtiqRcs5-yNW1xSMG0CcsdH2BdAcMCHa3jm4w",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400-alternative/company-logo_400_400-alternative/0/1630503006142/nanox_imaging_logo?e=1795046400&v=beta&t=EE-5kw1K9FVhV74VX6SEKK4umj0FkErKglpLGt6FvAk",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Petah Tikva, Center District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 7,
+     "numMonths": 8
+    },
+    "startedOn": {
+     "month": 11,
+     "year": 2020
+    },
+    "companyId": "10283431",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/10283431"
+   },
+   {
+    "tenureAtPosition": {
+     "numYears": 7,
+     "numMonths": 8
+    },
+    "companyName": "Nanox Vision",
+    "title": "Vice President ",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:10283431",
+     "name": "Nanox Vision",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQFz1fbPImO6Rw/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630503006130/nanox_imaging_logo?e=1795046400&v=beta&t=3u8aw-DNOLpFfV2s5JvRJFzOtfurKvvVdKaiq66EuV4",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100-alternative/company-logo_100_100-alternative/0/1630503006142/nanox_imaging_logo?e=1795046400&v=beta&t=xXyD5YUGWzjd-yIyemol8Oz_xQ4RGZRwfv6kDEvi7hs",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630503006130/nanox_imaging_logo?e=1795046400&v=beta&t=1R67U8pNUcE57lh7q4GrMs27D8_gSTicF2nbDC-LEHg",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200-alternative/company-logo_200_200-alternative/0/1630503006142/nanox_imaging_logo?e=1795046400&v=beta&t=TGGgdJk0RVQG1YOkdM6Dba42uHDOSF9zHWC6BexgyIg",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630503006130/nanox_imaging_logo?e=1795046400&v=beta&t=2J5D3amtiqRcs5-yNW1xSMG0CcsdH2BdAcMCHa3jm4w",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400-alternative/company-logo_400_400-alternative/0/1630503006142/nanox_imaging_logo?e=1795046400&v=beta&t=EE-5kw1K9FVhV74VX6SEKK4umj0FkErKglpLGt6FvAk",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Petah Tikva, Center District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 7,
+     "numMonths": 8
+    },
+    "startedOn": {
+     "month": 3,
+     "year": 2019
+    },
+    "companyId": "10283431",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/10283431"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C5603AQGBSXybVymGlA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1517466240584?e=1795046400&v=beta&t=Ulju1JHyhKYVPjPSCpuIcCIqJmrxJkB6bEKyPZw1wyo",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:17.217Z"
+  }
+ },
+ {
+  "id": "ACwAAADWOiQBPZLz23c9JquGGrxycMXkgSA_5nU",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAADWOiQBPZLz23c9JquGGrxycMXkgSA_5nU",
+  "firstName": "Mark",
+  "lastName": "Zavedivker",
+  "summary": "Experienced Operations Manager with a demonstrated history of working in the medical device and pharmaceutical industries.\nOver 11 years of experience at both large firms as well as startups companies. \nOperations management, end to end transformation from R&D phase to mass production, pharmaceutical and medical device manufacturing.\n\n",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 7,
+     "numMonths": 6
+    },
+    "companyName": "E-Motion Medical Ltd",
+    "title": "Engineering Manager",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:4834857",
+     "name": "E-Motion Medical Ltd",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C560BAQGgS5C2hKnhiQ/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1631330682828?e=1795046400&v=beta&t=AX3StaQLZ9oiWXvDmRsUSa0gHrab4tvR60Pytz37dTU",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1631330682828?e=1795046400&v=beta&t=KdosP9BqsO2FPS53k2B-pWwWlGfcwua3qppZ53wroNI",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1631330682828?e=1795046400&v=beta&t=IpVIqJqGhzi_e7J4Lo_Fkz8a5WBrPNXt9-OByHVJX8o",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 7,
+     "numMonths": 6
+    },
+    "startedOn": {
+     "month": 5,
+     "year": 2019
+    },
+    "companyId": "4834857",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/4834857"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C4D03AQHyfosOlyxy1g/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1548931541350?e=1795046400&v=beta&t=O9ZRxac1zx7tUjkVeN1pNkAIYwEuIPEOBWuff_ImtLw",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:17.256Z"
+  }
+ },
+ {
+  "id": "ACwAAAABh7kBXxEmq96gzuKacNxzalK37Q6GsAw",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAABh7kBXxEmq96gzuKacNxzalK37Q6GsAw",
+  "firstName": "Dror",
+  "lastName": "Galron",
+  "summary": "Self-motivated, hardworking technology leader with years of managerial and hands-on experience in leading the design, development, and deployment of multidisciplinary products, from the initial concept to successful launch and operation.\nWide-range experience in a variety of disciplines, including Medical Devices, IoT, Smart-Mobility, Embedded Systems, SaaS, Networking & Communication, and more.\nVersatile skills in system architectures, operating systems, and programming languages.\nExcellent problem-solving, analytical, and design skills.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 6,
+     "numMonths": 2
+    },
+    "companyName": "SMART Medical Systems LTD.",
+    "description": "SMART is a pioneer in the development and manufacturing of medical devices, specializing in the field of gastroenterology and gastrointestinal (GI) endoscopy. \nLeading all operational aspects including R&D and Logistics",
+    "title": "VP R&D and Operations ",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:1389915",
+     "name": "SMART Medical Systems LTD.",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C510BAQFLd-9ZMHhlVw/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1631389774156?e=1795046400&v=beta&t=saZOWPOe060DOyteQz1DM7H_2xUZ3cGB1v96Tn8pwB4",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1631389774156?e=1795046400&v=beta&t=bIYG8lsw6WrGivvA8nSSma4sLC6ebCcayOz1yGma6aE",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1631389774156?e=1795046400&v=beta&t=jbHfZEVWnjcWhyHPlCKHlXLAdAiQJmMZOQN75uCeUBM",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Raanana, Center District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 6,
+     "numMonths": 2
+    },
+    "startedOn": {
+     "month": 9,
+     "year": 2020
+    },
+    "companyId": "1389915",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/1389915"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4D03AQFeVToIYk7qyg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1675607034991?e=1795046400&v=beta&t=blFpPa7KUgTqGvhWUgP5b6Pp2ccfF6x2lKGerblSn2g",
+  "location": {
+   "linkedinText": "Center District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:17.310Z"
+  }
+ },
+ {
+  "id": "ACwAAB75UkIBptVR5ZUgCljjJn6q32WTxyGy3QM",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAB75UkIBptVR5ZUgCljjJn6q32WTxyGy3QM",
+  "firstName": "Taeju",
+  "lastName": "Chae",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 2,
+     "numMonths": 10
+    },
+    "companyName": "Nanox Vision",
+    "description": "• Led a job analysis consulting project for organizational role design.\n• Coordinated with industrial complex authorities and regulatory agencies\n• Designed and implemented the administrative processes and policies",
+    "title": "HR & General Affairs Manager",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:10283431",
+     "name": "Nanox Vision",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQFz1fbPImO6Rw/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630503006130/nanox_imaging_logo?e=1795046400&v=beta&t=3u8aw-DNOLpFfV2s5JvRJFzOtfurKvvVdKaiq66EuV4",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100-alternative/company-logo_100_100-alternative/0/1630503006142/nanox_imaging_logo?e=1795046400&v=beta&t=xXyD5YUGWzjd-yIyemol8Oz_xQ4RGZRwfv6kDEvi7hs",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630503006130/nanox_imaging_logo?e=1795046400&v=beta&t=1R67U8pNUcE57lh7q4GrMs27D8_gSTicF2nbDC-LEHg",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200-alternative/company-logo_200_200-alternative/0/1630503006142/nanox_imaging_logo?e=1795046400&v=beta&t=TGGgdJk0RVQG1YOkdM6Dba42uHDOSF9zHWC6BexgyIg",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630503006130/nanox_imaging_logo?e=1795046400&v=beta&t=2J5D3amtiqRcs5-yNW1xSMG0CcsdH2BdAcMCHa3jm4w",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400-alternative/company-logo_400_400-alternative/0/1630503006142/nanox_imaging_logo?e=1795046400&v=beta&t=EE-5kw1K9FVhV74VX6SEKK4umj0FkErKglpLGt6FvAk",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Petah Tikva, Center District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 5
+    },
+    "startedOn": {
+     "month": 1,
+     "year": 2024
+    },
+    "companyId": "10283431",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/10283431"
+   }
+  ],
+  "location": {
+   "linkedinText": "South Korea"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:17.356Z"
+  }
+ },
+ {
+  "id": "ACwAAAMLfaMB67-TqkwhG71YRh7alYmskgi7etE",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAMLfaMB67-TqkwhG71YRh7alYmskgi7etE",
+  "firstName": "Sefi",
+  "lastName": "Argaman",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 26,
+     "numMonths": 10
+    },
+    "companyName": "Neopharm medical supplies Ltd",
+    "title": "General manager",
+    "current": true,
+    "tenureAtCompany": {
+     "numYears": 26,
+     "numMonths": 10
+    },
+    "startedOn": {
+     "year": 2000
+    }
+   }
+  ],
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:17.393Z"
+  }
+ },
+ {
+  "id": "ACwAAAGrlQABspN4Y22W-FJ81ezrD4WbjUcB4tg",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAGrlQABspN4Y22W-FJ81ezrD4WbjUcB4tg",
+  "firstName": "Amir",
+  "lastName": "Blumenfeld",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {},
+    "companyName": "paieon medical inc.",
+    "title": "coo, pm",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:52919",
+     "name": "Paieon Medical",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQEpt_a5CS34zw/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1631315539260?e=1795046400&v=beta&t=Skf1UpcEUDMQpxKWNkyNJKOqlKKkci9Moe5dpKqpyG4",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1631315539260?e=1795046400&v=beta&t=7YpyC-OeUbfAkcs__rBtY5wdq4p4kxV7q0XInFwcfMc",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1631315539260?e=1795046400&v=beta&t=Sf_tUpvGOJi46Lc7C6DXePnTYJskmR-dzponuhNh5Tw",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Rosh HaAyin, Center District, Israel"
+    },
+    "tenureAtCompany": {},
+    "companyId": "52919",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/52919"
+   }
+  ],
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:17.433Z"
+  }
+ },
+ {
+  "id": "ACwAAAy60cUB5yiogwrStgvW2Kq39GkvWHbjn24",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAy60cUB5yiogwrStgvW2Kq39GkvWHbjn24",
+  "firstName": "Rotem (Yehuda)",
+  "lastName": "Kakon",
+  "summary": "$250M+ deployed across defense, deep tech, and strategic technologies through direct investments and fund allocations.\n\nLimited Partner in 16+ leading venture capital funds across Israel, the United States, and Europe.\n\nOperating at the highest levels of capital allocation and national strategy, connecting institutional capital with mission-critical technologies.\n\nFormer Chief of Staff to two Israeli Government Ministers with direct responsibility for economic and national security leadership.\n\nBacking resilient technologies shaping sovereignty, defense, and strategic advantage.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 5,
+     "numMonths": 5
+    },
+    "companyName": "MEDX Xelerator LP",
+    "title": "Board Member",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:12893536",
+     "name": "MEDX Xelerator LP",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQFPThL5jhA2Yw/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1631339153889?e=1795046400&v=beta&t=4Pj1iEZuYxro5PIWt6xpsDdfN_iaekGKKZGa2Sjv_NI",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1631339153889?e=1795046400&v=beta&t=A87-cXnVq22XQzfdsAEeRMW_3ThmXIVx6XgpxByHxhw",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1631339153889?e=1795046400&v=beta&t=Yn9-TWC_imr65ZQkxSjtuUg5YJvVvaMN-xhz19hZWRw",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Device",
+     "location": "Or Yehuda, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 5,
+     "numMonths": 5
+    },
+    "startedOn": {
+     "month": 6,
+     "year": 2021
+    },
+    "companyId": "12893536",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/12893536"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4D03AQH_UAzCveKzjw/profile-displayphoto-crop_800_800/B4DZ3yN37QHgAI-/0/1777885218616?e=1795046400&v=beta&t=d8zOXUKwtKu68LTbRsyEAwkW6j81D3ONa60VSEXZzn4",
+  "location": {
+   "linkedinText": "Tel Aviv District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:17.467Z"
+  }
+ },
+ {
+  "id": "ACwAAABY8eYBoRMs8eeMvY8rRLiCSZfD7Q6wd4s",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAABY8eYBoRMs8eeMvY8rRLiCSZfD7Q6wd4s",
+  "firstName": "Aharon",
+  "lastName": "Deutsch",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 13,
+     "numMonths": 5
+    },
+    "companyName": "Inovytec Medical Solutions Ltd.",
+    "title": "Board Member",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:17885747",
+     "name": "Inovytec",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQFGyFeZnANaTg/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630532496435/inovytec_medical_solutions_logo?e=1795046400&v=beta&t=3cvs48TYP-0FKYCNeGBiqDgv1IVsNy41910Tx1HyIpw",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630532496435/inovytec_medical_solutions_logo?e=1795046400&v=beta&t=jMaCFr_7CCI01Jjzud2xg112rQNYSsRKPVRE8-yLc5Y",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630532496435/inovytec_medical_solutions_logo?e=1795046400&v=beta&t=A8EMWKCjmUqdtytH0K-Ep70S2piAWwNfl_wVQR32lkU",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Raanana, Center District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 13,
+     "numMonths": 5
+    },
+    "startedOn": {
+     "month": 6,
+     "year": 2013
+    },
+    "companyId": "17885747",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/17885747"
+   }
+  ],
+  "location": {
+   "linkedinText": "Yeruham, South District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:17.502Z"
+  }
+ },
+ {
+  "id": "ACwAAACdtxkBJZ9lElkbfU0AQvI3M5kElf5dpEk",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAACdtxkBJZ9lElkbfU0AQvI3M5kElf5dpEk",
+  "firstName": "Ehud",
+  "lastName": "Rafaeli",
+  "summary": "XXX",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 11,
+     "numMonths": 10
+    },
+    "companyName": "Dimedico Medical Technologies Ltd.",
+    "title": "Founder & CEO",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:27091625",
+     "name": "Dimedico Medical Technologies Ltd.",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C560BAQHwLF7r4LVGqQ/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1631320467781?e=1795046400&v=beta&t=8xNQIrc9djQzydt8tSDsIKOMSYpBTiOpHJL-jA8KxvA",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1631320467781?e=1795046400&v=beta&t=htRcWfRC5MWeudFM8il2E1cYkkN0oLt7r0cH3Ckb1hM",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1631320467781?e=1795046400&v=beta&t=FxFQ0xQQm6aGLZyXOEfU0fpyLgRniu-dJ7qeYupcCrc",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Equipment Manufacturing",
+     "location": "Ramat HaSharon, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 11,
+     "numMonths": 10
+    },
+    "startedOn": {
+     "month": 1,
+     "year": 2015
+    },
+    "companyId": "27091625",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/27091625"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C4E03AQEewonUj9Vcig/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516309568750?e=1795046400&v=beta&t=WzsHDsOXyZUPPsXGxQgcpf7nQJIRqOZ_rSvp0s5Os04",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 24,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "Business Operations Manager"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/valve-medical/",
+     "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
+     "https://www.linkedin.com/company/smart-medical-systems/",
+     "https://www.linkedin.com/company/n.i.-medical-ltd/",
+     "https://www.linkedin.com/company/gad-medical/",
+     "https://www.linkedin.com/company/neopharm-medical/",
+     "https://www.linkedin.com/company/paieon-medical/",
+     "https://www.linkedin.com/company/e-motion-medical/",
+     "https://www.linkedin.com/company/biop-medical-ltd./",
+     "https://www.linkedin.com/company/chemitec-advanced-medical-solutions/",
+     "https://www.linkedin.com/company/bsp-biological-signal-processing/",
+     "https://www.linkedin.com/company/dimedico-medical-technologies-ltd/",
+     "https://www.linkedin.com/company/nanox-imaging/",
+     "https://www.linkedin.com/company/momentis-surgical/",
+     "https://www.linkedin.com/company/corneat-vision/",
+     "https://www.linkedin.com/company/eyecontrol/",
+     "https://www.linkedin.com/company/inovytec-medical-solutions/",
+     "https://www.linkedin.com/company/medx-xelerator-lp/",
+     "https://www.linkedin.com/company/clalit-biomedical-engineering/",
+     "https://www.linkedin.com/company/digital-health-israel/"
+    ]
+   },
+   "scrapedAt": "2026-10-30T22:51:17.545Z"
+  }
+ }
+]
