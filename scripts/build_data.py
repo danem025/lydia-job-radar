@@ -21,6 +21,9 @@ data = {
 headhunters = ROOT / "data" / "headhunters.csv"
 data["headhunters"] = load("headhunters") if headhunters.exists() else []
 
+radar = ROOT / "data" / "radar.json"
+data["radar"] = json.loads(radar.read_text(encoding="utf-8")) if radar.exists() else []
+
 out = ROOT / "site" / "data.js"
 out.parent.mkdir(exist_ok=True)
 out.write_text("window.RADAR_DATA = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")

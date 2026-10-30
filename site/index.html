@@ -58,6 +58,8 @@
   .track select,.track textarea,.track input{width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;background:#fff}
   .track textarea{min-height:90px;resize:vertical}
   .note{font-size:12px;color:var(--muted);margin-top:8px}
+  .rb{border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 8px;font:inherit;font-size:12px;cursor:pointer;color:var(--ink)}
+  .rb:hover{background:var(--accent-soft)}
   .radar{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px;line-height:1.6}
   @media (max-width:800px){header{flex-direction:column;gap:10px;align-items:flex-start}.hide-sm{display:none}main{padding:16px}}
 </style>
@@ -73,7 +75,7 @@
 
 <script src="data.js"></script>
 <script>
-const D = window.RADAR_DATA || {vcs:[],companies:[],headhunters:[]};
+const D = Object.assign({vcs:[],companies:[],headhunters:[],radar:[]}, window.RADAR_DATA || {});
 const STATUSES = ["To check","To contact","Contacted","In discussion","Interview","Follow up","Not a fit","Network"];
 const KEY = "radar-tracking-v1";
 
@@ -99,13 +101,13 @@ function vcsOfCompany(c){
 
 // ---- views ----
 const VIEWS = {
-  radar: {label:"Radar"},
+  radar: {label:"Radar", rows:()=>D.radar},
   companies: {label:"Companies", rows:()=>D.companies},
   vcs: {label:"VCs", rows:()=>D.vcs},
   pipeline: {label:"Pipeline"},
   headhunters: {label:"Headhunters", rows:()=>D.headhunters},
 };
-let view = (location.hash||"").slice(1) || "companies";
+let view = (location.hash||"").slice(1) || (D.radar.length ? "radar" : "companies");
 if(!VIEWS[view]) view = "companies";
 const F = {q:"", zone:"", conf:"", status:"", seg:""};
 
@@ -205,13 +207,41 @@ function pipelineView(){
     <td class="name">${esc(r.name)}</td><td>${kind==="vcs"?"VC":"Company"}</td><td>${pill(s, s==="In discussion"||s==="Interview"?"ok":"")}</td>
     <td>${esc(t.followup||"")}</td><td class="why">${esc(t.notes||r.notes||"")}</td></tr>`;}).join("")}</tbody></table>`;
 }
+const RF = {kind:"", hide:true, min:30};
+function radarState(it){ return (track["radar:"+it.id]||{}).state || ""; }
 function radarView(){
-  return `<div class="radar"><h2 style="margin-top:0">Daily radar</h2>
-  <p>This tab will fill every morning with new items, each scored for Lydia:</p>
-  <ul><li>Job posts (LinkedIn, Comeet, Greenhouse, Lever) for COO, Chief of Staff, BizOps, strategy, platform and venture roles</li>
-  <li>Funding rounds, FDA milestones and new CEOs at mapped companies</li>
-  <li>LinkedIn hiring posts and press (Calcalist, The Marker, Globes, Geektime, NoCamels)</li></ul>
-  <p class="note">Not connected yet. Next step after the map is reviewed.</p></div>`;
+  const items = D.radar || [];
+  if(!items.length) return `<div class="radar"><h2 style="margin-top:0">Daily radar</h2>
+    <p>Every morning, new jobs, funding rounds, FDA news and hiring posts land here, scored for Lydia.</p>
+    <p class="note">No items yet. The first daily run fills this tab.</p></div>`;
+  const last = items.reduce((m,i)=>i.found>m?i.found:m,"");
+  const rows = items.filter(i => (!RF.kind || i.kind===RF.kind) && (!RF.hide || radarState(i)!=="dismissed") && (i.score||0)>=RF.min);
+  return `<div class="filters">
+      <select id="rk"><option value="">All types</option>${["job","news","post"].map(k=>`<option ${RF.kind===k?"selected":""} value="${k}">${k==="job"?"Jobs":k==="news"?"News & signals":"LinkedIn posts"}</option>`).join("")}</select>
+      <select id="rm">${[30,50,70].map(v=>`<option ${RF.min===v?"selected":""} value="${v}">Score ≥ ${v}</option>`).join("")}</select>
+      <label style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="rh" ${RF.hide?"checked":""}> Hide dismissed</label>
+      <span class="note" style="margin-left:auto">Last update: ${esc(last)} · ${rows.length} items</span>
+    </div>
+    ${rows.length ? `<table><thead><tr><th>Score</th><th>Item</th><th class="hide-sm">Why</th><th>Found</th><th></th></tr></thead><tbody>
+    ${rows.map(i=>{ const st=radarState(i); return `<tr${st==="saved"?' style="background:#f3faf7"':''}>
+      <td>${pill(i.score, i.score>=70?"ok":(i.score>=50?"":"low"))}</td>
+      <td><a href="${esc(i.url)}" target="_blank" rel="noopener" class="name" style="color:inherit">${esc(i.title)}</a>
+        <div class="sub">${pill(i.kind==="job"?"Job":i.kind==="news"?"News":"Post")} ${esc(i.company)} ${i.location?"· "+esc(i.location):""} · ${esc(i.source)}</div></td>
+      <td class="why hide-sm">${esc(i.why)}</td>
+      <td class="sub">${esc(i.date||i.found)}</td>
+      <td style="white-space:nowrap"><button class="rb" data-id="${esc(i.id)}" data-s="saved">${st==="saved"?"★ Saved":"☆ Save"}</button>
+        <button class="rb" data-id="${esc(i.id)}" data-s="dismissed">✕</button></td></tr>`;}).join("")}</tbody></table>`
+    : `<div class="empty">Nothing matches these filters.</div>`}`;
+}
+function bindRadar(){
+  const rk=document.getElementById("rk"), rm=document.getElementById("rm"), rh=document.getElementById("rh");
+  if(rk) rk.onchange=()=>{RF.kind=rk.value;render();};
+  if(rm) rm.onchange=()=>{RF.min=+rm.value;render();};
+  if(rh) rh.onchange=()=>{RF.hide=rh.checked;render();};
+  document.querySelectorAll(".rb").forEach(b=>b.onclick=()=>{
+    const k="radar:"+b.dataset.id; const cur=(track[k]||{}).state;
+    track[k]={state: cur===b.dataset.s ? "" : b.dataset.s}; save(); render();
+  });
 }
 function headhuntersView(rows){
   if(!rows.length) return `<div class="empty">Headhunters list coming in the next batch.</div>`;
@@ -226,7 +256,7 @@ function render(){
     bindFilters(); renderBody();
   } else if(view==="pipeline"){ m.innerHTML = stats() + pipelineView(); bindRows(); }
   else if(view==="headhunters"){ m.innerHTML = headhuntersView(D.headhunters); }
-  else { m.innerHTML = stats() + radarView(); }
+  else { m.innerHTML = stats() + radarView(); bindRadar(); }
 }
 function renderBody(){
   const rows = applyFilters(view, VIEWS[view].rows());

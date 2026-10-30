@@ -800,5 +800,6 @@ window.RADAR_DATA = {
    "notes": "Fractional track"
   }
  ],
- "headhunters": []
+ "headhunters": [],
+ "radar": []
 };

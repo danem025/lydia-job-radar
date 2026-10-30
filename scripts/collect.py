@@ -1,0 +1,229 @@
+"""Daily collector for Lydia's Job Radar.
+
+Pulls new items from free sources, scores them for Lydia, and merges them
+into data/radar.json (deduplicated, last 60 days kept).
+
+Sources:
+  - LinkedIn public job search (guest pages, no login)
+  - Google News RSS (funding rounds, FDA news, hiring news, mapped companies)
+  - Greenhouse / Lever public job boards (companies listed in config)
+  - Apify LinkedIn posts (optional, only if APIFY_TOKEN and an actor are set)
+
+Run: python3 scripts/collect.py
+"""
+import csv
+import hashlib
+import json
+import os
+import re
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from urllib.parse import quote_plus
+
+import requests
+import feedparser
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+OUT = ROOT / "data" / "radar.json"
+UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
+NOW = datetime.now(timezone.utc)
+
+
+def log(*a):
+    print(*a, file=sys.stderr)
+
+
+def load_map():
+    def rows(name):
+        p = ROOT / "data" / f"{name}.csv"
+        return list(csv.DictReader(open(p, encoding="utf-8"))) if p.exists() else []
+    return rows("companies"), rows("vcs")
+
+
+COMPANIES, VCS = load_map()
+MAPPED = {c["name"].lower(): c for c in COMPANIES}
+MAPPED.update({v["name"].split("(")[0].strip().lower(): v for v in VCS})
+
+
+def item_id(*parts):
+    return hashlib.sha1("|".join(p or "" for p in parts).encode()).hexdigest()[:16]
+
+
+# ---------------- scoring ----------------
+def score(item):
+    """Simple, explainable score (0-100) plus a short 'why' line."""
+    text = f"{item.get('title','')} {item.get('company','')} {item.get('summary','')}".lower()
+    pts, why = 0, []
+
+    for t in CONFIG["target_titles"]:
+        if re.search(r"\b" + re.escape(t.lower()) + r"\b", text):
+            pts += 35
+            why.append(f"target role: {t}")
+            break
+    hits = [k for k in CONFIG["health_keywords"] if k.lower() in text]
+    if hits:
+        pts += 25
+        why.append("health: " + ", ".join(hits[:2]))
+    mapped = next((m for m in MAPPED if m and re.search(r"\b" + re.escape(m) + r"\b", text)), None)
+    if mapped:
+        pts += 20
+        why.append(f"on her map: {MAPPED[mapped]['name']}")
+    city = next((c for c in CONFIG["commute_cities"] if c.lower() in text), None)
+    if city:
+        pts += 10
+        why.append(f"near home: {city}")
+    if any(k in text for k in ["remote", "hybrid"]):
+        pts += 5
+        why.append("remote / hybrid")
+    signals = [s for s in CONFIG["signal_keywords"] if s.lower() in text]
+    if signals and item["kind"] == "news":
+        pts += 15
+        why.append("signal: " + signals[0])
+    if any(k.lower() in text for k in CONFIG["exclude_keywords"]):
+        pts -= 40
+        why.append("seniority/role mismatch")
+    item["score"] = max(0, min(100, pts))
+    item["why"] = "; ".join(why)
+    return item
+
+
+# ---------------- sources ----------------
+def linkedin_jobs():
+    items = []
+    for kw in CONFIG["linkedin_queries"]:
+        url = ("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
+               f"?keywords={quote_plus(kw)}&location=Israel&f_TPR=r604800&start=0")
+        try:
+            r = requests.get(url, headers=UA, timeout=20)
+            if r.status_code != 200:
+                log("linkedin", kw, r.status_code)
+                continue
+        except Exception as e:
+            log("linkedin error", kw, e)
+            continue
+        soup = BeautifulSoup(r.text, "html.parser")
+        for card in soup.select("li"):
+            a = card.select_one("a.base-card__full-link") or card.select_one("a")
+            title = card.select_one(".base-search-card__title")
+            comp = card.select_one(".base-search-card__subtitle")
+            loc = card.select_one(".job-search-card__location")
+            date = card.select_one("time")
+            if not (a and title):
+                continue
+            link = a.get("href", "").split("?")[0]
+            items.append({
+                "id": item_id("li", link),
+                "kind": "job", "source": "LinkedIn",
+                "title": title.get_text(strip=True),
+                "company": comp.get_text(strip=True) if comp else "",
+                "location": loc.get_text(strip=True) if loc else "",
+                "date": date.get("datetime", "") if date else NOW.date().isoformat(),
+                "url": link, "query": kw,
+            })
+        time.sleep(2)
+    return items
+
+
+def google_news():
+    items = []
+    queries = list(CONFIG["news_queries"])
+    # one query per mapped company, in batches to stay light
+    names = [c["name"] for c in COMPANIES if c.get("confidence") != "Low"]
+    for i in range(0, len(names), 6):
+        queries.append(" OR ".join(f'"{n}"' for n in names[i:i + 6]))
+    for q in queries:
+        url = f"https://news.google.com/rss/search?q={quote_plus(q + ' when:7d')}&hl=en-IL&gl=IL&ceid=IL:en"
+        try:
+            feed = feedparser.parse(requests.get(url, headers=UA, timeout=20).content)
+        except Exception as e:
+            log("news error", q, e)
+            continue
+        for e in feed.entries[:15]:
+            published = e.get("published_parsed")
+            date = datetime(*published[:6]).date().isoformat() if published else NOW.date().isoformat()
+            items.append({
+                "id": item_id("gn", e.get("title", "")),
+                "kind": "news", "source": e.get("source", {}).get("title", "Google News"),
+                "title": e.get("title", ""), "company": "", "location": "",
+                "summary": BeautifulSoup(e.get("summary", ""), "html.parser").get_text(" ", strip=True)[:300],
+                "date": date, "url": e.get("link", ""), "query": q,
+            })
+        time.sleep(1)
+    return items
+
+
+def ats_boards():
+    items = []
+    for b in CONFIG.get("greenhouse_boards", []):
+        try:
+            data = requests.get(f"https://boards-api.greenhouse.io/v1/boards/{b['slug']}/jobs", timeout=20).json()
+            for j in data.get("jobs", []):
+                items.append({"id": item_id("gh", str(j["id"])), "kind": "job", "source": "Greenhouse",
+                              "title": j["title"], "company": b["company"],
+                              "location": (j.get("location") or {}).get("name", ""),
+                              "date": (j.get("updated_at") or "")[:10], "url": j["absolute_url"]})
+        except Exception as e:
+            log("greenhouse error", b, e)
+    for b in CONFIG.get("lever_boards", []):
+        try:
+            for j in requests.get(f"https://api.lever.co/v0/postings/{b['slug']}?mode=json", timeout=20).json():
+                items.append({"id": item_id("lv", j["id"]), "kind": "job", "source": "Lever",
+                              "title": j["text"], "company": b["company"],
+                              "location": (j.get("categories") or {}).get("location", ""),
+                              "date": datetime.fromtimestamp(j.get("createdAt", 0) / 1000, timezone.utc).date().isoformat(),
+                              "url": j["hostedUrl"]})
+        except Exception as e:
+            log("lever error", b, e)
+    return items
+
+
+def apify_posts():
+    token, actor = os.environ.get("APIFY_TOKEN"), CONFIG.get("apify_posts_actor")
+    if not (token and actor):
+        log("apify: skipped (no token or actor configured)")
+        return []
+    items = []
+    try:
+        r = requests.post(
+            f"https://api.apify.com/v2/acts/{actor.replace('/', '~')}/run-sync-get-dataset-items?token={token}",
+            json=CONFIG.get("apify_posts_input", {}), timeout=300)
+        for p in r.json() if r.ok else []:
+            text = p.get("text") or p.get("content") or ""
+            url = p.get("url") or p.get("postUrl") or ""
+            items.append({"id": item_id("ap", url or text[:80]), "kind": "post", "source": "LinkedIn post",
+                          "title": text[:140], "summary": text[:400],
+                          "company": (p.get("author") or {}).get("name", "") if isinstance(p.get("author"), dict) else str(p.get("authorName", "")),
+                          "location": "", "date": (p.get("postedAt") or p.get("date") or NOW.isoformat())[:10], "url": url})
+    except Exception as e:
+        log("apify error", e)
+    return items
+
+
+# ---------------- merge ----------------
+def main():
+    old = json.loads(OUT.read_text()) if OUT.exists() else []
+    seen = {i["id"] for i in old}
+    new = []
+    for fn in (linkedin_jobs, google_news, ats_boards, apify_posts):
+        got = fn()
+        log(f"{fn.__name__}: {len(got)} items")
+        for it in got:
+            if it["id"] in seen:
+                continue
+            seen.add(it["id"])
+            it["found"] = NOW.date().isoformat()
+            new.append(score(it))
+    keep_after = (NOW - timedelta(days=60)).date().isoformat()
+    min_score = CONFIG.get("min_score", 30)
+    merged = [i for i in old + new if i.get("found", "") >= keep_after and i.get("score", 0) >= min_score]
+    merged.sort(key=lambda i: (i.get("found", ""), i.get("score", 0)), reverse=True)
+    OUT.write_text(json.dumps(merged, ensure_ascii=False, indent=1), encoding="utf-8")
+    log(f"new kept: {sum(1 for i in new if i['score'] >= min_score)} / total: {len(merged)}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,32 @@
+name: Daily radar
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # about 6-7am Israel time
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests feedparser beautifulsoup4
+      - name: Collect
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python3 scripts/collect.py
+      - name: Build site data
+        run: python3 scripts/build_data.py
+      - name: Commit
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add data/radar.json site/data.js
+          git diff --cached --quiet || git commit -m "Daily radar $(date -u +%F)"
+          git push
