@@ -59,7 +59,10 @@ def score(item):
     text = f"{item.get('title','')} {item.get('company','')} {item.get('location','')} {item.get('summary','')}".lower()
     pts, why = 0, []
 
+    weak = {"platform", "principal", "general manager"}
     for t in (CONFIG["target_titles"] if item["kind"] != "news" else []):
+        if item["kind"] == "post" and t.lower() in weak:
+            continue
         if re.search(r"\b" + re.escape(t.lower()) + r"\b", text):
             pts += 35
             why.append(f"target role: {t}")
@@ -86,7 +89,8 @@ def score(item):
     if signals and item["kind"] == "news":
         pts += 15
         why.append("signal: " + signals[0])
-    if item["kind"] == "news" and not mapped and not re.search(r"\bisrael", text):
+    israeli = re.search(r"\bisrael|\btel[ -]aviv|\bherzliya|\braanana|\bra'anana|\bpetah|\bpetach|\bkfar saba|\bhod hasharon|\bramat gan|\bnetanya|\brehovot|\bhaifa|\bjerusalem|\bירושלים|\bתל אביב", text)
+    if item["kind"] in ("news", "post") and not mapped and not israeli:
         pts -= 60
         why.append("not about Israel")
     if any(re.search(r"\b" + re.escape(k.lower()) + r"\b", text) for k in CONFIG["exclude_keywords"]):
