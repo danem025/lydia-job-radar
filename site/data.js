@@ -818,6 +818,34 @@ window.RADAR_DATA = {
    "why": "health: medical, FDA; on her map: Alpha Tau Medical; signal: FDA approval"
   },
   {
+   "id": "a234db10371f2f4c",
+   "kind": "post",
+   "source": "LinkedIn post",
+   "title": "✨ #NowHiring  ✨   Three companies using AI to turn information into better decisions when it matters most. And they're all hiring:  Function",
+   "summary": "✨ #NowHiring  ✨ \n\nThree companies using AI to turn information into better decisions when it matters most. And they're all hiring:\n\nFunction Health is a membership-based platform for comprehensive lab testing, with personalized health insights. Function has raised over $350M in funding from Redpoint, a16z, FirstMark, Battery Ventures, and Menlo's Shawn Carolan, among other investors. Open roles include Principal Product Designer, VP Sales - Enterprise, Head of Organic Growt, and VP Communications.\n\nOpenEvidence is the AI copilot for doctors, helping physicians make decisions at the point of ca",
+   "company": "Kandace Elam",
+   "location": "Talent and venture. Building careers @ MenloVC",
+   "date": "2026-10-30",
+   "url": "https://www.linkedin.com/posts/activity-7522034614832664576-Y_v2",
+   "found": "2026-10-30",
+   "score": 60,
+   "why": "target role: Platform; health: health"
+  },
+  {
+   "id": "6afb751e6ce1e494",
+   "kind": "post",
+   "source": "LinkedIn post",
+   "title": "Congratulations to everyone behind Lead Free DC on this well-deserved Outstanding Leadership Award! This recognition highlights what’s possi",
+   "summary": "Congratulations to everyone behind Lead Free DC on this well-deserved Outstanding Leadership Award! This recognition highlights what’s possible when DC Water, the CDM Smith-Ramboll Joint Venture and dedicated partners work together to improve public health, safety and water infrastructure across Washington, DC.",
+   "company": "Robert H. Frank II",
+   "location": "Principal Project Manager at CDM Constructors Inc. | MBA | CHMM |",
+   "date": "2026-10-30",
+   "url": "https://www.linkedin.com/posts/robert-h-frank-ii-15a7536_congratulations-to-the-lead-free-dc-team-activity-7522032534038306816-hkh1",
+   "found": "2026-10-30",
+   "score": 60,
+   "why": "target role: Principal; health: health"
+  },
+  {
    "id": "09b2edf6e7156469",
    "kind": "news",
    "source": "Medtech Insight",
@@ -1058,6 +1086,20 @@ window.RADAR_DATA = {
    "found": "2026-10-30",
    "score": 45,
    "why": "target role: Business Operations; near home: Tel Aviv"
+  },
+  {
+   "id": "7c49ed08bcb42117",
+   "kind": "post",
+   "source": "LinkedIn post",
+   "title": "AI-Enabled Executive Assistant 🗂️ 📍 Remote | Full-Time | Philippines-based  A growing cybersecurity consulting firm is looking for a remote ",
+   "summary": "AI-Enabled Executive Assistant 🗂️\n📍 Remote | Full-Time | Philippines-based \nA growing cybersecurity consulting firm is looking for a remote Executive Assistant to support its CEO and Vice President of Business Operations. You’ll own the CEO’s calendar, join routine calls, and prepare Statements of Work to a written rulebook. If you’re organized, take pride in getting every detail right, and always do what you say you’ll do, this is your seat. ✨\n\n🔧 What You’ll Do\n-Own the CEO’s calendar: review the week ahead every Friday and the next day before the US workday ends, resolving conflicts, double ",
+   "company": "Shed Jalbuena",
+   "location": "Recruitment Specialist at HireKayana",
+   "date": "2026-10-30",
+   "url": "https://www.linkedin.com/posts/shed-jalbuena-39366b198_ai-enabled-executive-assistant-remote-activity-7522022672982159360-uMUy",
+   "found": "2026-10-30",
+   "score": 40,
+   "why": "target role: Business Operations; remote / hybrid"
   },
   {
    "id": "1aff294e1e1b956d",
