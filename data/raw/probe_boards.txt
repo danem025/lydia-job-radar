@@ -1,0 +1,12 @@
+sta_home.html: 200 485961 bytes, job-links=208
+sta_search.html: 200 91083 bytes, job-links=21
+sta_page2.html: 200 483018 bytes, job-links=208
+sta_rss.xml: 200 40184 bytes, job-links=100
+sta_job.html: 200 122123 bytes, job-links=11
+techaviv_jobs.html: 200 21816 bytes, job-links=0
+techaviv_q.html: 200 21816 bytes, job-links=0
+janglo_jobs.html: 200 271460 bytes, job-links=0
+janglo_mgmt.html: 200 271450 bytes, job-links=0
+shushu.html: 200 26334 bytes, job-links=0
+consider api tech-aviv: 412 24 bytes '{"error":"INVALID_CSRF"}'
+consider api techaviv: 412 24 bytes '{"error":"INVALID_CSRF"}'
