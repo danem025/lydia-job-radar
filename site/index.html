@@ -304,10 +304,10 @@ function render(){
   renderTabs();
   const m = document.getElementById("main");
   if(view==="companies"||view==="vcs"||view==="headhunters"){
-    m.innerHTML = stats() + filterBar(view, VIEWS[view].rows()) + `<div id="body"></div>`;
-    bindFilters(); renderBody();
+    m.innerHTML = stats() + refreshBar(view) + filterBar(view, VIEWS[view].rows()) + `<div id="body"></div>`;
+    bindFilters(); renderBody(); bindRefresh(view);
   } else if(view==="pipeline"){ m.innerHTML = stats() + pipelineView(); bindRows(); }
-  else { m.innerHTML = stats() + radarView(); bindRadar(); }
+  else { m.innerHTML = stats() + refreshBar(view) + radarView(); bindRadar(); bindRefresh(view); }
 }
 function renderBody(){
   const all = applyFilters(view, VIEWS[view].rows());
@@ -411,6 +411,52 @@ function openRadarItem(id){
   document.querySelectorAll(".ri2").forEach(a => a.onclick = () => openRadarItem(a.dataset.id));
   const gm = document.getElementById("gm"); if(gm) gm.onclick = () => openItem(m.kind, m.i);
   document.getElementById("x").onclick = closeItem;
+}
+
+// ---- refresh buttons (call /api/refresh, which starts a GitHub Actions run) ----
+const REFRESH = {
+  jobs:{target:"jobs",label:"Refresh jobs",ask:"Collect new jobs from LinkedIn, Drushim, Secret Tel Aviv and Tech Aviv now? Takes about 25 minutes."},
+  news:{target:"news",label:"Refresh news",ask:"Collect the latest Israel news now? Takes about 25 minutes (jobs refresh too)."},
+  companies:{target:"companies",label:"Find new companies",ask:"Search LinkedIn for new companies now? Uses about $1.5 of Apify credit, takes about 20 minutes."},
+  vcs:{target:"hiring",label:"Refresh open roles",ask:"Re-read the open roles of every company and VC now? Takes about 25 minutes, free."},
+  headhunters:{target:"headhunters",label:"Find new headhunters",ask:"Search LinkedIn for new headhunters now? Uses about $1 of Apify credit, takes about 10 minutes."},
+};
+const RSTATE = {};
+async function refreshStatus(v){
+  const R = REFRESH[v]; if(!R) return;
+  try{
+    const r = await fetch("api/refresh?target="+R.target); const j = await r.json();
+    RSTATE[v] = j; const el = document.getElementById("rfs"); if(el) el.innerHTML = refreshNote(v);
+  }catch(e){}
+}
+function refreshNote(v){
+  const j = RSTATE[v]; if(!j) return "";
+  if(j.configured===false) return "Refresh isn't switched on yet (needs a GitHub token in Cloudflare).";
+  if(j.msg) return esc(j.msg);
+  if(!j.run) return "";
+  if(j.run.status!=="completed") return "⏳ Update running… reload the page in a few minutes.";
+  return "Last update: "+esc((j.run.updated||"").slice(0,16).replace("T"," "))+" UTC"+(j.run.conclusion==="success"?"":" ("+esc(j.run.conclusion)+")");
+}
+function refreshBar(v){
+  const R = REFRESH[v]; if(!R) return "";
+  return `<div class="filters" style="margin-bottom:10px"><button id="rfb" class="rb" style="padding:7px 14px">↻ ${esc(R.label)}</button><span class="note" id="rfs">${refreshNote(v)}</span></div>`;
+}
+function bindRefresh(v){
+  const R = REFRESH[v], b = document.getElementById("rfb"); if(!R||!b) return;
+  if(!RSTATE[v]) refreshStatus(v);
+  b.onclick = async () => {
+    if(!confirm(R.ask)) return;
+    b.disabled = true;
+    try{
+      const r = await fetch("api/refresh", {method:"POST", headers:{"content-type":"application/json"}, body:JSON.stringify({target:R.target})});
+      const j = await r.json();
+      if(r.ok) RSTATE[v] = {configured:true, msg:"✓ Update started. New data appears in about "+(R.target==="headhunters"?"10":"25")+" minutes: reload the page then."};
+      else if(j.error==="cooldown") RSTATE[v] = {configured:true, msg:"Already started recently. Try again in "+j.minutes+" min."};
+      else if(j.error==="not_configured") RSTATE[v] = {configured:false};
+      else RSTATE[v] = {configured:true, msg:"Couldn't start the update ("+esc(j.error||r.status)+")."};
+    }catch(e){ RSTATE[v] = {configured:true, msg:"Couldn't reach the server."}; }
+    b.disabled = false; const el = document.getElementById("rfs"); if(el) el.innerHTML = refreshNote(v);
+  };
 }
 function closeItem(){ document.body.classList.remove("open"); render(); }
 document.getElementById("shade").onclick = closeItem;
