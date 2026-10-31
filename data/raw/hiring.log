@@ -7,3 +7,6 @@
   linkedin batches 51/90: {'li_requests': 68, 'li_fail': 0, 'li_jobs': 73, 'ats_found': 0}
   linkedin batches 61/90: {'li_requests': 81, 'li_fail': 0, 'li_jobs': 89, 'ats_found': 0}
   linkedin batches 71/90: {'li_requests': 91, 'li_fail': 0, 'li_jobs': 89, 'ats_found': 0}
+  linkedin batches 81/90: {'li_requests': 103, 'li_fail': 0, 'li_jobs': 109, 'ats_found': 0}
+radar published: 6 items (cache holds 1785)
+DONE {'li_requests': 112, 'li_fail': 0, 'li_jobs': 109, 'ats_found': 8} | companies hiring for her: 0 | VCs hiring: 1 | checked rows: 894/1106 | radar +1
