@@ -31,12 +31,14 @@ UA = C.UA
 NOW = datetime.now(timezone.utc)
 STATS = {"li_requests": 0, "li_fail": 0, "li_jobs": 0, "ats_found": 0}
 ISRAEL = re.compile(r"israel|tel[ -]aviv|herzliya|ra'?anana|petah|petach|kfar|hod ha|rosh ha|ramat|givatayim|bnei brak|or yehuda|netanya|rehovot|rishon|holon|haifa|jerusalem|yokneam|modi'?in|remote|hybrid", re.I)
-FIT_ROLE = re.compile(r"chief|\bcoo\b|\bcbo\b|\bvp\b|vice president|head of|director|general manager|managing|strateg|business operations|biz ?ops|operations|business development|\bbd\b|"
-                      r"partnership|alliance|commercial|market access|program|project manager|portfolio|innovation|transformation|business (manager|analyst|lead|unit)|consult|growth|venture|"
-                      r"investment|platform|country manager|market(ing)? strategy|pricing|reimbursement|go[- ]to[- ]market", re.I)
+FIT_ROLE = re.compile(r"chief of staff|chief (operating|business|strategy|commercial)|\bcoo\b|\bcbo\b|strateg|business operations|biz ?ops|operations (manager|director|lead|head)|"
+                      r"(head|vp|vice president|director|lead|manager|senior)[^,]{0,25}\boperations\b|business development|\bbd\b|partnership|alliance|commercial (director|manager|lead|strategy)|market access|"
+                      r"program (manager|director|lead)|project (manager|director)|portfolio (manager|director)|innovation (manager|director|lead)|transformation|"
+                      r"business (manager|analyst|lead|unit)|general manager|managing director|country manager|go[- ]to[- ]market|pricing|reimbursement|growth (manager|lead|director|head)", re.I)
 FIT_EXCLUDE = re.compile(r"\br&d\b|software|developer|\bqa\b|quality|regulatory|clinical (research|affairs|specialist)|scientist|biolog|chemist|nurse|physician|technician|"
-                         r"production|manufactur|supply|mechanical|electrical|algorithm|data scien|cyber|devops|engineer|sales (rep|manager)|account exec|hr |human resources|"
-                         r"recruit|talent|accountant|bookkeep|legal|counsel|customer (service|support)|receptionist|secretary|driver|warehouse|lab ", re.I)
+                         r"production|manufactur|supply|planning|procurement|purchas|account(ing|ant)|budget|forecast|\berp\b|applications|\bit\b|finance|financial|treasury|tax|audit|controller|"
+                         r"mechanical|electrical|algorithm|data scien|cyber|devops|engineer|sales (rep|manager|operations)|account exec|\bhr\b|human resources|"
+                         r"recruit|talent|legal|counsel|customer (service|support)|receptionist|secretary|driver|warehouse|\blab\b|specialist|associate|junior|assistant|coordinator|analyst|intern", re.I)
 
 
 def fits(title):

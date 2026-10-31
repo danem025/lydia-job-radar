@@ -332,7 +332,7 @@ def main(mode):
     new = []
     for c in comp_raw:
         health, fit, row, loc = build_company(c)
-        if health and is_israeli(loc) and row["name"] and fit >= 15:
+        if health and is_israeli(loc) and re.search(r"[A-Za-z0-9\u0590-\u05FF]", row["name"]) and fit >= 15:
             new.append(row)
     cp = ROOT / "data" / "companies.csv"
     existing = read_csv(cp)
