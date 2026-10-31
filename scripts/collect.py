@@ -178,7 +178,8 @@ def score(item):
     if item["kind"] in ("news", "post") and not mapped and not israeli:
         pts -= 60
         why.append("not about Israel")
-    if any(re.search(r"\b" + re.escape(k.lower()) + r"\b", text) for k in CONFIG["exclude_keywords"]):
+    ex_text = item.get("title", "").lower() if item["kind"] == "job" else text
+    if any(re.search(r"\b" + re.escape(k.lower()) + r"\b", ex_text) for k in CONFIG["exclude_keywords"]):
         pts -= 40
         why.append("seniority/role mismatch")
     # Only her sectors: healthtech, medtech, insurtech, biotech / life sciences / science
@@ -323,6 +324,76 @@ def drushim_jobs():
                               "summary": (j.get("description") or "")[:700], "industry": "", "detail": True,
                               "date": NOW.date().isoformat(), "url": f"https://www.drushim.co.il/job/{j.get('id')}/", "query": kw})
             time.sleep(1.5)
+    return items
+
+
+def secret_tlv_jobs():
+    """Secret Tel Aviv job board (WordPress): its RSS feed lists the latest ~100 jobs with company and city."""
+    import html as _h
+    items = []
+    try:
+        r = requests.get("https://jobs.secrettelaviv.com/wpjobboard/xml/rss/", headers=UA, timeout=25)
+        if r.status_code != 200:
+            log("secrettelaviv", r.status_code)
+            return items
+        for blk in re.findall(r"<item>(.*?)</item>", r.text, re.S):
+            def tag(n, b=blk):
+                m = re.search(rf"<{n}>(.*?)</{n}>", b, re.S)
+                return _h.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", m.group(1)).strip()) if m else ""
+            cats = [_h.unescape(c) for c in re.findall(r"<category>(.*?)</category>", blk)]
+            link = tag("link")
+            items.append({"id": item_id("sta", link), "kind": "job", "source": "Secret Tel Aviv", "title": tag("title"), "company": tag("company_name"),
+                          "location": (tag("company_city") or "Israel"), "summary": tag("description")[:700], "industry": ", ".join(cats), "detail": True,
+                          "date": NOW.date().isoformat(), "url": link, "query": "rss"})
+    except Exception as e:
+        log("secrettelaviv error", e)
+    return items
+
+
+TECHAVIV_TERMS = ["chief of staff", "coo", "chief operating officer", "head of operations", "vp operations", "director of operations", "business operations", "bizops",
+                  "strategy", "head of strategy", "business development", "head of business development", "general manager", "partnerships", "venture", "platform"]
+
+
+def techaviv_jobs():
+    """Tech Aviv job board runs on Consider: read its CSRF token from the page, then use its JSON search endpoint."""
+    items = []
+    try:
+        ses = requests.Session()
+        ses.headers.update(UA)
+        home = ses.get("https://jobs.techaviv.com/jobs", timeout=25)
+        m = re.search(r'csrfToken":"([^"]+)"', home.text)
+        if not m:
+            log("techaviv: no csrf token")
+            return items
+        hdr = {"x-csrf-token": m.group(1), "Content-Type": "application/json", "Origin": "https://jobs.techaviv.com", "Referer": "https://jobs.techaviv.com/jobs"}
+        seen = set()
+        for term in TECHAVIV_TERMS:
+            for start in (0, 20):
+                body = {"meta": {"size": 20, "from": start}, "board": {"id": "techaviv", "isParentBoard": True}, "query": {"promoted": False, "query": term}}
+                r = ses.post("https://jobs.techaviv.com/api-boards/search-jobs", json=body, headers=hdr, timeout=25)
+                if r.status_code != 200:
+                    log("techaviv", term, r.status_code, r.text[:120])
+                    break
+                data = r.json()
+                jobs = data.get("jobs") or []
+                if start == 0 and term == TECHAVIV_TERMS[0]:
+                    open(ROOT / "data" / "raw" / "techaviv_sample.json", "w").write(json.dumps(data)[:20000])
+                for j in jobs:
+                    jid = str(j.get("jobId") or j.get("id") or j.get("url") or j.get("title"))
+                    if jid in seen:
+                        continue
+                    seen.add(jid)
+                    locs = j.get("locations") or []
+                    loc = ", ".join(l if isinstance(l, str) else (l.get("name") or l.get("city") or "") for l in locs)[:80]
+                    url = j.get("url") or j.get("applyUrl") or "https://jobs.techaviv.com/jobs"
+                    items.append({"id": item_id("ta", jid), "kind": "job", "source": "Tech Aviv", "title": j.get("title", ""), "company": j.get("companyName", ""),
+                                  "location": loc or "Israel", "summary": (j.get("description") or j.get("summary") or "")[:700], "industry": ", ".join(j.get("industries") or []) if isinstance(j.get("industries"), list) else "",
+                                  "detail": True, "date": (j.get("timeStamp") or NOW.date().isoformat())[:10] if isinstance(j.get("timeStamp"), str) else NOW.date().isoformat(), "url": url, "query": term})
+                if len(jobs) < 20:
+                    break
+                time.sleep(0.8)
+    except Exception as e:
+        log("techaviv error", e)
     return items
 
 
@@ -499,7 +570,7 @@ def main(mode="full"):
         publish_radar(cache)
         return
     fetched = 0
-    for fn in (linkedin_jobs, drushim_jobs, google_news, ats_boards, apify_posts):
+    for fn in (linkedin_jobs, drushim_jobs, secret_tlv_jobs, techaviv_jobs, google_news, ats_boards, apify_posts):
         try:
             got = fn()
         except Exception as e:
