@@ -1,0 +1,53 @@
+name: Open roles at mapped companies and VCs
+
+on:
+  schedule:
+    - cron: "40 4 * * *"   # about 6:40-7:40 Israel time, after the radar
+  workflow_dispatch:
+    inputs:
+      probe:
+        description: "Also test which other job platforms answer from GitHub"
+        default: "no"
+        type: choice
+        options: ["no", "yes"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-write
+  cancel-in-progress: false
+
+jobs:
+  hiring:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests feedparser beautifulsoup4
+      - name: Probe other job platforms
+        if: ${{ inputs.probe == 'yes' }}
+        run: |
+          mkdir -p data/raw
+          python3 scripts/probe_platforms.py > data/raw/probe_platforms.txt 2>&1 || true
+          cat data/raw/probe_platforms.txt
+      - name: Open roles per company
+        run: |
+          mkdir -p data/raw
+          python3 scripts/hiring.py > data/raw/hiring.log 2>&1 || echo "FAILED $?" >> data/raw/hiring.log
+          tail -15 data/raw/hiring.log
+      - name: Build site data
+        if: always()
+        run: python3 scripts/build_data.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add data site/data.js
+          git diff --cached --quiet || git commit -m "Open roles $(date -u +%F)"
+          git pull --rebase origin main
+          git push

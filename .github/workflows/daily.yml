@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: data-write
+  cancel-in-progress: false
+
 jobs:
   collect:
     runs-on: ubuntu-latest
@@ -32,4 +36,5 @@ jobs:
           git config user.email "radar-bot@users.noreply.github.com"
           git add data/radar.json site/data.js data/raw/collect.log data/raw/radar_scored.json
           git diff --cached --quiet || git commit -m "Daily radar $(date -u +%F)"
+          git pull --rebase origin main
           git push

@@ -175,38 +175,49 @@ WINDOW = "r604800" if (OUT.exists() and json.loads(OUT.read_text() or "[]")) els
 
 
 def linkedin_jobs():
-    items = []
+    items, seen_links = [], set()
+    pages = int(CONFIG.get("linkedin_pages", 3))
     for kw in CONFIG["linkedin_queries"]:
-        url = ("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
-               f"?keywords={quote_plus(kw)}&location=Israel&f_TPR={WINDOW}&start=0")
-        try:
-            r = requests.get(url, headers=UA, timeout=20)
-            if r.status_code != 200:
-                log("linkedin", kw, r.status_code)
-                continue
-        except Exception as e:
-            log("linkedin error", kw, e)
-            continue
-        soup = BeautifulSoup(r.text, "html.parser")
-        for card in soup.select("li"):
-            a = card.select_one("a.base-card__full-link") or card.select_one("a")
-            title = card.select_one(".base-search-card__title")
-            comp = card.select_one(".base-search-card__subtitle")
-            loc = card.select_one(".job-search-card__location")
-            date = card.select_one("time")
-            if not (a and title):
-                continue
-            link = a.get("href", "").split("?")[0]
-            items.append({
-                "id": item_id("li", link),
-                "kind": "job", "source": "LinkedIn",
-                "title": title.get_text(strip=True),
-                "company": comp.get_text(strip=True) if comp else "",
-                "location": loc.get_text(strip=True) if loc else "",
-                "date": date.get("datetime", "") if date else NOW.date().isoformat(),
-                "url": link, "query": kw,
-            })
-        time.sleep(2)
+        for page in range(pages):
+            url = ("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
+                   f"?keywords={quote_plus(kw)}&location=Israel&f_TPR={WINDOW}&start={page * 25}")
+            try:
+                r = requests.get(url, headers=UA, timeout=20)
+                if r.status_code in (429, 999):
+                    time.sleep(20)
+                    r = requests.get(url, headers=UA, timeout=20)
+                if r.status_code != 200:
+                    log("linkedin", kw, page, r.status_code)
+                    break
+            except Exception as e:
+                log("linkedin error", kw, e)
+                break
+            soup = BeautifulSoup(r.text, "html.parser")
+            cards = soup.select("li")
+            if not cards:
+                break
+            for card in cards:
+                a = card.select_one("a.base-card__full-link") or card.select_one("a")
+                title = card.select_one(".base-search-card__title")
+                comp = card.select_one(".base-search-card__subtitle")
+                loc = card.select_one(".job-search-card__location")
+                date = card.select_one("time")
+                if not (a and title):
+                    continue
+                link = a.get("href", "").split("?")[0]
+                if link in seen_links:
+                    continue
+                seen_links.add(link)
+                items.append({
+                    "id": item_id("li", link),
+                    "kind": "job", "source": "LinkedIn",
+                    "title": title.get_text(strip=True),
+                    "company": comp.get_text(strip=True) if comp else "",
+                    "location": loc.get_text(strip=True) if loc else "",
+                    "date": date.get("datetime", "") if date else NOW.date().isoformat(),
+                    "url": link, "query": kw,
+                })
+            time.sleep(1.5)
     return items
 
 
@@ -306,7 +317,7 @@ def main():
                 continue
             seen.add(it["id"])
             it["found"] = NOW.date().isoformat()
-            if it["kind"] == "job" and fetched < 90 and title_match(it):
+            if it["kind"] == "job" and fetched < 160 and title_match(it):
                 job_details(it)
                 fetched += 1
                 time.sleep(1.2)
