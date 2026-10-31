@@ -1,8 +1,12 @@
-linkedin_jobs: 288 items
-drushim_jobs: 1572 items
-google_news: 49 items
-ats_boards: 0 items
-apify: skipped (no token or actor configured)
-apify_posts: 0 items
-details: {'detail_ok': 67, 'detail_status': {200: 67, 404: 53}, 'kept_candidates': 0} | new items: 818 | jobs among new: 778 | jobs in sector: 184
-new kept: 5 / total: 16
+linkedin_jobs: 1133 items
+Traceback (most recent call last):
+  File "/home/runner/work/lydia-job-radar/lydia-job-radar/scripts/collect.py", line 426, in <module>
+    main()
+  File "/home/runner/work/lydia-job-radar/lydia-job-radar/scripts/collect.py", line 407, in main
+    new.append(score(it))
+               ^^^^^^^^^
+  File "/home/runner/work/lydia-job-radar/lydia-job-radar/scripts/collect.py", line 167, in score
+    strong = len(STRONG_DOMAIN.findall(item.get("summary", "").lower()))
+                 ^^^^^^^^^^^^^
+NameError: name 'STRONG_DOMAIN' is not defined
+FAILED 1
