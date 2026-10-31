@@ -1,0 +1,1952 @@
+[
+ {
+  "id": "ACwAAAN_E9YBjDM94Eq8azryVarwozwtml8z4Rs",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAN_E9YBjDM94Eq8azryVarwozwtml8z4Rs",
+  "firstName": "Oded",
+  "lastName": "Cohen",
+  "summary": "Innovative, hands-on, technology driven leader with a record of leading design and development of high scale internet systems and products, including big data analytics. Experience in both building teams and products from scratch as well as taking over and improving existing ones. Experience in improving development processes and procedures to increase efficiency. Brings unique skills of understanding business needs, translating those into technology requirements, solutions, and development plans, and also managing teams to successfully execute those plans. Strong organizational, analytical, and communication skills and ability to work effectively with groups from different countries and cultures.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 2,
+     "numMonths": 5
+    },
+    "companyName": "Viz.ai",
+    "title": "General Manager, Israel",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:17897131",
+     "name": "Viz.ai",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D560BAQEQi8Sa7RrQ5w/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B56Z8eTJPiGQAU-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=GoknBs3whfjcFNwvsDN7irOFkFFCCp8LF2Z1TXFYsQU",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B56Z8eTJPiGQAE-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=tBzN_tnRt_m5jYx9YfgGgbqLI5pXQbQjzBrewQCHB2o",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B56Z8eTJPiGQAI-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=MzWl4aZ7y8cl-sAtru8TRen3rhq_M6JQCzVhAHfH9K0",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "San Francisco, Minnesota, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 4,
+     "numMonths": 10
+    },
+    "startedOn": {
+     "month": 6,
+     "year": 2024
+    },
+    "companyId": "17897131",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/17897131"
+   },
+   {
+    "tenureAtPosition": {
+     "numYears": 4,
+     "numMonths": 10
+    },
+    "companyName": "Viz.ai",
+    "title": "VP of Engineering",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:17897131",
+     "name": "Viz.ai",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D560BAQEQi8Sa7RrQ5w/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B56Z8eTJPiGQAU-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=GoknBs3whfjcFNwvsDN7irOFkFFCCp8LF2Z1TXFYsQU",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B56Z8eTJPiGQAE-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=tBzN_tnRt_m5jYx9YfgGgbqLI5pXQbQjzBrewQCHB2o",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B56Z8eTJPiGQAI-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=MzWl4aZ7y8cl-sAtru8TRen3rhq_M6JQCzVhAHfH9K0",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "San Francisco, Minnesota, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 4,
+     "numMonths": 10
+    },
+    "startedOn": {
+     "month": 1,
+     "year": 2022
+    },
+    "companyId": "17897131",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/17897131"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C4D03AQEbGHL9O-atWA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1516763951203?e=1795046400&v=beta&t=iCT80Sa6oAw4RX_lvpY0HuZ8qwEFGcKDU7tEZLuqHjw",
+  "location": {
+   "linkedinText": "Tel Aviv District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:38.150Z"
+  }
+ },
+ {
+  "id": "ACwAACAMJKkBzaidCHi1Ouk06d2auESEVI0Ch2Q",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAACAMJKkBzaidCHi1Ouk06d2auESEVI0Ch2Q",
+  "firstName": "Dor",
+  "lastName": "Zmora",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 1,
+     "numMonths": 4
+    },
+    "companyName": "Viz.ai",
+    "title": "Director of Revenue Operations",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:17897131",
+     "name": "Viz.ai",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D560BAQEQi8Sa7RrQ5w/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B56Z8eTJPiGQAU-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=GoknBs3whfjcFNwvsDN7irOFkFFCCp8LF2Z1TXFYsQU",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B56Z8eTJPiGQAE-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=tBzN_tnRt_m5jYx9YfgGgbqLI5pXQbQjzBrewQCHB2o",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B56Z8eTJPiGQAI-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=MzWl4aZ7y8cl-sAtru8TRen3rhq_M6JQCzVhAHfH9K0",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "San Francisco, Minnesota, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 5,
+     "numMonths": 7
+    },
+    "startedOn": {
+     "month": 7,
+     "year": 2025
+    },
+    "companyId": "17897131",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/17897131"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D5603AQEfQigKsfDELw/profile-displayphoto-crop_800_800/B56ZqPSbLmHIAM-/0/1763340564537?e=1795046400&v=beta&t=c-WJB9hnNuIVn17hkAGe4JLxaWdi41TysaQgl2A4pQs",
+  "location": {
+   "linkedinText": "Austin, Texas, United States"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:38.248Z"
+  }
+ },
+ {
+  "id": "ACwAAAEyoU0BBGigzENPm9chc17iWY5YeW_p4Qk",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAEyoU0BBGigzENPm9chc17iWY5YeW_p4Qk",
+  "firstName": "Steve",
+  "lastName": "Sweeny",
+  "summary": "An accomplished professional, with extensive experience in the healthcare field\n",
+  "openProfile": false,
+  "premium": true,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numMonths": 9
+    },
+    "companyName": "Viz.ai",
+    "title": "Chief Business Officer",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:17897131",
+     "name": "Viz.ai",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D560BAQEQi8Sa7RrQ5w/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B56Z8eTJPiGQAU-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=GoknBs3whfjcFNwvsDN7irOFkFFCCp8LF2Z1TXFYsQU",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B56Z8eTJPiGQAE-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=tBzN_tnRt_m5jYx9YfgGgbqLI5pXQbQjzBrewQCHB2o",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B56Z8eTJPiGQAI-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=MzWl4aZ7y8cl-sAtru8TRen3rhq_M6JQCzVhAHfH9K0",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "San Francisco, Minnesota, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 5,
+     "numMonths": 5
+    },
+    "startedOn": {
+     "month": 2,
+     "year": 2026
+    },
+    "companyId": "17897131",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/17897131"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C5603AQFhGhrJYqOaAA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1551651550332?e=1795046400&v=beta&t=73KltcZZjAEm1pa_3JcR3EcK2FGdCHuCyHfNdwRWhe0",
+  "location": {
+   "linkedinText": "San Francisco, California, United States"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:38.304Z"
+  }
+ },
+ {
+  "id": "ACwAAA4B_kABMJl77CkE6S7J-0fUMJWQ_cRzki4",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAA4B_kABMJl77CkE6S7J-0fUMJWQ_cRzki4",
+  "firstName": "Kirubel",
+  "lastName": "F.",
+  "summary": "Building teams, products, & partnerships at the intersection of 'bio' and 'tech'",
+  "openProfile": false,
+  "premium": true,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 2,
+     "numMonths": 7
+    },
+    "companyName": "Viz.ai",
+    "description": "The leading AI-powered platform for disease detection, patient activation, and care coordination",
+    "title": "Vice President of Business Development",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:17897131",
+     "name": "Viz.ai",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D560BAQEQi8Sa7RrQ5w/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B56Z8eTJPiGQAU-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=GoknBs3whfjcFNwvsDN7irOFkFFCCp8LF2Z1TXFYsQU",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B56Z8eTJPiGQAE-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=tBzN_tnRt_m5jYx9YfgGgbqLI5pXQbQjzBrewQCHB2o",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B56Z8eTJPiGQAI-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=MzWl4aZ7y8cl-sAtru8TRen3rhq_M6JQCzVhAHfH9K0",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "San Francisco, Minnesota, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 2,
+     "numMonths": 7
+    },
+    "startedOn": {
+     "month": 4,
+     "year": 2024
+    },
+    "companyId": "17897131",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/17897131"
+   }
+  ],
+  "location": {
+   "linkedinText": "New York, New York, United States"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:38.349Z"
+  }
+ },
+ {
+  "id": "ACwAAB5KWXMBfQ2O4_oeLQ50YMJjEWLqyes_5B8",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAB5KWXMBfQ2O4_oeLQ50YMJjEWLqyes_5B8",
+  "firstName": "Maxim",
+  "lastName": "Beilin",
+  "summary": "Healthcare Operations executive with a proven track record of leading global SaMD and medical device programs from concept to regulatory clearance and market deployment.Experienced in driving cross-functional execution across QARA, Product, R&amp;D, and Cybersecurity, ensuring compliance with FDA, MDR, ISO 13485, ISO 27001, CE, SOC 2, HIPAA etc.Specializing in scaling operations, optimizing regulatory pathways and enabling fast, agile submissions in AI-driven healthcare environments.Transforming innovative concepts into safe, compliant and impactful (medical) solutions.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 1,
+     "numMonths": 10
+    },
+    "companyName": "AEYE Health",
+    "description": "- Executive ownership of company-wide Operations, Cybersecurity, Regulatory Affairs and Quality Assurance.\n- Scaling operational processes, KPIs, resources planning and HR operations, suppliers’ management and budget control.\n- Oversight of SaMD and non-SaMD products portfolio, ensuring audit readiness and regulatory lifecycle excellence.\n- Full accountability for regulatory compliance and certifications, including FDA 510(k), EU MDR, ISO 13485, ISO/IEC 27001, CE, SOC 2 Type II, HIPAA, AMAR etc.\n",
+    "title": "VP Operations and CISO",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:52141090",
+     "name": "AEYE Health",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C560BAQEst1a4a2eV6Q/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1668523132229/aeyehealth_logo?e=1795046400&v=beta&t=DPzZcAi3h4X0KnIzjcjlwHZ6lfs5TJSXg23hmR87Vwc",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1668523132229/aeyehealth_logo?e=1795046400&v=beta&t=_Wg2vsSLoaw9vzDIUjGT6FBhcWppGM5kxzyYYprnjDw",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1668523132229/aeyehealth_logo?e=1795046400&v=beta&t=9_7T0D2vEQxKeCNJdg_0h28wOCz35sd84GkM0AezZfc",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "New York, New York, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 1,
+     "numMonths": 10
+    },
+    "startedOn": {
+     "month": 1,
+     "year": 2025
+    },
+    "companyId": "52141090",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/52141090"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4D03AQGyeDx_w8eFYA/profile-displayphoto-crop_800_800/B4DZ6S8t5iK4AI-/0/1780581853925?e=1795046400&v=beta&t=_uiftJV55N1hb5XU9EqV1X4wXkj--kk5eNwYo1dt3uk",
+  "location": {
+   "linkedinText": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:38.410Z"
+  }
+ },
+ {
+  "id": "ACwAAAEtfE8BzIPZPEKedzhBN3oUoaRFafHHo44",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAEtfE8BzIPZPEKedzhBN3oUoaRFafHHo44",
+  "firstName": "Eran",
+  "lastName": "Kurman",
+  "summary": "I’m a MedTech commercial executive with a track record of building and scaling businesses around innovative and disruptive healthcare technologies. Much of my career has been spent turning strong technology into a scalable business, developing GTM strategy, building commercial teams and infrastructure, creating clinical adoption, and turning early customer wins into repeatable growth. I’ve done this across early-stage companies and global organizations including Johnson &amp; Johnson and Lumenis, with leadership responsibility across P&amp;L, sales, marketing, business development, customer success and operations. I also bring deep surgical and clinical experience, including global surgical business leadership, extensive work with surgeons and KOLs, new product development and launches, physician education, and clinical development. Expertise: Commercial Strategy amp; GTM | P&amp;L | Business Building amp; Scale-Up | Sales Leadership | Health Systems amp; IDNs | Surgical Technologies | AI amp; Digital Health | Product Commercialization",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 3,
+     "numMonths": 10
+    },
+    "companyName": "AEYE Health",
+    "description": "Lead AEYE Health’s U.S. business and commercialization of autonomous AI technology for diabetic eye screening.\n• Built the U.S. commercial organization and go-to-market infrastructure from the ground up, spanning Sales, Marketing, Business Development, Customer Success and Operations.\n• Own U.S. commercial strategy and P&L, including GTM, market segmentation, pricing, forecasting, budgeting, organizational design and commercial execution.\n• Developed a segmented market strategy spanning independent practices, IPAs/ACOs, Advanced Primary Care organizations, health systems/IDNs and government programs, balancing near-term revenue opportunities with long-term strategic growth.\n• Built the enterprise commercialization model for health systems, from stakeholder alignment and structured pilots through initial deployment and system-wide expansion.\n• Lead strategic relationships with major healthcare organizations and develop clinical, economic and operational business cases supporting adoption.\n• Built KOL, clinical-education, reference-site and market-development programs to accelerate adoption of autonomous AI in established clinical workflows.\n• Designed the customer implementation and success model, with a focus on utilization, customer satisfaction, retention and expansion.\n• Partner closely with Product/R&D, Clinical and Regulatory teams to translate U.S. market requirements into product and organizational priorities.",
+    "title": "General Manager",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:52141090",
+     "name": "AEYE Health",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C560BAQEst1a4a2eV6Q/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1668523132229/aeyehealth_logo?e=1795046400&v=beta&t=DPzZcAi3h4X0KnIzjcjlwHZ6lfs5TJSXg23hmR87Vwc",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1668523132229/aeyehealth_logo?e=1795046400&v=beta&t=_Wg2vsSLoaw9vzDIUjGT6FBhcWppGM5kxzyYYprnjDw",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1668523132229/aeyehealth_logo?e=1795046400&v=beta&t=9_7T0D2vEQxKeCNJdg_0h28wOCz35sd84GkM0AezZfc",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "New York, New York, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 3,
+     "numMonths": 10
+    },
+    "startedOn": {
+     "month": 1,
+     "year": 2023
+    },
+    "companyId": "52141090",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/52141090"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D5603AQEX366vy4HzUw/profile-displayphoto-crop_800_800/B56aCsLzIzGcAI-/0/1789595169575?e=1795046400&v=beta&t=oJYDXihrx0z8eix_YzG8GjbQFyuuGJ1lPfw076We4t8",
+  "location": {
+   "linkedinText": "New York, New York, United States"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:38.467Z"
+  }
+ },
+ {
+  "id": "ACwAAANMTboBrBUTBEdLo9m8YAxyRMObDzzq7E4",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAANMTboBrBUTBEdLo9m8YAxyRMObDzzq7E4",
+  "firstName": "Hadas",
+  "lastName": "Koren",
+  "summary": "Director of R&D operations and program management leader .Certified PMP and Scrum Master with vast experience and extensive knowledge of the project management world in global software development organizations. \nAn experienced manager of managers, helping them lead their teams to meet / exceed their goals.\nExpert in helping medium and large organizations promote change management processes, analyze their current processes and find ways to improve operational efficiency by adopting industry best practices ,with emphasis on the Agile and Lean methodologies and supporting tools.\nServing as the main focal point for operational aspects, representing R&D in cross departments forums, interacting with inbound and outbound stakeholders including C-level.\nLeading cross functional, global R&D teams to deliver projects’ scope, increase quality and customer satisfaction in both on-prem and SaaS products.\nA trainer with high presentation skills; Independent; problem solver; motivated ;reliable and poses great interpersonal skills\nbilgowoman@gmail.com",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 1
+    },
+    "companyName": "Viz.ai",
+    "title": "Senior director, program and operations",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:17897131",
+     "name": "Viz.ai",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D560BAQEQi8Sa7RrQ5w/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B56Z8eTJPiGQAU-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=GoknBs3whfjcFNwvsDN7irOFkFFCCp8LF2Z1TXFYsQU",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B56Z8eTJPiGQAE-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=tBzN_tnRt_m5jYx9YfgGgbqLI5pXQbQjzBrewQCHB2o",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B56Z8eTJPiGQAI-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=MzWl4aZ7y8cl-sAtru8TRen3rhq_M6JQCzVhAHfH9K0",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "San Francisco, Minnesota, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 2,
+     "numMonths": 10
+    },
+    "startedOn": {
+     "month": 11,
+     "year": 2025
+    },
+    "companyId": "17897131",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/17897131"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4D03AQEfO8K62lha-A/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1699358254568?e=1795046400&v=beta&t=LUi7IiaOegR7vXLwPd3gauBEmeT_kx6y8L1S8YtQqEo",
+  "location": {
+   "linkedinText": "Herzliya, Tel Aviv District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:38.529Z"
+  }
+ },
+ {
+  "id": "ACwAAAJxVpoBrokvxlXXF_1a075ZWRoExGdi3E4",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAJxVpoBrokvxlXXF_1a075ZWRoExGdi3E4",
+  "firstName": "Karel",
+  "lastName": "Gless",
+  "summary": "A results-oriented business development leader with 20+ years of experience working for and selling to Life Sciences with a proven track record of achieving goals for revenue, profitability, market share, customer satisfaction, and service to the healthcare community.  Expertise includes go-to-market planning and execution, business development, C-level presentations, key account management, strategic planning and portfolio definition, voice of customer market research, brand awareness, and recruiting and retaining elite talent.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 3,
+     "numMonths": 10
+    },
+    "companyName": "Viz.ai",
+    "description": "Business Development for pharmaceutical, biotech, and medtech companies. Viz brings advanced, FDA-approved AI to clinical point-of-care through a combination of AI and disease-focused, embedded clinical workflows. Enabling disease detection, awareness and appropriate HCP workflow to increase access to life saving treatments.",
+    "title": "Vice President Global Life Sciences Business Development ",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:17897131",
+     "name": "Viz.ai",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D560BAQEQi8Sa7RrQ5w/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B56Z8eTJPiGQAU-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=GoknBs3whfjcFNwvsDN7irOFkFFCCp8LF2Z1TXFYsQU",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B56Z8eTJPiGQAE-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=tBzN_tnRt_m5jYx9YfgGgbqLI5pXQbQjzBrewQCHB2o",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B56Z8eTJPiGQAI-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=MzWl4aZ7y8cl-sAtru8TRen3rhq_M6JQCzVhAHfH9K0",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "San Francisco, Minnesota, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 3,
+     "numMonths": 10
+    },
+    "startedOn": {
+     "month": 1,
+     "year": 2023
+    },
+    "companyId": "17897131",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/17897131"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C5603AQHyWhcM7x9Hhw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1517767806504?e=1795046400&v=beta&t=F_SQwn6zj4JFz5eS-NB2ffuQLB1jyRo8SqxyTfZwoD8",
+  "location": {
+   "linkedinText": "Irvine, California, United States"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:38.579Z"
+  }
+ },
+ {
+  "id": "ACwAAAjNpTEBKI5K09eCPPH0O3wzO8HAeXwFaVg",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAjNpTEBKI5K09eCPPH0O3wzO8HAeXwFaVg",
+  "firstName": "Rhoda",
+  "lastName": "Rios",
+  "summary": "Director Sales Operations with over 20 years of experience supporting Sales and Commercial organizations through scalable processes, strong operational controls, and cross-functional execution. Highly organized and deeply process-oriented, with a proven ability to manage complex initiatives across multiple workstreams without sacrificing accuracy or consistency.\n\nKnown for partnering effectively with Finance, Sales, and Marketing to improve forecasting reliability, data integrity, and execution discipline. Brings strong project management capabilities, clear communication, and technical proficiency across modern sales and reporting systems to drive predictable, sustainable growth.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numMonths": 8
+    },
+    "companyName": "Viz.ai",
+    "title": "Director Sales Operations",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:17897131",
+     "name": "Viz.ai",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D560BAQEQi8Sa7RrQ5w/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B56Z8eTJPiGQAU-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=GoknBs3whfjcFNwvsDN7irOFkFFCCp8LF2Z1TXFYsQU",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B56Z8eTJPiGQAE-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=tBzN_tnRt_m5jYx9YfgGgbqLI5pXQbQjzBrewQCHB2o",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B56Z8eTJPiGQAI-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=MzWl4aZ7y8cl-sAtru8TRen3rhq_M6JQCzVhAHfH9K0",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "San Francisco, Minnesota, United States"
+    },
+    "tenureAtCompany": {
+     "numMonths": 8
+    },
+    "startedOn": {
+     "month": 3,
+     "year": 2026
+    },
+    "companyId": "17897131",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/17897131"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4E03AQHmJ8rBFW2V1w/profile-displayphoto-crop_800_800/B4EZ4dDKkwHYAI-/0/1778603836306?e=1795046400&v=beta&t=fscmdQqH-vwgzu3NzBequuFnmBulERVmxSi4fc6uaOU",
+  "location": {
+   "linkedinText": "Santa Clara, California, United States"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:38.624Z"
+  }
+ },
+ {
+  "id": "ACwAACo2bQcBu6pnaU-TbeImsL1r43_D2xnyOuM",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAACo2bQcBu6pnaU-TbeImsL1r43_D2xnyOuM",
+  "firstName": "Adi",
+  "lastName": "H.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numMonths": 9
+    },
+    "companyName": "AEYE Health",
+    "title": "Head of Marketing and Clinical Operations",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:52141090",
+     "name": "AEYE Health",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C560BAQEst1a4a2eV6Q/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1668523132229/aeyehealth_logo?e=1795046400&v=beta&t=DPzZcAi3h4X0KnIzjcjlwHZ6lfs5TJSXg23hmR87Vwc",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1668523132229/aeyehealth_logo?e=1795046400&v=beta&t=_Wg2vsSLoaw9vzDIUjGT6FBhcWppGM5kxzyYYprnjDw",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1668523132229/aeyehealth_logo?e=1795046400&v=beta&t=9_7T0D2vEQxKeCNJdg_0h28wOCz35sd84GkM0AezZfc",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "New York, New York, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 4,
+     "numMonths": 10
+    },
+    "startedOn": {
+     "month": 2,
+     "year": 2026
+    },
+    "companyId": "52141090",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/52141090"
+   }
+  ],
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:38.687Z"
+  }
+ },
+ {
+  "id": "ACwAAAADqGIBLeAicapMRJk4V50aXuDDsvGyLdw",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAADqGIBLeAicapMRJk4V50aXuDDsvGyLdw",
+  "firstName": "Amit",
+  "lastName": "Wohl",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 5
+    },
+    "companyName": "AEYE Health",
+    "title": "VP Product & Marketing",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:52141090",
+     "name": "AEYE Health",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C560BAQEst1a4a2eV6Q/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1668523132229/aeyehealth_logo?e=1795046400&v=beta&t=DPzZcAi3h4X0KnIzjcjlwHZ6lfs5TJSXg23hmR87Vwc",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1668523132229/aeyehealth_logo?e=1795046400&v=beta&t=_Wg2vsSLoaw9vzDIUjGT6FBhcWppGM5kxzyYYprnjDw",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1668523132229/aeyehealth_logo?e=1795046400&v=beta&t=9_7T0D2vEQxKeCNJdg_0h28wOCz35sd84GkM0AezZfc",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "New York, New York, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 6,
+     "numMonths": 9
+    },
+    "startedOn": {
+     "month": 11,
+     "year": 2021
+    },
+    "companyId": "52141090",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/52141090"
+   }
+  ],
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:38.778Z"
+  }
+ },
+ {
+  "id": "ACwAAA6p468BoTTwaXPdygJZgGaiM0bSt7-OCxA",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAA6p468BoTTwaXPdygJZgGaiM0bSt7-OCxA",
+  "firstName": "Rose",
+  "lastName": "P.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 5,
+     "numMonths": 11
+    },
+    "companyName": "Viz.ai",
+    "title": "Chief Of Staff",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:17897131",
+     "name": "Viz.ai",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D560BAQEQi8Sa7RrQ5w/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B56Z8eTJPiGQAU-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=GoknBs3whfjcFNwvsDN7irOFkFFCCp8LF2Z1TXFYsQU",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B56Z8eTJPiGQAE-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=tBzN_tnRt_m5jYx9YfgGgbqLI5pXQbQjzBrewQCHB2o",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B56Z8eTJPiGQAI-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=MzWl4aZ7y8cl-sAtru8TRen3rhq_M6JQCzVhAHfH9K0",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "San Francisco, Minnesota, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 8,
+     "numMonths": 6
+    },
+    "startedOn": {
+     "month": 12,
+     "year": 2020
+    },
+    "companyId": "17897131",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/17897131"
+   }
+  ],
+  "location": {
+   "linkedinText": "San Francisco, California, United States"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:38.819Z"
+  }
+ },
+ {
+  "id": "ACwAAABsO8YBkCpxKQm8SQ1Y-SnyWo77qa8rM_w",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAABsO8YBkCpxKQm8SQ1Y-SnyWo77qa8rM_w",
+  "firstName": "Yoram",
+  "lastName": "Hordan",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 7,
+     "numMonths": 10
+    },
+    "companyName": "FeelBetter LTD",
+    "description": "Empowering Patients with Chronic Conditions with Personalized Information to Reduce and Optimize Polypharmacy",
+    "title": "Co-Founder, CTO & COO",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:67952819",
+     "name": "FeelBetter",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D4E0BAQFU6iBDdmWmGQ/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B4EZWBJuuyHMAY-/0/1741628566835/feelbetter_ltd_logo?e=1795046400&v=beta&t=hBqaTdbCimLDvwYLiganL797c8YRXWgYrijymwCNxMQ",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B4EZWBJuuyHMAI-/0/1741628566835/feelbetter_ltd_logo?e=1795046400&v=beta&t=2NopyUZYFEpUK1zeGYyh01FEsGiw2WCAGkgapvQePS8",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B4EZWBJuuyHMAQ-/0/1741628566835/feelbetter_ltd_logo?e=1795046400&v=beta&t=BYraGHJwpsukfMQHBzKJx-Nm4HTT9r8EAvK3N1Qvzmo",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "Boston, Massachusetts, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 7,
+     "numMonths": 10
+    },
+    "startedOn": {
+     "month": 1,
+     "year": 2019
+    },
+    "companyId": "67952819",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/67952819"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C5603AQEFbrLBVxvi4A/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516266235484?e=1795046400&v=beta&t=yJCjUy9hfJqPu8_M2omBoWGktYLDWaAVvj13r9jUVAY",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:38.872Z"
+  }
+ },
+ {
+  "id": "ACwAAACwXT8B2JR_dX-owGcVfbqTOve-emVK6TA",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAACwXT8B2JR_dX-owGcVfbqTOve-emVK6TA",
+  "firstName": "Maria",
+  "lastName": "Matatov",
+  "summary": "\n* 14 years experience in design, system engineering and project management \n* System Engineer and Project Management in medical device R&D\n* Multidisciplinary embedded projects in medical, industrial and communication markets.\n* Global companies and start ups. Dynamic and demanding environments.\n* Extensive knowledge of product development process from the idea to MP stage including NPI process\n* Quick understanding of the technology and product requirements.\n\nMaster of Bio- Medical Engineering (M.E) and B.Sc. in Electrical engineering from Technion.\nI am a good team leader with the ability to make things done, quickly adjusted to a new field.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 4,
+     "numMonths": 2
+    },
+    "companyName": "BlueWind Medical",
+    "description": "Overall responsibility for R&D and operations projects management. \nProject managers team direct management and matrix management.\nPrioritize activities across R&D and Operations promoting alignment, visibility, and cross-functional teamwork, leading to the successful execution of projects.",
+    "title": "Director of Program Management R&D and Operations",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:2243132",
+     "name": "BlueWind Medical",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQGUDRS7DYIeEg/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630496942560/bluewind_medical_logo?e=1795046400&v=beta&t=p7pAGZM_h02iYBaWML-HcYzJpNWi9lXjP0D40bQ5mjU",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630496942560/bluewind_medical_logo?e=1795046400&v=beta&t=j4WqdUEidFXqRICh04znbyNC2sl9306qPgnA6ZNzFW0",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630496942560/bluewind_medical_logo?e=1795046400&v=beta&t=hptOG6lcDVUox0i1oITVKj8c1m_H6E4tmAts15iP6os",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Device",
+     "location": "Salt Lake City, Utah, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 5,
+     "numMonths": 8
+    },
+    "startedOn": {
+     "month": 9,
+     "year": 2022
+    },
+    "companyId": "2243132",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/2243132"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C4D03AQFW5mePavh0Ag/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516306788308?e=1795046400&v=beta&t=8Kq9MpidNDsTQ_aZi7ABgJfmlIKg2H52g_a77rJ1p3s",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:38.934Z"
+  }
+ },
+ {
+  "id": "ACwAAAEB9M0B2MFXqzi4u28Q-AUI0RLp3fLL8xg",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAEB9M0B2MFXqzi4u28Q-AUI0RLp3fLL8xg",
+  "firstName": "Gregory",
+  "lastName": "Darland",
+  "summary": "Healthcare operating executive with GM and P&amp;L leadership experience and a track record of driving value creation through strategy, M&amp;A, commercial transformation, innovation, and capital allocation. Experienced at leading business turnarounds, improving operating performance, and allocating capital to higher-value opportunities. Proven ability to translate strategy into execution and lead multidisciplinary teams to deliver measurable growth and financial outcomes.",
+  "openProfile": false,
+  "premium": true,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numMonths": 10
+    },
+    "companyName": "BlueWind Medical",
+    "title": "Board Member",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:2243132",
+     "name": "BlueWind Medical",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQGUDRS7DYIeEg/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1630496942560/bluewind_medical_logo?e=1795046400&v=beta&t=p7pAGZM_h02iYBaWML-HcYzJpNWi9lXjP0D40bQ5mjU",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1630496942560/bluewind_medical_logo?e=1795046400&v=beta&t=j4WqdUEidFXqRICh04znbyNC2sl9306qPgnA6ZNzFW0",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1630496942560/bluewind_medical_logo?e=1795046400&v=beta&t=hptOG6lcDVUox0i1oITVKj8c1m_H6E4tmAts15iP6os",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Medical Device",
+     "location": "Salt Lake City, Utah, United States"
+    },
+    "tenureAtCompany": {
+     "numMonths": 10
+    },
+    "startedOn": {
+     "year": 2026
+    },
+    "companyId": "2243132",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/2243132"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D5603AQHmmK4sb0y9ZA/profile-displayphoto-crop_800_800/B56aBsoalEGsAI-/0/1788528932902?e=1795046400&v=beta&t=jmlUggLjqxDpNJd_p9PxQ_cII6zy6hOnTWPghC_qM0E",
+  "location": {
+   "linkedinText": "Boston, Massachusetts, United States"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:38.986Z"
+  }
+ },
+ {
+  "id": "ACwAAAAS00oBvFXZXWDZSHWAcdtePZLRT2Q-SrE",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAAS00oBvFXZXWDZSHWAcdtePZLRT2Q-SrE",
+  "firstName": "Sean",
+  "lastName": "Ianchulev MD MPH",
+  "summary": "Www.drianchulev.com\nHarvard-trained physician-scientist, inventor, entrepreneur, and innovator.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 7,
+     "numMonths": 9
+    },
+    "companyName": "AEYE Health",
+    "title": "Board Member",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:52141090",
+     "name": "AEYE Health",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C560BAQEst1a4a2eV6Q/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1668523132229/aeyehealth_logo?e=1795046400&v=beta&t=DPzZcAi3h4X0KnIzjcjlwHZ6lfs5TJSXg23hmR87Vwc",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1668523132229/aeyehealth_logo?e=1795046400&v=beta&t=_Wg2vsSLoaw9vzDIUjGT6FBhcWppGM5kxzyYYprnjDw",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1668523132229/aeyehealth_logo?e=1795046400&v=beta&t=9_7T0D2vEQxKeCNJdg_0h28wOCz35sd84GkM0AezZfc",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "New York, New York, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 7,
+     "numMonths": 9
+    },
+    "startedOn": {
+     "month": 2,
+     "year": 2019
+    },
+    "companyId": "52141090",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/52141090"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4E03AQG4Q6q8NT7Zgw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1704401759134?e=1795046400&v=beta&t=SjuQZzb1UEbmb-gQ5TVX28761YBV0itC0BY-ioOxFzA",
+  "location": {
+   "linkedinText": "New York, New York, United States"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:39.027Z"
+  }
+ },
+ {
+  "id": "ACwAAAeCr2oBnmYYhIowuJu9v9Ta5QKJvutk3Pw",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAeCr2oBnmYYhIowuJu9v9Ta5QKJvutk3Pw",
+  "firstName": "Ido",
+  "lastName": "Fishler",
+  "summary": "I’m a mission‑driven investor, ex‑operator, and former IDF paratrooper officer who believes profit and positive impact should compound together. After starting my first business at 16 and later earning a BSc in Computer Science (Reichman U) and an MBA in Tech & Innovation (Tel Aviv U), I built startups, led SAP’s CVC activity in Israel, and helped launch F2 Venture Capital’s first fund before co‑founding Good Company VC in 2020.\n\nToday, GC VC manages two funds, writing the first institutional check into Israeli founders tackling climate, health, and education with deep‑tech software. Our portfolio companies like BeeHero, Healthee, TULU, ReturnGO Jotit, and others, show that mission‑driven startups can also become category leaders.\n\nDay‑to‑day I partner with founders on product, GTM, and fundraising, powered by the “Israel Tech Matchmaker” plattrom we built to connect startups, corporates, and later‑stage capital.\n\nOff the clock, you’ll find me hiking with my two boys, mentoring soldiers‑turned‑entrepreneurs, or debating “why” over “what” with anyone who’ll listen. If you’re building something bold that makes the world better, let’s talk.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 6,
+     "numMonths": 2
+    },
+    "companyName": "FeelBetter",
+    "title": "Investor",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:67952819",
+     "name": "FeelBetter",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D4E0BAQFU6iBDdmWmGQ/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B4EZWBJuuyHMAY-/0/1741628566835/feelbetter_ltd_logo?e=1795046400&v=beta&t=hBqaTdbCimLDvwYLiganL797c8YRXWgYrijymwCNxMQ",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B4EZWBJuuyHMAI-/0/1741628566835/feelbetter_ltd_logo?e=1795046400&v=beta&t=2NopyUZYFEpUK1zeGYyh01FEsGiw2WCAGkgapvQePS8",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B4EZWBJuuyHMAQ-/0/1741628566835/feelbetter_ltd_logo?e=1795046400&v=beta&t=BYraGHJwpsukfMQHBzKJx-Nm4HTT9r8EAvK3N1Qvzmo",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "Boston, Massachusetts, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 6,
+     "numMonths": 2
+    },
+    "startedOn": {
+     "month": 9,
+     "year": 2020
+    },
+    "companyId": "67952819",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/67952819"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4D03AQFvpXL1satXXg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1671357184741?e=1795046400&v=beta&t=Ka9N3Q5WUbchVuvF6gwsXddDrTVqJFvY_-iR9kLIHR8",
+  "location": {
+   "linkedinText": "Tel Aviv District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:39.077Z"
+  }
+ },
+ {
+  "id": "ACwAAAFEU1UBGFOT_Uy2vreZpAuQrOdKW6DwWPA",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAFEU1UBGFOT_Uy2vreZpAuQrOdKW6DwWPA",
+  "firstName": "Steven",
+  "lastName": "Taubman",
+  "summary": "Venture capital secondary investing with an information technology focus. Providing liquidity to shareholders, entrepreneurs, limited partners and other investors in venture-backed companies and venture capital funds.",
+  "openProfile": false,
+  "premium": true,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 2,
+     "numMonths": 10
+    },
+    "companyName": "Viz.ai",
+    "title": "Investor",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:17897131",
+     "name": "Viz.ai",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D560BAQEQi8Sa7RrQ5w/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B56Z8eTJPiGQAU-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=GoknBs3whfjcFNwvsDN7irOFkFFCCp8LF2Z1TXFYsQU",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B56Z8eTJPiGQAE-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=tBzN_tnRt_m5jYx9YfgGgbqLI5pXQbQjzBrewQCHB2o",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B56Z8eTJPiGQAI-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=MzWl4aZ7y8cl-sAtru8TRen3rhq_M6JQCzVhAHfH9K0",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "San Francisco, Minnesota, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 2,
+     "numMonths": 10
+    },
+    "startedOn": {
+     "year": 2024
+    },
+    "companyId": "17897131",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/17897131"
+   }
+  ],
+  "location": {
+   "linkedinText": "San Francisco, California, United States"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:39.125Z"
+  }
+ },
+ {
+  "id": "ACwAAADAzdEBRheJQn4yoU_uWvJDKHClo3zoDwk",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAADAzdEBRheJQn4yoU_uWvJDKHClo3zoDwk",
+  "firstName": "Karen B",
+  "lastName": "Seagraves, PhD, MPH, NEA-BC",
+  "summary": "Challenging the status quo in healthcare through innovative idea generation, optimization and problem-solving.\n\nI’ve built my progressive 25-year career on this principle and equipped myself for that mission with a unique combination of advanced education, administrative leadership, research, consulting, and extensive bedside experience. \n\n♦ PROFESSIONAL GOALS\nHealthcare leadership role utilizing my diverse experiences as clinician, administrator, consultant and strategic advisor to make positive change resulting in greater efficiencies, access, outcomes and growth.\n\n♦ MY DRIVERS\nI’m driven to provide value and improve quality of life and outcomes for patients/families, clinicians/administrators, and systems/enterprises.\nI am committed to seeking to make things better, because there is always something more we can do.\n\n♦ WHERE I’VE MADE A DIFFERENCE IN HEALTHCARE\nI have a history of success as a strong business development professional skilled in strategic partnerships, use case development, go-to-market strategy, neuroscience service line development, nursing leadership, advanced practice nursing, project management, healthcare consulting, disease management, nursing education, physician engagement, Joint Commission certification, and public speaking. \n\nExamples:\n⋙\tEmployed expertise as Stroke Program Certification Field Reviewer for The Joint Commission, delivering over 300 on-site and 500 remote hospital reviews, providing neuroscience leaders with program assessments and risk identification. \n⋙\tFacilitated the integration of the neuroscience programs of 2 major health systems as Enterprise administrator, organized physician work groups from both systems and drove the team to consensus on deliverables, leading to recognition as highest functioning enterprise service line integration. \n\n♦ WHAT SETS ME APART\n⋙\tMultifaceted insight as clinician, administrator, consultant, and researcher.\n⋙\tAbility to rapidly build rapport, trust, and enthusiasm, and motivate and inspire teams with actionable next steps. \t\n⋙\tI identify gaps and empower and guide teams to close them.\n⋙\tSubject-matter-expert on neuroscience, leadership, nursing administration, healthcare systems, and optimizing implementation of artificial intelligence in healthcare.\n⋙\tSought for guidance for use case identification, strategic partnerships, stroke center certification, neuroscience program strategy, hiring/team building, and executive team engagement.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 4,
+     "numMonths": 4
+    },
+    "companyName": "Viz.ai",
+    "description": "AI Powered Intelligent Care Coordination",
+    "title": "Adminstrative Key Opinion Leader",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:17897131",
+     "name": "Viz.ai",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D560BAQEQi8Sa7RrQ5w/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B56Z8eTJPiGQAU-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=GoknBs3whfjcFNwvsDN7irOFkFFCCp8LF2Z1TXFYsQU",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B56Z8eTJPiGQAE-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=tBzN_tnRt_m5jYx9YfgGgbqLI5pXQbQjzBrewQCHB2o",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B56Z8eTJPiGQAI-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=MzWl4aZ7y8cl-sAtru8TRen3rhq_M6JQCzVhAHfH9K0",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "San Francisco, Minnesota, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 4,
+     "numMonths": 4
+    },
+    "startedOn": {
+     "month": 7,
+     "year": 2022
+    },
+    "companyId": "17897131",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/17897131"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D5603AQGYf5_lltvLDA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1668661342014?e=1795046400&v=beta&t=YRLfYWtnU_yhA6c-z9zGYKc1JBMWtrwmdv6rvwhMeRY",
+  "location": {
+   "linkedinText": "Charlotte, North Carolina, United States"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:39.206Z"
+  }
+ },
+ {
+  "id": "ACwAAAlifXsBSFi0XNvE8nen1ZUNauhlBKfgocc",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAlifXsBSFi0XNvE8nen1ZUNauhlBKfgocc",
+  "firstName": "Spencer",
+  "lastName": "Foust",
+  "summary": "Spencer is a Managing Director at Sozo Ventures, where he leads investments for the firm, from seed to pre-IPO. In 2020, just four years after joining the firm, he made the Forbes 30 Under 30 list. Before Sozo, Mr. Foust worked at Apple, and before that, he worked on the B61 Nuclear Weapon program at Sandia National Labs, where he was one of the youngest in the history of the lab to receive a Top Secret “Q” Security Clearance.\n\nMr. Foust received a Master’s in Management Science and Engineering from Stanford University, and graduated from the University of Arkansas with a BS and honors in Mechanical Engineering. In addition to being an Associate Board Member for the Bay Area chapters of the American Cancer Society and UNICEF, he is also involved with the Stanford Indigenous Alumni Association. Originally from Des Moines, Iowa, he now resides in the Bay Area, where his security clearance status is rarely an issue. \n\nMore on us | www.Sozo.Ventures.",
+  "openProfile": false,
+  "premium": true,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 5
+    },
+    "companyName": "Viz.ai",
+    "title": "Investor",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:17897131",
+     "name": "Viz.ai",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D560BAQEQi8Sa7RrQ5w/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B56Z8eTJPiGQAU-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=GoknBs3whfjcFNwvsDN7irOFkFFCCp8LF2Z1TXFYsQU",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B56Z8eTJPiGQAE-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=tBzN_tnRt_m5jYx9YfgGgbqLI5pXQbQjzBrewQCHB2o",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B56Z8eTJPiGQAI-/0/1782919763119/viz_ai_logo?e=1795046400&v=beta&t=MzWl4aZ7y8cl-sAtru8TRen3rhq_M6JQCzVhAHfH9K0",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "San Francisco, Minnesota, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 5
+    },
+    "startedOn": {
+     "month": 11,
+     "year": 2021
+    },
+    "companyId": "17897131",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/17897131"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C5603AQGvvDp_RgAwDQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1659334649899?e=1795046400&v=beta&t=q4dL-dK6YwWHDaZGSwcTOi0YklLzvG90Y6p0-C8wF60",
+  "location": {
+   "linkedinText": "San Francisco, California, United States"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 22,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/viz-ai/",
+     "https://www.linkedin.com/company/bluewind-medical/",
+     "https://www.linkedin.com/company/aeyehealth/",
+     "https://www.linkedin.com/company/feelbetter-ltd/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:38:39.253Z"
+  }
+ }
+]

@@ -1,8 +1,3 @@
-  harvestapi/linkedin-company: SUCCEEDED, 3 items, total spent 0.000 USD
-  harvestapi/linkedin-company-employees: SUCCEEDED, 8 items, total spent 0.000 USD
-hq-abroad candidates: 150, checking the best 30
-  harvestapi/linkedin-company: SUCCEEDED, 30 items, total spent 0.112 USD
-landscape: +31 rows (3 seeds), total 613; spent 0.112 USD
-enrich_emp: 46 profiles, 21 companies with a business leader; spent 0.112 USD
-employee keys: ['_meta', 'currentPositions', 'firstName', 'id', 'lastName', 'linkedinUrl', 'location', 'openProfile', 'pictureUrl', 'premium']
-employee sample: {"id": "ACwAAABUnOoB9F2k1zXn-lXoZDNgmv3_jvWR0Kg", "linkedinUrl": "https://www.linkedin.com/in/ACwAAABUnOoB9F2k1zXn-lXoZDNgmv3_jvWR0Kg", "firstName": "Mike", "lastName": "Telem", "openProfile": false, "premium": true, "currentPositions": [{"tenureAtPosition": {"numYears": 7, "numMonths": 3}, "companyName": "Kemtai", "description": "Kemtai is a computer vision exercise platform for fitness, physiotherapy & recovery. It analyzes human motion, provides real-time feedback, corrective guidance and runs on any device with a camera. Kemtai provides partners with a rich API framework and thousands of potential exercises.", "title": "Co-Founder & Chief Business Officer", "current": true, "company": {"entityUrn": "urn:li:fs_salesCompany:42125918", "name": "Kemtai", "companyPictureDisplayImage": {"rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQFrw5VJeA1GQg/company-logo_", "artifacts": [{"wid
+searching ops leaders at: [('Viz.ai', 127), ('BlueWind Medical', 45), ('AEYE Health', 19), ('FeelBetter', 18)]
+  harvestapi/linkedin-company-employees: SUCCEEDED, 20 items, total spent 0.080 USD
+enrich_emp: 66 profiles, 26 companies with an ops leader; searched companies: 47; spent 0.080 USD
