@@ -1,20 +1,9 @@
-921 rows, 883 with a LinkedIn company id
-  linkedin batches 1/89: {'li_requests': 2, 'li_fail': 0, 'li_jobs': 5, 'ats_found': 0}
-  linkedin batches 11/89: {'li_requests': 16, 'li_fail': 0, 'li_jobs': 22, 'ats_found': 0}
-  linkedin batches 21/89: {'li_requests': 28, 'li_fail': 0, 'li_jobs': 25, 'ats_found': 0}
-  linkedin batches 31/89: {'li_requests': 41, 'li_fail': 0, 'li_jobs': 35, 'ats_found': 0}
-  linkedin batches 41/89: {'li_requests': 52, 'li_fail': 0, 'li_jobs': 36, 'ats_found': 0}
-  linkedin batches 51/89: {'li_requests': 68, 'li_fail': 0, 'li_jobs': 74, 'ats_found': 0}
-  linkedin batches 61/89: {'li_requests': 81, 'li_fail': 0, 'li_jobs': 90, 'ats_found': 0}
-  linkedin batches 71/89: {'li_requests': 91, 'li_fail': 0, 'li_jobs': 90, 'ats_found': 0}
-  linkedin batches 81/89: {'li_requests': 103, 'li_fail': 0, 'li_jobs': 110, 'ats_found': 0}
-Traceback (most recent call last):
-  File "/home/runner/work/lydia-job-radar/lydia-job-radar/scripts/hiring.py", line 298, in <module>
-    main()
-  File "/home/runner/work/lydia-job-radar/lydia-job-radar/scripts/hiring.py", line 283, in main
-    C.score(it)
-  File "/home/runner/work/lydia-job-radar/lydia-job-radar/scripts/collect.py", line 167, in score
-    strong = len(STRONG_DOMAIN.findall(item.get("summary", "").lower()))
-                 ^^^^^^^^^^^^^
-NameError: name 'STRONG_DOMAIN' is not defined
-FAILED 1
+1106 rows, 891 with a LinkedIn company id
+  linkedin batches 1/90: {'li_requests': 2, 'li_fail': 0, 'li_jobs': 5, 'ats_found': 0}
+  linkedin batches 11/90: {'li_requests': 16, 'li_fail': 0, 'li_jobs': 22, 'ats_found': 0}
+  linkedin batches 21/90: {'li_requests': 28, 'li_fail': 0, 'li_jobs': 25, 'ats_found': 0}
+  linkedin batches 31/90: {'li_requests': 41, 'li_fail': 0, 'li_jobs': 34, 'ats_found': 0}
+  linkedin batches 41/90: {'li_requests': 52, 'li_fail': 0, 'li_jobs': 35, 'ats_found': 0}
+  linkedin batches 51/90: {'li_requests': 68, 'li_fail': 0, 'li_jobs': 73, 'ats_found': 0}
+  linkedin batches 61/90: {'li_requests': 81, 'li_fail': 0, 'li_jobs': 89, 'ats_found': 0}
+  linkedin batches 71/90: {'li_requests': 91, 'li_fail': 0, 'li_jobs': 89, 'ats_found': 0}
