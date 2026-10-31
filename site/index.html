@@ -121,13 +121,15 @@ function vcsOfCompany(c){
 
 // ---- views ----
 const VIEWS = {
-  radar: {label:"Radar", rows:()=>D.radar},
+  jobs: {label:"Jobs", rows:()=>D.radar.filter(i=>i.kind==="job")},
+  news: {label:"News & Posts", rows:()=>D.radar.filter(i=>i.kind!=="job")},
   companies: {label:"Companies", rows:()=>D.companies},
   vcs: {label:"VCs", rows:()=>D.vcs},
   pipeline: {label:"Pipeline"},
   headhunters: {label:"Headhunters", rows:()=>D.headhunters},
 };
-let view = (location.hash||"").slice(1) || (D.radar.length ? "radar" : "companies");
+let view = (location.hash||"").slice(1) || (D.radar.length ? "jobs" : "companies");
+if(view==="radar") view = "jobs";
 if(!VIEWS[view]) view = "companies";
 const F = {q:"", zone:"", conf:"", status:"", seg:"", leader:"", hire:"", sector:""};
 const hireState = r => { const h=r.hiring||""; return h.startsWith("Yes")?"Hiring for Lydia":h.startsWith("No")?"Nothing fitting open":"Not checked yet"; };
@@ -252,14 +254,15 @@ function pipelineView(){
 const RF = {kind:"", hide:true, min:0};
 function radarState(it){ return (track["radar:"+it.id]||{}).state || ""; }
 function radarView(){
-  const items = D.radar || [];
+  const isJobs = view==="jobs";
+  const items = (D.radar || []).filter(i => isJobs ? i.kind==="job" : i.kind!=="job");
   if(!items.length) return `<div class="radar"><h2 style="margin-top:0">Daily radar</h2>
-    <p>Every morning, new jobs, funding rounds, FDA news and hiring posts land here, scored for Lydia.</p>
-    <p class="note">No items yet. The first daily run fills this tab.</p></div>`;
+    <p>${isJobs?"Every morning, new jobs from LinkedIn, Drushim and company career pages land here, scored for Lydia.":"Israel news (funding rounds, FDA, partnerships) and LinkedIn hiring posts land here, scored for Lydia."}</p>
+    <p class="note">${isJobs?"No jobs yet.":"Nothing yet. LinkedIn posts are paused to save Apify credit; news fills this tab each morning."}</p></div>`;
   const last = items.reduce((m,i)=>i.found>m?i.found:m,"");
-  const rows = items.filter(i => (!RF.kind || i.kind===RF.kind) && (!RF.hide || radarState(i)!=="dismissed") && (i.score||0)>=RF.min);
+  const rows = items.filter(i => (isJobs || !RF.kind || i.kind===RF.kind) && (!RF.hide || radarState(i)!=="dismissed") && (i.score||0)>=RF.min);
   return `<div class="filters">
-      <select id="rk"><option value="">All types</option>${["job","news","post"].map(k=>`<option ${RF.kind===k?"selected":""} value="${k}">${k==="job"?"Jobs":k==="news"?"News & signals":"LinkedIn posts"}</option>`).join("")}</select>
+      ${isJobs?"":`<select id="rk"><option value="">News + LinkedIn posts</option>${["news","post"].map(k=>`<option ${RF.kind===k?"selected":""} value="${k}">${k==="news"?"News only":"LinkedIn posts only"}</option>`).join("")}</select>`}
       <select id="rm">${[0,50,70].map(v=>`<option ${RF.min===v?"selected":""} value="${v}">${v?"Score ≥ "+v:"All scores"}</option>`).join("")}</select>
       <label style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="rh" ${RF.hide?"checked":""}> Hide dismissed</label>
       <span class="note" style="margin-left:auto">Last update: ${esc(last)} · ${rows.length} items</span>
