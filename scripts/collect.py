@@ -147,6 +147,10 @@ def score(item):
     if mapped:
         pts += 20
         why.append(f"on her map: {MAPPED[mapped]['name']}")
+    elif item.get("map_boost"):  # found on the company's own page: the company is already on her map
+        mapped = "(map)"
+        pts += 20
+        why.append("company on her map")
     city = next((c for c in CONFIG["commute_cities"] if c.lower() in text), None)
     if city:
         pts += 10
@@ -392,40 +396,116 @@ def apify_posts():
 
 
 # ---------------- merge ----------------
-def main():
-    old = json.loads(OUT.read_text()) if OUT.exists() else []
-    seen = {i["id"] for i in old}
-    new = []
+CACHE = ROOT / "data" / "job_cache.json"
+KEEP_FIELDS = ("id", "kind", "source", "title", "company", "location", "date", "url", "industry", "summary", "detail", "found", "map_boost", "query")
+
+
+def compact(it):
+    d = {k: it.get(k) for k in KEEP_FIELDS if it.get(k) not in (None, "")}
+    d["summary"] = (d.get("summary") or "")[:500]
+    return d
+
+
+def atomic_write(path, text):
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(text, encoding="utf-8")
+    tmp.replace(path)
+
+
+def cache_load():
+    try:
+        return json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
+    except Exception as e:
+        log("cache unreadable", e)
+        return {}
+
+
+def cache_save(cache):
+    cutoff = (NOW - timedelta(days=90)).date().isoformat()
+    kept = {k: v for k, v in cache.items() if (v.get("found") or "9999") >= cutoff}
+    if len(kept) > 9000:
+        kept = dict(sorted(kept.items(), key=lambda kv: kv[1].get("found", ""), reverse=True)[:9000])
+    cache.clear()
+    cache.update(kept)
+    atomic_write(CACHE, json.dumps(cache, ensure_ascii=False))
+
+
+def cache_add(cache, it):
+    if it["id"] not in cache:
+        it.setdefault("found", NOW.date().isoformat())
+        cache[it["id"]] = compact(it)
+        return True
+    return False
+
+
+def rebuild_radar(cache):
+    """The Radar is a view of the cache: rescored with the current rules, so changing a rule never needs a new crawl."""
+    keep_after = (NOW - timedelta(days=60)).date().isoformat()
+    mins = CONFIG.get("min_score", {})
+    out = []
+    for it in cache.values():
+        if (it.get("found") or "9999") < keep_after:
+            continue
+        x = dict(it)
+        score(x)
+        if x.get("score", 0) >= mins.get(x["kind"], 40):
+            out.append(x)
+    out.sort(key=lambda i: (i.get("found", ""), i.get("score", 0)), reverse=True)
+    return out
+
+
+def publish_radar(cache):
+    radar = rebuild_radar(cache)
+    try:
+        existing = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else []
+    except Exception:
+        existing = []
+    if not radar and existing:
+        log("the new Radar would be empty: keeping the existing one")
+        return len(existing)
+    atomic_write(OUT, json.dumps(radar, ensure_ascii=False, indent=1))
+    log(f"radar published: {len(radar)} items (cache holds {len(cache)})")
+    return len(radar)
+
+
+def main(mode="full"):
+    cache = cache_load()
+    if not cache:  # first run with a cache: keep everything the Radar already knew
+        seeds = []
+        for f in (OUT, ROOT / "data" / "raw" / "radar_scored.json"):
+            try:
+                seeds += json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+            except Exception:
+                pass
+        for it in seeds:
+            it.setdefault("found", NOW.date().isoformat())
+            cache_add(cache, it)
+        log(f"cache seeded with {len(cache)} items from the previous Radar")
+    if mode == "rescore":
+        cache_save(cache)
+        publish_radar(cache)
+        return
     fetched = 0
     for fn in (linkedin_jobs, drushim_jobs, google_news, ats_boards, apify_posts):
-        got = fn()
+        try:
+            got = fn()
+        except Exception as e:
+            log(f"{fn.__name__} failed: {e}")
+            got = []
         log(f"{fn.__name__}: {len(got)} items")
         for it in got:
-            if it["id"] in seen:
+            if it["id"] in cache:
                 continue
-            seen.add(it["id"])
             it["found"] = NOW.date().isoformat()
             if it["kind"] == "job" and fetched < 320 and title_match(it):
                 job_details(it)
                 fetched += 1
                 time.sleep(1.2)
-            new.append(score(it))
-    try:
-        (ROOT / "data" / "raw").mkdir(parents=True, exist_ok=True)
-        json.dump(sorted(new, key=lambda i: -i["score"])[:400], open(ROOT / "data" / "raw" / "radar_scored.json", "w"), ensure_ascii=False, indent=1)
-    except Exception as e:
-        log("debug dump failed", e)
-    log("details:", STATS, "| new items:", len(new), "| jobs among new:", sum(1 for i in new if i["kind"] == "job"),
-        "| jobs in sector:", sum(1 for i in new if i["kind"] == "job" and "sector ok" in i.get("why", "")))
-    keep_after = (NOW - timedelta(days=60)).date().isoformat()
-    mins = CONFIG.get("min_score", {})
-    keep = lambda i: i.get("score", 0) >= mins.get(i["kind"], 40)
-    old = [score(i) for i in old]  # rescore with current rules
-    merged = [i for i in old + new if i.get("found", "") >= keep_after and keep(i)]
-    merged.sort(key=lambda i: (i.get("found", ""), i.get("score", 0)), reverse=True)
-    OUT.write_text(json.dumps(merged, ensure_ascii=False, indent=1), encoding="utf-8")
-    log(f"new kept: {sum(1 for i in new if keep(i))} / total: {len(merged)}")
+            cache_add(cache, it)
+        cache_save(cache)  # progress survives even if a later source fails
+    log("details:", STATS)
+    publish_radar(cache)
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1] if len(sys.argv) > 1 else "full")

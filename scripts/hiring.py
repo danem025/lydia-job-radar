@@ -267,28 +267,19 @@ def main():
     keep = {key: v for key, v in found.items() if v["checked"]}
     json.dump(keep, open(ROOT / "data" / "hiring.json", "w"), ensure_ascii=False, indent=1)
 
-    # add the fitting roles to the Radar
-    rp = ROOT / "data" / "radar.json"
-    radar = json.load(open(rp)) if rp.exists() else []
-    have = {i["id"] for i in radar}
+    # add the fitting roles to the shared cache; the Radar is rebuilt from it
+    cache = C.cache_load()
     added = 0
     for key, e in found.items():
         k, name = key.split(":", 1)
         for j in e["jobs"]:
             it = {"id": C.item_id("li", j["url"]) if j["source"] == "LinkedIn" else C.item_id("ats", j["url"]), "kind": "job", "source": j["source"],
                   "title": j["title"], "company": name, "location": j.get("location", ""), "date": j.get("date") or today, "url": j["url"],
-                  "industry": "Health / medtech (company on her map)", "detail": True, "found": today}
-            if it["id"] in have:
-                continue
-            C.score(it)
-            it["why"] = (it["why"] + "; company on her map").strip("; ")
-            it["score"] = min(100, it["score"] + 20)
-            if it["score"] >= C.CONFIG.get("min_score", {}).get("job", 35):
-                radar.append(it)
-                have.add(it["id"])
+                  "industry": "Health / medtech (company on her map)", "detail": True, "map_boost": True, "found": today}
+            if C.cache_add(cache, it):
                 added += 1
-    radar.sort(key=lambda i: (i.get("found", ""), i.get("score", 0)), reverse=True)
-    json.dump(radar, open(rp, "w"), ensure_ascii=False, indent=1)
+    C.cache_save(cache)
+    C.publish_radar(cache)
     n_c = sum(1 for k, r in rows if k == "c" and (r.get("hiring") or "").startswith("Yes"))
     n_v = sum(1 for k, r in rows if k == "v" and (r.get("hiring") or "").startswith("Yes"))
     log(f"DONE {STATS} | companies hiring for her: {n_c} | VCs hiring: {n_v} | checked rows: {len(keep)}/{len(rows)} | radar +{added}")

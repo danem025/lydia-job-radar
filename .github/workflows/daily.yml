@@ -3,7 +3,13 @@ name: Daily radar
 on:
   schedule:
     - cron: "17 4 * * *"   # about 6-7am Israel time
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "full (read the sites, ~25 min) or rescore (re-sort the cache with the current rules, ~30 s)"
+        default: "full"
+        type: choice
+        options: [full, rescore]
 
 permissions:
   contents: write
@@ -28,7 +34,7 @@ jobs:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: |
           mkdir -p data/raw
-          python3 scripts/collect.py > data/raw/collect.log 2>&1 || echo "FAILED $?" >> data/raw/collect.log
+          python3 scripts/collect.py ${{ inputs.mode || 'full' }} > data/raw/collect.log 2>&1 || echo "FAILED $?" >> data/raw/collect.log
           tail -12 data/raw/collect.log
       - name: Build site data
         run: python3 scripts/build_data.py
@@ -36,7 +42,7 @@ jobs:
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
-          git add data/radar.json site/data.js data/raw/collect.log data/raw/radar_scored.json
+          git add data/radar.json data/job_cache.json site/data.js data/raw/collect.log
           git diff --cached --quiet || git commit -m "Daily radar $(date -u +%F)"
           git pull --rebase origin main
           git push
