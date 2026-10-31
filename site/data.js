@@ -7291,7 +7291,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "4",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MedFlow AI",
@@ -7314,7 +7316,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Source is weak; confirm the company exists as described",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Vortex Imaging",
@@ -7337,7 +7341,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Urologic Health",
@@ -7360,7 +7366,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "FIZE Medical",
@@ -7383,7 +7391,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Check location (one source says Haifa)",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Scopio Labs",
@@ -7406,7 +7416,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Ibex Medical Analytics",
@@ -7429,7 +7441,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Fairtility",
@@ -7452,7 +7466,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Eleos Health",
@@ -7475,7 +7491,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Navina",
@@ -7498,7 +7516,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Diagnostic Robotics",
@@ -7521,7 +7541,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Healthy.io",
@@ -7544,7 +7566,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "TytoCare",
@@ -7567,7 +7591,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Biobeat",
@@ -7590,7 +7616,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Theranica",
@@ -7613,7 +7641,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "TailorMed",
@@ -7636,7 +7666,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "PulseNmore",
@@ -7659,7 +7691,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "2",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Alpha Tau Medical",
@@ -7682,7 +7716,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "X-trodes",
@@ -7705,7 +7741,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "1",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "VenoBotic",
@@ -7728,7 +7766,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Hairstetics",
@@ -7751,7 +7791,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Remepy",
@@ -7774,7 +7816,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "IMMA Health",
@@ -7797,7 +7841,9 @@ window.RADAR_DATA = {
    "status": "In discussion",
    "notes": "Fractional track",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Digital Health Israel",
@@ -7820,7 +7866,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2012; specialities: Digital Health, Telemedicine, Health Informatics, Business Intelligence, Medication Adherence & Health Behavioral Economics",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MakeSense Digital Health",
@@ -7843,7 +7891,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "digital health connection",
@@ -7866,7 +7916,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2018; specialities: Digital Health, Medical devices, Healthcare Innovation, gotomarket, Scouting",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "RISE: Scaling Healthtech at Assuta",
@@ -7889,7 +7941,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; specialities: Innovation, Healthtech, Collaborations",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Pulse - Healthtech | Innovation | Entrepreneurship",
@@ -7912,7 +7966,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Israeli Society for HealthTech",
@@ -7935,7 +7991,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Rami Shachar I MedTech",
@@ -7958,7 +8016,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Pulsar Medtech",
@@ -7981,7 +8041,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2021; specialities: Bone Growth Stimulation, Wearable Devices, Fracture healing, Pulsed Electro-Magnetic Fields, MedTech",
    "open_roles": "1",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MedTech Go2Market Workshop",
@@ -8004,7 +8066,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MedTech Innovation Hub",
@@ -8027,7 +8091,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Meuhedet Health Services - מאוחדת",
@@ -8050,7 +8116,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "4",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "HIU - Health Initiatives Unit",
@@ -8073,7 +8141,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Novolog - Delivering Health",
@@ -8096,7 +8166,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "8400 The Health Network",
@@ -8119,7 +8191,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Ummanu Health",
@@ -8142,7 +8216,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "PhysioFlow Health",
@@ -8165,7 +8241,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Clalit Health Services",
@@ -8188,7 +8266,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "6",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Mental Health Innovations IL",
@@ -8211,7 +8291,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2022; specialities: Mental health care, Innovation",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Geha Mental Health Center",
@@ -8234,7 +8316,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Get Help Israel - The Israel Association of Mental Health Professionals",
@@ -8257,7 +8341,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "OffRa Health",
@@ -8280,7 +8366,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "המכון הלאומי לחקר שרותי בריאות ומדיניות בריאות Israel National Institute for Health Policy Research",
@@ -8303,7 +8391,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Miberesheet: Health Promotion and Smoking Cessation",
@@ -8326,7 +8416,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Daru Health",
@@ -8349,7 +8441,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2019; specialities: mobile, microscopy, africa, optics, artificial intelligence",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Abarbanel Mental Health Center",
@@ -8372,7 +8466,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Mentalics - Experts in Mental Health",
@@ -8395,7 +8491,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Sheba Medical Center, Tel Hashomer",
@@ -8418,7 +8516,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Clalit Innovation",
@@ -8441,7 +8541,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "1",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "GistMD",
@@ -8464,7 +8566,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Nanox AI",
@@ -8487,7 +8591,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2014; specialities: big data, computer vision, healthcare, machine learning, deep learning",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Dover Medical & Scientific Equipment Ltd.",
@@ -8510,7 +8616,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 1974; specialities: medical device",
    "open_roles": "3",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Cognishine",
@@ -8533,7 +8641,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2019; specialities: Occupational Therapy, Speech Therapy, Communication Enhancement, Rehabilitation, Autism",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Sweetch",
@@ -8556,7 +8666,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2013; specialities: Digital Health, Chronic Conditions, Behavior Change",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Aliyah Angels Health Care Management",
@@ -8579,7 +8691,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Beilinson - Rabin Medical Center",
@@ -8602,7 +8716,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Femi",
@@ -8625,7 +8741,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "iMDsoft",
@@ -8648,7 +8766,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Suit Case - Consultation and Direction for Mental Health",
@@ -8671,7 +8791,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "HT BioImaging (HTVet)",
@@ -8694,7 +8816,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2015; specialities: Cancer detection, Digital health, Medical Imaging",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Clalit Biomedical Engineering",
@@ -8717,7 +8841,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 1995; specialities: Medical Devices, Medical Technology, HMO, Healthcare Engineering",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Meir Medical Center",
@@ -8740,7 +8866,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MedINT",
@@ -8763,7 +8891,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Kemtai",
@@ -8786,7 +8916,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2019; specialities: Software, Physiotherapy, Computer Vision, Motion Tracking, Digital Assessments",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Essence SmartCare",
@@ -8809,7 +8941,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Mental Health Center Ness Ziona",
@@ -8832,7 +8966,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Pery",
@@ -8855,7 +8991,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Herzliya Medical Center - הרצליה מדיקל סנטר",
@@ -8878,7 +9016,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "2",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "The Institute of Innovation & Medicine of the Future",
@@ -8901,7 +9041,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2021",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "8200Bio",
@@ -8924,7 +9066,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Medial EarlySign",
@@ -8947,7 +9091,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2013; specialities: Machine Learning, Healthcare, Big Data, Prediction, AI",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Clalit Nursing Division",
@@ -8970,7 +9116,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Mentaily",
@@ -8993,7 +9141,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Iluria",
@@ -9016,7 +9166,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2018; specialities: ADHD, Monitoring, Digital Health, Precision Medicine, Remote Patient Monitoring",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "DTI Digital Technologies and Innovation Division",
@@ -9039,7 +9191,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "OutSense",
@@ -9062,7 +9216,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2016; specialities:   Colorectal cancer, Urinary Tract Infection (UTI), Diarrhea, Dehydration, Constipation",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "SimHawk",
@@ -9085,7 +9241,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2021; specialities: medicine, Ultrasound, POCUS, telemedicine, tele-radiology",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Shemesh Wellness",
@@ -9108,7 +9266,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Hedonia",
@@ -9131,7 +9291,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "שרן רפואה עד הבית - Sharan medical",
@@ -9154,7 +9316,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "IMIL - Israel Med Innovation Lab",
@@ -9177,7 +9341,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Embie Clinic",
@@ -9200,7 +9366,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Ichilov Well",
@@ -9223,7 +9391,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Self Help Doctor",
@@ -9246,7 +9416,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Cordio Medical",
@@ -9269,7 +9441,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2013",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "CannX",
@@ -9292,7 +9466,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Free Feeling",
@@ -9315,7 +9491,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "SpearHealth",
@@ -9338,7 +9516,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "GGTUDE",
@@ -9361,7 +9541,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2019; specialities: mental health, depression, OCD, Workplace Mental Health, ROCD",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ADI Israel -  Rehab Innovation",
@@ -9384,7 +9566,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Owlytics Healthcare",
@@ -9407,7 +9591,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "IntraPosition",
@@ -9430,7 +9616,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Sheba Longevity Center",
@@ -9453,7 +9641,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Relaxelf- The Emotional Regulation Platform",
@@ -9476,7 +9666,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2023; specialities: Health, Mental health, healthcare, KIDS",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Mor Research Applications",
@@ -9499,7 +9691,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "HaBait Shel Bar - Israel's Women's Cancer Association (RA)",
@@ -9522,7 +9716,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Telesofia Medical",
@@ -9545,7 +9741,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Leumit Start",
@@ -9568,7 +9766,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "K2Ai",
@@ -9591,7 +9791,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2024; specialities: AI Integration, Strategic Projects, Healthcare Technology, Operational Efficiency, Patient Outcomes",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Amygdala",
@@ -9614,7 +9816,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Head Habitat",
@@ -9637,7 +9841,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2021; specialities: Mental Health, Digital Health",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Wotch",
@@ -9660,7 +9866,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2021; specialities: Digital Health, Primary Care, Patient Journey",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Wellplay",
@@ -9683,7 +9891,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2022",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ISRAEL HEART SOCIETY",
@@ -9706,7 +9916,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Eyecuracy",
@@ -9729,7 +9941,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2022; specialities: AI, Eye tracking, digital health, AI in healthcare, healthcare",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Sheba Negev",
@@ -9752,7 +9966,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "InnoWolfson- Research & Innovation Authority",
@@ -9775,7 +9991,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Keheala",
@@ -9798,7 +10016,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Levana.ai",
@@ -9821,7 +10041,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2022; specialities: digital health, femtech, health equity, artificial intelligence, ambient intelligence",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "The Samueli Integrative Cancer Pioneering Institute",
@@ -9844,7 +10066,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Israeli Medical Association",
@@ -9867,7 +10091,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Geha Innovation Center",
@@ -9890,7 +10116,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Anxiio",
@@ -9913,7 +10141,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "JHMedical",
@@ -9936,7 +10166,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "CatAI",
@@ -9959,7 +10191,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2021",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Betteryou",
@@ -9982,7 +10216,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; specialities: PTSD care, Digital mental health, Wearables, Voice AI, Psychophysiology",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Imagine Bio",
@@ -10005,7 +10241,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2014; specialities: Healthcare, Life Science, Pharmaceuticals, Open Innovation Strategy, Israel Launchpad",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Manor Group",
@@ -10028,7 +10266,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "EMO2YOU",
@@ -10051,7 +10291,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "AMIT Care",
@@ -10074,7 +10316,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Rescue - Instant Help When You Need It",
@@ -10097,7 +10341,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "OmnySense",
@@ -10120,7 +10366,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MOR -  Medical Centers",
@@ -10143,7 +10391,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Atvisor",
@@ -10166,7 +10416,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "OPERATING TOGETHER",
@@ -10189,7 +10441,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Israeli National Academy of Science in Medicine",
@@ -10212,7 +10466,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "AVAMind",
@@ -10235,7 +10491,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2021; specialities: mental health, mental wellbeing, wellbeing, AI, chatbot",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Squadron 325 טייסת",
@@ -10258,7 +10516,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "SAHAR-Online Mental Support",
@@ -10281,7 +10541,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Monitor Innovative Telemedicine",
@@ -10304,7 +10566,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2003; specialities: monitoring",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "JoyMee",
@@ -10327,7 +10591,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "CureFacts",
@@ -10350,7 +10616,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Istishari Arab Hospital",
@@ -10373,7 +10641,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ARHIMOTION",
@@ -10396,7 +10666,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2023; specialities: Meantal Health, Robotics, Longevity, Quality of Sleeping, Wellbeing",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Clinical Research Center of Tel Aviv",
@@ -10419,7 +10691,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Kalir Israel",
@@ -10442,7 +10716,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "HealthONE – Israel Center for Healthcare Innovation and Collaboration",
@@ -10465,7 +10741,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2026",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "IMFA - Integrative Medicine For All",
@@ -10488,7 +10766,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "LONGEVIX",
@@ -10511,7 +10791,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2025; specialities: Longevity Medicine, Preventive Health, Clinic in a Box, Healthspan Optimization, Advanced Diagnostics",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "BAYIT CHAM",
@@ -10534,7 +10816,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ShizimVS",
@@ -10557,7 +10841,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "QualiGene Ltd. - Proficiency Testing for Molecular Diagnostic Laboratories",
@@ -10580,7 +10866,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Shoenbrun Acadmic Nursing School (Ichilov)",
@@ -10603,7 +10891,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Voiceover Israel - הקול שבפנים",
@@ -10626,7 +10916,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MediSparks (acquired)",
@@ -10649,7 +10941,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2018; specialities: mHealth, Patient Centered Care, Patient Safety, Patient Engagement, Patient Awareness",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Global Healthcare Direct",
@@ -10672,7 +10966,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "PreSee",
@@ -10695,7 +10991,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "PrevisionDX",
@@ -10718,7 +11016,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2025; specialities: Medical Image Analysis, Computer Vision, Artificial Intelligence, Machine Learning, Healthcare Technology",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ManageMed",
@@ -10741,7 +11041,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Artisan Sonics",
@@ -10764,7 +11066,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "EMASMED",
@@ -10787,7 +11091,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "KetaMind Israel",
@@ -10810,7 +11116,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Aprinove",
@@ -10833,7 +11141,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Sensible Labs",
@@ -10856,7 +11166,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2021; specialities: game design, psychological skills",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Medisafe medical tourism",
@@ -10879,7 +11191,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "CliniCult",
@@ -10902,7 +11216,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Dror LaNefesh Israel",
@@ -10925,7 +11241,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Plexidoc",
@@ -10948,7 +11266,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2017; specialities: EHR",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Help Plus (Help+)",
@@ -10971,7 +11291,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Liv",
@@ -10994,7 +11316,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Ezra Le'Marpeh by Rabbi Firer",
@@ -11017,7 +11341,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Goaceit",
@@ -11040,7 +11366,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2017; specialities: Peak Performance, Digital Health, EdTech, Managing Stress",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Innovito MD",
@@ -11063,7 +11391,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Med2Cast",
@@ -11086,7 +11416,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "DoQme",
@@ -11109,7 +11441,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Bloomlist 🇮🇱",
@@ -11132,7 +11466,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; specialities: Mental Health, Therapy",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Toch Creative",
@@ -11155,7 +11491,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; specialities: content, creative, patient education, patient engagement, AI",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Theranote",
@@ -11178,7 +11516,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ARIEL LABORATOIRE",
@@ -11201,7 +11541,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Yisheng9.com",
@@ -11224,7 +11566,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "inivee",
@@ -11247,7 +11591,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2024; specialities: HealthTech Innovation, Medical Device Development, Patient-Centered Healthcare Solutions, Medical Procedure Optimization, Healthcare Technology Solutions",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Healife Systems",
@@ -11270,7 +11616,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2019",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Cognitive Behavioral Therapy (LI) טיפול קוגניטיבי התנהגותי",
@@ -11293,7 +11641,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "DiaHeroes",
@@ -11316,7 +11666,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Innoccu",
@@ -11339,7 +11691,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "FlowPed Ltd",
@@ -11362,7 +11716,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2021; specialities: Remote Patient Monitoring, Treatment of moderately-severe incontinent sufferers, 24 hour self drying interactive nursing pad, Patient Digital Diary that defines severity of condition, AI enabled analysis of collected urine physical attributes leading to \"critical health warnings\" sent to primary clinicians",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "S.L Medical&Nursing",
@@ -11385,7 +11741,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "TherapyAlly",
@@ -11408,7 +11766,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "GADY Group",
@@ -11431,7 +11791,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Home care stack - Hacking COVID-19",
@@ -11454,7 +11816,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Friends of the Edith Wolfson Medical Center",
@@ -11477,7 +11841,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "YallaDoctors",
@@ -11500,7 +11866,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Goodha",
@@ -11523,7 +11891,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Mindomics",
@@ -11546,7 +11916,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Managemed-Future-Hospital",
@@ -11569,7 +11941,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "קונסיליום - מומחים בליווי רפואי - Consilium",
@@ -11592,7 +11966,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Bikurim",
@@ -11615,7 +11991,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Neurobica",
@@ -11638,7 +12016,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Carenet IL",
@@ -11661,7 +12041,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2024",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "VertiGoes",
@@ -11684,7 +12066,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "HOBar",
@@ -11707,7 +12091,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2015",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "TechCare Ventures",
@@ -11730,7 +12116,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "One on One - Your Home in the World of Therapy",
@@ -11753,7 +12141,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Loving Lions",
@@ -11776,7 +12166,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ThetaFlow",
@@ -11799,7 +12191,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Dr. Avi Ohayon",
@@ -11822,7 +12216,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Play & Reality",
@@ -11845,7 +12241,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Dorot Geriatric Centre",
@@ -11868,7 +12266,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Spokoino.me",
@@ -11891,7 +12291,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Vectorious Medical Technologies",
@@ -11914,7 +12316,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2011; specialities: Medical Devices, Wireless communication, Miniature Implants, Heart Failure, Remote Monitoring",
    "open_roles": "1",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Q Core Medical Ltd.",
@@ -11937,7 +12341,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MST - Medical Surgery Technologies",
@@ -11960,7 +12366,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2005; specialities: minimally invasive surgery, robotic surgery, surgical, laparoscopic surgery, medical devices",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Vensica Medical",
@@ -11983,7 +12391,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "DALI Medical Devices",
@@ -12006,7 +12416,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Tzamal Medical Group",
@@ -12029,7 +12441,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Oxitone Medical",
@@ -12052,7 +12466,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2010; specialities: Pulse oximetry, Medical and wellness devices, Telehealth and Home care, Prolonged and continuous monitoring, Digital Health",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Healium Medical",
@@ -12075,7 +12491,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Laminate Medical Technologies Ltd.",
@@ -12086,7 +12504,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "Yes: Ran Agam (VP Operations); Ran Agam (Operations Manager)",
+   "business_leader_in_place": "Yes: Ran Agam (VP Operations)",
    "signal": "Laminate Medical Technologies is committed to advancing arteriovenous fistula (AVF) function for hemodialysis patients globally. Laminate’s flagship product, Va",
    "why_lydia": "",
    "warm_path": "",
@@ -12098,7 +12516,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2012; specialities: medical devices, dialysis, healthcare, vascular access, healthtech",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Perflow Medical",
@@ -12121,7 +12541,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Estar Medical",
@@ -12144,7 +12566,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "EyeYon Medical",
@@ -12167,7 +12591,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Ornim Medical",
@@ -12190,7 +12616,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Stratasys Medical",
@@ -12213,7 +12641,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Sealantium Medical",
@@ -12236,7 +12666,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2011; specialities: Fibrin sealant patch, Medical Device, Minimally Invasive Surgery, Laparoscopic Surgery, Bio Polymers",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Restore Medical",
@@ -12259,7 +12691,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Sensible Medical Innovations Ltd.",
@@ -12282,7 +12716,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Synchrony Medical",
@@ -12305,7 +12741,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2020",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ClearCut Medical Ltd.",
@@ -12328,7 +12766,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Append Medical",
@@ -12351,7 +12791,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2017",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "IVT Medical Ltd.",
@@ -12374,7 +12816,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; specialities: Research development, Wound healing, Skin streching, Development of Medical equipment",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "VVT Medical",
@@ -12397,7 +12841,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Exero Medical",
@@ -12420,7 +12866,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ART MEDICAL Ltd.",
@@ -12443,7 +12891,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "2",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "EndoGI Medical",
@@ -12466,7 +12916,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2017; specialities: Maintain guidewire access, after depolying a plastic stent ,without manipulation, Advanced Biliary pre-mounted plastic stent system",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "CAPS Medical",
@@ -12489,7 +12941,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Sela Medical Ltd.",
@@ -12512,7 +12966,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "EARWAYS Medical Ltd.",
@@ -12535,7 +12991,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Valve Medical",
@@ -12558,7 +13016,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Flight Medical Innovations Ltd.",
@@ -12581,7 +13041,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 1996",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "GTI Medical Ltd",
@@ -12604,7 +13066,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "SMART Medical Systems LTD.",
@@ -12627,7 +13091,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2005; specialities: Balloon Colonoscopy, Double Balloon Enteroscopy, Increase Detection Rate, GI Endoscope, Increased diagnostic yield in colonoscopy",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Aerotel Medical Systems",
@@ -12650,7 +13116,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "NINA Medical",
@@ -12673,7 +13141,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "NI Medical",
@@ -12696,7 +13166,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; specialities: Non-invasive cardiac diagnostics",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Sinusafe Medical",
@@ -12719,7 +13191,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Gad Medical",
@@ -12742,7 +13216,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2012",
    "open_roles": "1",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "PhotoPill Medical",
@@ -12765,7 +13241,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Neopharm Medical Supplies",
@@ -12788,7 +13266,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Snipe Medical",
@@ -12811,7 +13291,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2021",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Eternium Medical",
@@ -12834,7 +13316,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "R-Cure Medical Ltd.",
@@ -12857,7 +13341,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "1",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "IDEA Bio-Medical",
@@ -12880,7 +13366,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MICA AI Medical",
@@ -12903,7 +13391,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2018",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Gil Medical Group Ltd.",
@@ -12926,7 +13416,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Pylon Medical",
@@ -12949,7 +13441,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Paieon Medical",
@@ -12972,7 +13466,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2000; specialities: Interventional cardiologist imaging&navigation products",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Eximo Medical",
@@ -12995,7 +13491,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Matskin Medical Devices LTD",
@@ -13018,7 +13516,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "E-Motion Medical Ltd",
@@ -13041,7 +13541,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2011; specialities: Medical Technology, ICU, Medical Devices, GI, Stroke",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Reborn Medical",
@@ -13064,7 +13566,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Focal Medical Technology LTD.",
@@ -13087,7 +13591,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2022",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Biop Medical Ltd.",
@@ -13110,7 +13616,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2012; specialities: Cervical Cancer, Cancer Screening, Epithelium Cancer Screening",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ALTHEA MEDICAL LTD",
@@ -13133,7 +13641,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2020; specialities: Pulmonary Embolism, Thrombectomy, R&D",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ClearMargin Medical LTD",
@@ -13156,7 +13666,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "RMD - Rose Medical Device",
@@ -13179,7 +13691,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2017; specialities: medical device, technology, AI, datta, pre",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Discover Medical Devices Ltd.",
@@ -13202,7 +13716,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2008; specialities: OSA, sleep apnea, NIV, cpap mask, oral mask",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "BeWeld Medical",
@@ -13225,7 +13741,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "in2 By Virility Medical",
@@ -13248,7 +13766,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "TINGO MEDICAL LTD",
@@ -13271,7 +13791,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Actics Medical",
@@ -13294,7 +13816,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MDR&D 2021- Medical Device R&D Summit",
@@ -13317,7 +13841,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2018; specialities: medical devices, startup nation, research&development, innovation, entrepreneurship",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "TRILIO - Medical",
@@ -13340,7 +13866,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Kudu Medical Technologies",
@@ -13363,7 +13891,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2024",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Voyager Medical Research",
@@ -13386,7 +13916,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Lensy Medical",
@@ -13409,7 +13941,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "AnaCure Medical",
@@ -13432,7 +13966,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 202",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Galaxy Medical Tecnologies Ltd",
@@ -13455,7 +13991,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Chemitec - Advanced Medical Solutions",
@@ -13478,7 +14016,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 1988; specialities: Rehabilitation & Mobility, Orthopedics, Patient Care, Wound Care, Operating Theater",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Insuline Medical",
@@ -13501,7 +14041,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "AL-RAD Medical",
@@ -13524,7 +14066,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Triticum Medical",
@@ -13547,7 +14091,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2012",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Avnet Medical Equipment Ltd.",
@@ -13570,7 +14116,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "SetBone Medical",
@@ -13593,7 +14141,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "BSP Medical",
@@ -13616,7 +14166,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2000; specialities: ECG, High Frequency ECG, Coronary artery disease, Diagnosis",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Dimedico Medical Technologies Ltd.",
@@ -13639,7 +14191,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2015; specialities: B2C, Full Solution Company, Consulting, Media production, Direct marketing",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "HM Medical Solution",
@@ -13662,7 +14216,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Maksons Medical",
@@ -13685,7 +14241,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2025; specialities: Medical Device Distribution, Women’s Health, Surgical Technologies, Hospital Market Access, Capital Equipment Implementation",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Yehonatan Medical",
@@ -13708,7 +14266,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Dimoveo Medical",
@@ -13731,7 +14291,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Beaty - By Medical Feedback Technologies Ltd",
@@ -13754,7 +14316,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2017",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Renalyte Medical",
@@ -13777,7 +14341,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "CORSENS Medical",
@@ -13800,7 +14366,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Pythagoras Medical Ltd.",
@@ -13823,7 +14391,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2014",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Under Pressure Medical ltd.",
@@ -13846,7 +14416,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Peak Medical Ltd",
@@ -13869,7 +14441,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "HumanTouch Surgical",
@@ -13892,7 +14466,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "LapSpace Medical",
@@ -13915,7 +14491,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Nanox Vision",
@@ -13938,7 +14516,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; specialities: Nanotechnology, X-ray Imaging, medical imaging",
    "open_roles": "4",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Pi-Cardia",
@@ -13961,7 +14541,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "3",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Momentis Surgical™",
@@ -13984,7 +14566,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2013; specialities: Robotic Surgery, Medical Device",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Neurolief",
@@ -14007,7 +14591,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "CorNeat Vision",
@@ -14030,7 +14616,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2015; specialities: Ophthalmology, Medical Devices, Keratoprosthesis",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Noraly Medical",
@@ -14053,7 +14641,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Physio-Logic Ltd.",
@@ -14076,7 +14666,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "EyeControl",
@@ -14099,7 +14691,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2016; specialities: algorithms, eye tracking, medical device, assistive communication, eyecontrol",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Inovytec",
@@ -14122,7 +14716,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2011; specialities: Medical Devices, Emergency Medicine Solutions, Telemedicine, Airway Management Devices, Ultra-Portable Ventilators",
    "open_roles": "1",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Anatomy Medical Technologies",
@@ -14145,7 +14741,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ProIV Medical",
@@ -14168,7 +14766,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Laserlux Medical ltd",
@@ -14191,7 +14791,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Longan Medical Ltd.",
@@ -14214,7 +14816,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Synergy3DMed",
@@ -14237,7 +14841,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Quintra Medical",
@@ -14260,7 +14866,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2026",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Bioxtreme Rehabilitation Robotics",
@@ -14283,7 +14891,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2010; specialities: Neurorehabilitation, robotics, Error Enhancement technology, Motor learning , Stroke rehabilitation",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Shell-Case Ltd",
@@ -14306,7 +14916,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MEDX Xelerator LP",
@@ -14329,7 +14941,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2017; specialities: Minimally Invasive, Medical Robotics, NOTES, Medical Implants, Preventative Medicine",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Radiaction Ltd.",
@@ -14352,7 +14966,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Magna Mater Medical",
@@ -14375,7 +14991,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Inspira Technologies",
@@ -14398,7 +15016,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MENIMED Medical",
@@ -14421,7 +15041,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Meir-Roz Medical",
@@ -14444,7 +15066,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Sarel Medical Equipment and Medicine Services",
@@ -14467,7 +15091,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "AH2I Medical Group",
@@ -14490,7 +15116,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Techsomed",
@@ -14513,7 +15141,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MobileODT",
@@ -14536,7 +15166,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "R.S NESS Group - Solutions For Life Science Companies",
@@ -14559,7 +15191,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "VeinWay Ltd.",
@@ -14582,7 +15216,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Israel",
@@ -14605,7 +15241,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "B. Medical Logistics B.M.L",
@@ -14628,7 +15266,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "VITALERTER",
@@ -14651,7 +15291,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Pollogen",
@@ -14674,7 +15316,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Bendit Technologies",
@@ -14697,7 +15341,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "PathKeeper",
@@ -14720,7 +15366,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "New Phase",
@@ -14743,7 +15391,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "INNOVENTRIC",
@@ -14766,7 +15416,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "CartiHeal",
@@ -14789,7 +15441,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MedHub-AI",
@@ -14812,7 +15466,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "EZbra",
@@ -14835,7 +15491,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "RevitalVision",
@@ -14858,7 +15516,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ICI Meeting December 6-8, 2026",
@@ -14881,7 +15541,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "AMI Technologies",
@@ -14904,7 +15566,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "CardioVia",
@@ -14927,7 +15591,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "CRIL Tech",
@@ -14950,7 +15616,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "P.Square Medical Ltd.",
@@ -14973,7 +15641,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "BDR Group",
@@ -14996,7 +15666,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Picodya",
@@ -15019,7 +15691,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Gamida Ltd.",
@@ -15042,7 +15716,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Trupharm Ltd.",
@@ -15065,7 +15741,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Orimed GTD",
@@ -15088,7 +15766,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Exalenz Bioscience Ltd.",
@@ -15111,7 +15791,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Luminera LTD",
@@ -15134,7 +15816,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Shizim Group",
@@ -15157,7 +15841,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "NeuroAudit",
@@ -15180,7 +15866,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "OrSense",
@@ -15203,7 +15891,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Sanoculis Ltd.",
@@ -15226,7 +15916,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Nanopass Technologies Ltd.",
@@ -15249,7 +15941,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Curespec",
@@ -15272,7 +15966,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Dr. David Yakobi- Cardiac Surgeon / Medical Consultant",
@@ -15295,7 +15991,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ATLASense Biomed",
@@ -15318,7 +16016,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Levant",
@@ -15341,7 +16041,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "CASTOMADE",
@@ -15364,7 +16066,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "S.T International Ophthalmic Lenses",
@@ -15387,7 +16091,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "LuminX",
@@ -15410,7 +16116,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Medisim Ltd.",
@@ -15433,7 +16141,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Tonson-Labs",
@@ -15456,7 +16166,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Hospitech Respiration Ltd.",
@@ -15479,7 +16191,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Medassist Private Medical Services",
@@ -15502,7 +16216,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "HealthWatch Technologies",
@@ -15525,7 +16241,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Core Scientific Creations Ltd.",
@@ -15548,7 +16266,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Amos Gazit Ltd.",
@@ -15571,7 +16291,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Body Space Medical",
@@ -15594,7 +16316,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "SignaLife",
@@ -15617,7 +16341,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "SILBERMANN",
@@ -15640,7 +16366,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "CTS Dental Israel",
@@ -15663,7 +16391,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "M.R.C Ltd-Laboratory Equipment",
@@ -15686,7 +16416,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "1",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "TavTech, Ltd",
@@ -15709,7 +16441,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Mediplast Sterilization Services by Novolog",
@@ -15732,7 +16466,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Equanimity AI",
@@ -15755,7 +16491,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Cellenis",
@@ -15778,7 +16516,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "NeoraVision",
@@ -15801,7 +16541,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Symbiosis",
@@ -15824,7 +16566,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "BesTech Ltd.",
@@ -15847,7 +16591,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Al Shaker Scientific u0026 Medical Supplies Co",
@@ -15870,7 +16616,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Amitai",
@@ -15893,7 +16641,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "NLT SPINE",
@@ -15916,7 +16666,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Inspir Labs",
@@ -15939,7 +16691,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "PhenoTA",
@@ -15962,7 +16716,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "EndoWays",
@@ -15985,7 +16741,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Headovations",
@@ -16008,7 +16766,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "eBeam4Therapy",
@@ -16031,7 +16791,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Active Lasers",
@@ -16054,7 +16816,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "CoreBone",
@@ -16077,7 +16841,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "AdOM Advanced Optical Technologies Ltd.",
@@ -16100,7 +16866,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "EndoPulse Ltd.",
@@ -16123,7 +16891,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "I.C.S Integrity Consulting Services",
@@ -16146,7 +16916,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "LensFree",
@@ -16169,7 +16941,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "LINE-A Technologies",
@@ -16192,7 +16966,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "VVT Med Ltd.",
@@ -16215,7 +16991,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Step of Mind ltd",
@@ -16238,7 +17016,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Bio ReFine Ltd.",
@@ -16261,7 +17041,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Magnetics Ltd.",
@@ -16284,7 +17066,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "TinnitX",
@@ -16307,7 +17091,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Cassit",
@@ -16330,7 +17116,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "JewelSplint",
@@ -16353,7 +17141,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "3Dsil",
@@ -16376,7 +17166,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ARGAMON-MED",
@@ -16399,7 +17191,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "H.R.Z. Software Services LTD",
@@ -16422,7 +17216,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Orcamed",
@@ -16445,7 +17241,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "LDP Consulting",
@@ -16468,7 +17266,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "emsight ltd",
@@ -16491,7 +17291,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Nephronyx",
@@ -16514,7 +17316,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "oggii.",
@@ -16537,7 +17341,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "SinoMedIs Ltd",
@@ -16560,7 +17366,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Medi-Rom",
@@ -16583,7 +17391,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Rafimed Ltd.",
@@ -16606,7 +17416,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "UNFO Med Ltd.",
@@ -16629,7 +17441,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "NOHAYO Ltd",
@@ -16652,7 +17466,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "SYBIONIX",
@@ -16675,7 +17491,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Mediseb Ltd.",
@@ -16698,7 +17516,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Blueyes",
@@ -16721,7 +17541,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Yakar Engineering",
@@ -16744,7 +17566,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Neurokeeper",
@@ -16767,7 +17591,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MTRE Advanced Technologies Ltd.",
@@ -16790,7 +17616,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "S.L.P. ltd.",
@@ -16813,7 +17641,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Alviv Laser Solutions",
@@ -16836,7 +17666,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Prime Medics LTD Israel",
@@ -16859,7 +17691,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "qualityworks.",
@@ -16882,7 +17716,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "eve medics",
@@ -16905,7 +17741,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "T. Golan Technologies Ltd.",
@@ -16928,7 +17766,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Accurate Studio",
@@ -16951,7 +17791,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ASAP View",
@@ -16974,7 +17816,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "TREMCO Rubber & Plastic Products",
@@ -16997,7 +17841,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "QABOOST",
@@ -17020,7 +17866,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "KeyMedic",
@@ -17043,7 +17891,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Aerotel Ltd",
@@ -17066,7 +17916,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Fotona Israel",
@@ -17089,7 +17941,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ACS med - Advanced Customized Solutions",
@@ -17112,7 +17966,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "I.M.S DISTRIBUTORS",
@@ -17135,7 +17991,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "RegulogPlus (Medical Device)",
@@ -17158,7 +18016,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Gamidor Diagnostics",
@@ -17181,7 +18041,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "POCARED Diagnostics Ltd.",
@@ -17204,7 +18066,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ENCO Scientific Services and Diagnostics",
@@ -17227,7 +18091,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "SANA Diagnostics LTD",
@@ -17250,7 +18116,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Hemo AI",
@@ -17273,7 +18141,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "",
-   "hiring": ""
+   "hiring": "",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Stabilix AI",
@@ -17296,7 +18166,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Morpheus.AI",
@@ -17319,7 +18191,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "2Care - 24\\7 AI supervision for your elderly & caregivers",
@@ -17342,7 +18216,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Serenus.AI",
@@ -17365,7 +18241,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Maverick Medical AI",
@@ -17388,7 +18266,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Bookit.ai",
@@ -17411,7 +18291,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Haya AI",
@@ -17434,7 +18316,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "SHL Telemedicine",
@@ -17457,7 +18341,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Elfi-Tech",
@@ -17480,7 +18366,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Vaica",
@@ -17503,7 +18391,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Commwell Research & Development",
@@ -17526,7 +18416,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Da-Ta Biotech Ltd",
@@ -17549,7 +18441,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ImPact Biotech",
@@ -17572,7 +18466,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "DenovAI Biotech",
@@ -17595,7 +18491,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "BioLink - TAU Biotech Club",
@@ -17618,7 +18516,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Restart Biotech Ltd",
@@ -17641,7 +18541,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ADRES Int'l Biotech Consultation & Execution",
@@ -17664,7 +18566,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Oligo Biotech Ltd.",
@@ -17687,7 +18591,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Weizmann Biotech Club",
@@ -17710,7 +18616,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "HBI BIOTECH SCIENCES",
@@ -17733,7 +18641,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Teva Pharmaceuticals",
@@ -17756,7 +18666,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "18",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Tzamal Bio Pharma",
@@ -17779,7 +18691,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Reinvent Pharma",
@@ -17802,7 +18716,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MSICS Pharma",
@@ -17825,7 +18741,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "InnoCan Pharma",
@@ -17848,7 +18766,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Ravona Pharma",
@@ -17871,7 +18791,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Dr. Samuelov Better Pharma",
@@ -17894,7 +18816,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Nasus Pharma",
@@ -17917,7 +18841,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Kamari Pharma",
@@ -17940,7 +18866,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Levation Pharma, Ltd.",
@@ -17963,7 +18891,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Pharma Israel",
@@ -17986,7 +18916,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Pharma Tamar",
@@ -18009,7 +18941,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "3R Pharma LTD",
@@ -18032,7 +18966,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Medison Pharma",
@@ -18055,7 +18991,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "10",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Mapi Pharma",
@@ -18078,7 +19016,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "PHARMA C",
@@ -18101,7 +19041,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "TRIAL•IN Pharma Ltd",
@@ -18124,7 +19066,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Mybiotics Pharma LTD",
@@ -18147,7 +19091,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "OWC Pharma",
@@ -18170,7 +19116,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Pharma Clinical S.A.G (2003) Ltd.",
@@ -18193,7 +19141,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Peritech Pharma",
@@ -18216,7 +19166,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Calathea Pharma",
@@ -18239,7 +19191,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Trigone Pharma",
@@ -18262,7 +19216,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "CTG Pharma",
@@ -18285,7 +19241,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Bionic Pharma",
@@ -18308,7 +19266,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Biobis Pharma",
@@ -18331,7 +19291,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Cornes Pharma",
@@ -18354,7 +19316,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Wize Pharma",
@@ -18377,7 +19341,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "BAIBYS™ Fertility",
@@ -18400,7 +19366,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "FertilAI",
@@ -18423,7 +19391,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Zotal",
@@ -18446,7 +19416,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ORM Fertility Israel | פונדקאות בארה",
@@ -18469,7 +19441,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "AIVF",
@@ -18492,7 +19466,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Cocoa Cure Center, Israel",
@@ -18515,7 +19491,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MFC Male Fertility Center",
@@ -18538,7 +19516,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Alternative Pain Clinic in Memory of Dr. Rosa Kotlyar",
@@ -18561,7 +19541,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Axiovale Life Sciences",
@@ -18584,7 +19566,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "FertileSAFE Ltd",
@@ -18607,7 +19591,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Eilei-Thyia",
@@ -18630,7 +19616,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MFC Global",
@@ -18653,7 +19641,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Lotus Femtech AI",
@@ -18676,7 +19666,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Olympus BioProtect",
@@ -18699,7 +19691,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "4",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Compugen",
@@ -18722,7 +19716,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "1",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Isotopia Molecular Imaging ltd",
@@ -18745,7 +19741,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Novartis Israel",
@@ -18768,7 +19766,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Sight",
@@ -18791,7 +19791,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Neopharm Group",
@@ -18814,7 +19816,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "4",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Neopharm Israel",
@@ -18837,7 +19841,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Pangea Biomed",
@@ -18860,7 +19866,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "1E Therapeutics",
@@ -18883,7 +19891,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Schneider Children's Medical Center of Israel",
@@ -18906,7 +19916,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "NeoTX Therapeutics LTD",
@@ -18929,7 +19941,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "KinBio",
@@ -18952,7 +19966,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "TargetGene Biotechnologies LTD",
@@ -18975,7 +19991,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Nexentis Technologies",
@@ -18998,7 +20016,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Biopharma Investment and Management",
@@ -19021,7 +20041,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "RGL Research",
@@ -19044,7 +20066,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Vidac Pharma",
@@ -19067,7 +20091,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "NanoGhost",
@@ -19090,7 +20116,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "1",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Metabomed Ltd.",
@@ -19113,7 +20141,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Vaxil Bio Ltd.",
@@ -19136,7 +20166,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Infiniplex",
@@ -19159,7 +20191,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ViruCure Therapeutics",
@@ -19182,7 +20216,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "DeepOncology AI",
@@ -19205,7 +20241,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Nanorobotics",
@@ -19228,7 +20266,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Sheba International Division",
@@ -19251,7 +20291,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Cancer Hope",
@@ -19274,7 +20316,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Urology Department, Sheba Medical Center",
@@ -19297,7 +20341,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Medinex",
@@ -19320,7 +20366,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "AIEMD.ai",
@@ -19343,7 +20391,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "NetwoRx Bio",
@@ -19366,7 +20416,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Hiveomics",
@@ -19389,7 +20441,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "medisracenter medical tourism",
@@ -19412,7 +20466,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ThinkingBio",
@@ -19435,7 +20491,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Metabomed",
@@ -19458,7 +20516,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Smartomica Clinic",
@@ -19481,7 +20541,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Medilis Systems ltd.",
@@ -19504,7 +20566,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MetaBrain-BioSystesms",
@@ -19527,7 +20591,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Future MD Solutions",
@@ -19550,7 +20616,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "eSelf AI (acquired by Kaltura)",
@@ -19573,7 +20641,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "NeuroKaire",
@@ -19596,7 +20666,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Mind Guard",
@@ -19619,7 +20691,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Dive Health",
@@ -19642,7 +20716,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MoodKnight by 4Girls, Ltd.",
@@ -19665,7 +20741,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "SmartClinic קליניקה חכמה",
@@ -19688,7 +20766,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Day21",
@@ -19711,7 +20791,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "The Red Swan - Universal natural medicine",
@@ -19734,7 +20816,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "בואו Come Together",
@@ -19757,7 +20841,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Vision Elements",
@@ -19780,7 +20866,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Algotec",
@@ -19803,7 +20891,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "QART Medical",
@@ -19826,7 +20916,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "RTC-Vision Ltd.",
@@ -19849,7 +20941,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Virusight Diagnostic",
@@ -19872,7 +20966,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Spectralics",
@@ -19895,7 +20991,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Knell Family Institute for Artificial Intelligence",
@@ -19918,7 +21016,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Sagol Brain Institute",
@@ -19941,7 +21041,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Getter Bio Med",
@@ -19964,7 +21066,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Deep Vision Systems",
@@ -19987,7 +21091,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Ardon Medical Equipment Ltd",
@@ -20010,7 +21116,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "RF With Care",
@@ -20033,7 +21141,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "SAMPL Lab",
@@ -20056,7 +21166,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Zebrafish community IDEA Bio-Medical",
@@ -20079,7 +21191,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Niev Pacific Connections",
@@ -20102,7 +21216,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "PacsSee Imaging Platforms Ltd.",
@@ -20125,7 +21241,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MedSof-Imaging",
@@ -20148,7 +21266,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "BOARDTECH-LTD",
@@ -20171,7 +21291,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Medgate Global",
@@ -20194,7 +21316,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Offner Technologies",
@@ -20217,7 +21341,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Dentstorm Ltd.",
@@ -20240,7 +21366,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "3D Surgical Center",
@@ -20263,7 +21391,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "OCON Therapeutics",
@@ -20286,7 +21416,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MediWound",
@@ -20309,7 +21441,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "3",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Valtech Cardio",
@@ -20332,7 +21466,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Phantom GI",
@@ -20355,7 +21491,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "WoundClot",
@@ -20378,7 +21516,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "XPlan",
@@ -20401,7 +21541,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "PolyPid Ltd.",
@@ -20424,7 +21566,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Med-Pro Co'​",
@@ -20447,7 +21591,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Vvital Biomed Ltd.",
@@ -20470,7 +21616,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Implay Technologies Ltd - Dental Implants and Accessories Manufacturer",
@@ -20493,7 +21641,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "ClickDent",
@@ -20516,7 +21666,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Dr Zubery - dental clinic",
@@ -20539,7 +21691,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Magnolia Aesthetics",
@@ -20562,7 +21716,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Melav",
@@ -20585,7 +21741,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Dr. Eidelman's Tel Aviv Dental Clinic",
@@ -20608,7 +21766,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MediSale",
@@ -20631,7 +21791,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "Mediclase",
@@ -20654,7 +21816,9 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
   },
   {
    "name": "MediGlow IL",
@@ -20677,7 +21841,759 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "0",
-   "hiring": "No fitting role open"
+   "hiring": "No fitting role open",
+   "hq": "",
+   "israel_presence": ""
+  },
+  {
+   "name": "NYX Technologies",
+   "city": "Israel",
+   "commute_zone": "To check",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "2-10",
+   "business_leader_in_place": "Yes: Meir Stein (VP of Business Development & Strategic Marketing)",
+   "signal": "Personalized sleep tech that simply works",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.nyx-tech.com",
+   "linkedin": "https://www.linkedin.com/company/nyx-tech/",
+   "fit": "100",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; added from the seed list",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "Israeli office: Israel; about 8 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "Guardoc Health",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "11-50",
+   "business_leader_in_place": "To check",
+   "signal": "Clinical Ai, automating compliance and documentation ",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "guardoc.health",
+   "linkedin": "https://www.linkedin.com/company/guardoc-health/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "New York City, NY, United States",
+   "israel_presence": "Israeli office: Tel Aviv; about 32 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "Datos Health",
+   "city": "New York City",
+   "commute_zone": "To check",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "51-200",
+   "business_leader_in_place": "Yes: Omri Hayet (Chief Operating Officer); David Yavin, PhD (Chief Strategy Officer and Director of Strategic Accounts); Adi Golan (VP Finance and operations)",
+   "signal": "AI-Driven Hybrid Care Platform",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.datos-health.com",
+   "linkedin": "https://www.linkedin.com/company/datos-health/",
+   "fit": "100",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office; added from the seed list",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "New York City, NY, United States",
+   "israel_presence": "Israeli office: ?; about 27 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "S.A.SAGUY Ltd",
+   "city": "Savyon",
+   "commute_zone": "Yes",
+   "segment": "Medical Equipment Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "2-10",
+   "business_leader_in_place": "To check",
+   "signal": "Precision Materials & Medical Device Components | Representing Leading Global Manufacturers in Israel\n ",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "saguy.net",
+   "linkedin": "https://www.linkedin.com/company/s-a-saguy-ltd/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "Israeli office: Savyon"
+  },
+  {
+   "name": "excagol medtech",
+   "city": "Naẕerat ‘Illit",
+   "commute_zone": "To check",
+   "segment": "Medical Equipment Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "2-10",
+   "business_leader_in_place": "To check",
+   "signal": "Automation | Innovation | Solution | Raising Capital | Hiring\n",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.excagol-medtech.com",
+   "linkedin": "https://www.linkedin.com/company/excagol/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Hamburg, Germany",
+   "israel_presence": "Israeli office: Naẕerat ‘Illit"
+  },
+  {
+   "name": "Benovymed Healthcare (World's Top 20 & India's No.1 Impact Innovation Digital Health, AI Health MNC)",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "51-200",
+   "business_leader_in_place": "To check",
+   "signal": "AI Health Innovation HealthTech MNC Solving Complex Problems in Women's Health Cancer,Diabetes,COPD,Heart &Mental Health",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.Benovymed.com",
+   "linkedin": "https://www.linkedin.com/company/benovymed/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "New Delhi, India",
+   "israel_presence": "Israeli office: Tel Aviv"
+  },
+  {
+   "name": "Magenta Medical Ltd.",
+   "city": "Kadima",
+   "commute_zone": "Borderline",
+   "segment": "Medical Device",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "51-200",
+   "business_leader_in_place": "To check",
+   "signal": "Self-Expanding Percutaneous Mechanical Circulatory Support",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.magentamed.com",
+   "linkedin": "https://www.linkedin.com/company/magenta-medical/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "Israeli office: Kadima; about 89 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "EHTEL - Implementers Advancing Digital Health and Care Transformation",
+   "city": "Beit Shemesh",
+   "commute_zone": "To check",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "2-10",
+   "business_leader_in_place": "To check",
+   "signal": "Bringing together organisations and individuals engaged in all aspects of eHealth since 1999.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.ehtel.eu",
+   "linkedin": "https://www.linkedin.com/company/ehtel/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Brussels, Belgium",
+   "israel_presence": "Israeli office: Beit Shemesh, Tel Aviv"
+  },
+  {
+   "name": "MedTech Commercialization Institute",
+   "city": "Hertzeliya",
+   "commute_zone": "To check",
+   "segment": "Business Consulting and Services",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "2-10",
+   "business_leader_in_place": "To check",
+   "signal": "Strengthening the Commercial Readiness of MedTech and Digital Health Startups",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.medtechcommercializationinstitute.com",
+   "linkedin": "https://www.linkedin.com/company/medtech-commercialization-institute/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "Israeli office: Hertzeliya; about 4 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "AEYE Health",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "11-50",
+   "business_leader_in_place": "To check",
+   "signal": "Best-in-class AI algorithms to detect multiple conditions from fundus images.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.aeyehealth.com",
+   "linkedin": "https://www.linkedin.com/company/aeyehealth/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "New York City, NY, United States",
+   "israel_presence": "Israeli office: Tel Aviv; about 19 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "NewIcon - Health Technology Company",
+   "city": "Bnei Brak",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "51-200",
+   "business_leader_in_place": "To check",
+   "signal": "We help people to help people",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.newicon.fi",
+   "linkedin": "https://www.linkedin.com/company/newicon---health-technology-company/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Northern Savonia, Finland",
+   "israel_presence": "Israeli office: Bnei Brak"
+  },
+  {
+   "name": "docdok.health",
+   "city": "Ramat Gan",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "2-10",
+   "business_leader_in_place": "To check",
+   "signal": "The Netflix of healthcare: Utilizing the power of patient-generated data to deliver personalized healthcare.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.docdok.health",
+   "linkedin": "https://www.linkedin.com/company/docdok-health/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Basel, Switzerland",
+   "israel_presence": "Israeli office: Ramat Gan; about 5 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "Grid Health",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "11-50",
+   "business_leader_in_place": "To check",
+   "signal": "Bringing Control to Healthcare AI",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "gridhealth.io",
+   "linkedin": "https://www.linkedin.com/company/grid-health-ai/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Boston, MA, United States",
+   "israel_presence": "Israeli office: Tel Aviv; about 4 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "HealthHub, MTIIR, Israel Ministry of Health",
+   "city": "Tel-HaShomer",
+   "commute_zone": "To check",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "2-10",
+   "business_leader_in_place": "To check",
+   "signal": "The HealthHub, MTIIR promotes transparency and counseling in regulatory processes and collaborations in the ecosystem.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.gov.il/he/departments/units/health-innovation-hub/govil-landing-page",
+   "linkedin": "https://www.linkedin.com/company/healthhub-mtiir/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "Israeli office: Tel-HaShomer; about 1 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "IMNA Solutions (I AM NOT ALONE)",
+   "city": "Ra'anana",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "11-50",
+   "business_leader_in_place": "To check",
+   "signal": "Go Beyond Clinical Data",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "imnasol.com",
+   "linkedin": "https://www.linkedin.com/company/imna-solutions/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Scottsdale, AZ, United States",
+   "israel_presence": "Israeli office: Ra'anana; about 1 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "Viz.ai",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "201-500",
+   "business_leader_in_place": "To check",
+   "signal": "AI-powered disease detection and care coordination platform",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.viz.ai",
+   "linkedin": "https://www.linkedin.com/company/viz-ai/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "San Francisco, CA, United States",
+   "israel_presence": "Israeli office: Tel Aviv; about 127 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "Proactive Dx",
+   "city": "H̱emed",
+   "commute_zone": "To check",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "2-10",
+   "business_leader_in_place": "To check",
+   "signal": "Enabling At-Home Personal Inflammation Monitoring that is Accurate, Fast and Affordable",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.pro-dx.com",
+   "linkedin": "https://www.linkedin.com/company/pro-dx/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Thousand Oaks, CA, United States",
+   "israel_presence": "Israeli office: H̱emed"
+  },
+  {
+   "name": "Life-Medic",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "11-50",
+   "business_leader_in_place": "To check",
+   "signal": "Revolutionize Healthcare Through Digital-Health Technology 🩺👨‍💻",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.life-medic.com",
+   "linkedin": "https://www.linkedin.com/company/life-medic/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "Israeli office: Tel Aviv; about 1 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "FeelBetter",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "11-50",
+   "business_leader_in_place": "To check",
+   "signal": "Transforming Patient Health: AI-Powered Medication Management at Scale\n",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.feelbetter.healthcare",
+   "linkedin": "https://www.linkedin.com/company/feelbetter-ltd/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Boston, MA, United States",
+   "israel_presence": "Israeli office: Tel Aviv; about 18 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "DiA Imaging Analysis - acquired by Philips",
+   "city": "Beersheba",
+   "commute_zone": "To check",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "11-50",
+   "business_leader_in_place": "To check",
+   "signal": "Leveraging AI to Make the Use and Analysis of Ultrasound Images Smarter and Accessible to All",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.dia-analysis.com",
+   "linkedin": "https://www.linkedin.com/company/diaanalysis/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "Israeli office: Beersheba, Ramat Gan; about 16 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "Dan Innovation",
+   "city": "Ganei Tikva",
+   "commute_zone": "To check",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "2-10",
+   "business_leader_in_place": "To check",
+   "signal": "Real People. Real Data. Real change. We are an arm of Clalit Innovation, by Clalit Health Services.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.dan-innovation.org",
+   "linkedin": "https://www.linkedin.com/company/dan_innovation/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "Israeli office: Ganei Tikva; about 1 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "Medical Link",
+   "city": "Sde Warburg",
+   "commute_zone": "To check",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "11-50",
+   "business_leader_in_place": "To check",
+   "signal": "Commercialize and offer advanced diagnostic tools for healthcare providers and patients in Israel",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "medicalink.co.il/en/medical-link-advanced-medical-technologies-innovative-tests",
+   "linkedin": "https://www.linkedin.com/company/medical-baby-link/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "Israeli office: Sde Warburg; about 1 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "Theator Backstage",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "51-200",
+   "business_leader_in_place": "To check",
+   "signal": "Get to know the \"behind the scenes\" of our people, culture and technology. Welcome to our world!",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "theator.io/careers",
+   "linkedin": "https://www.linkedin.com/showcase/theator-backstage/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Palo Alto, CA, United States",
+   "israel_presence": "Israeli office: Tel Aviv"
+  },
+  {
+   "name": "VALFIX Medical",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Medical Equipment Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "2-10",
+   "business_leader_in_place": "To check",
+   "signal": "Healing Hearts - Saving Lives",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.valfixmed.com",
+   "linkedin": "https://www.linkedin.com/company/valfix-medical/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Framingham, MA, United States",
+   "israel_presence": "Israeli office: Tel Aviv; about 4 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "LifeOnKey Inc.",
+   "city": "Herzlya",
+   "commute_zone": "To check",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "11-50",
+   "business_leader_in_place": "To check",
+   "signal": "LifeOnKey has developed an innovative platform  for connected healthcare. \n\nWe provide processes and applications for health professionals to collaborate base",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.lifeonkey.com",
+   "linkedin": "https://www.linkedin.com/company/lifeonkey-inc./",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "Israeli office: Herzlya; about 2 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "BlueWind Medical",
+   "city": "Herzliya",
+   "commute_zone": "Yes",
+   "segment": "Medical Device",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "51-200",
+   "business_leader_in_place": "To check",
+   "signal": "BlueWind Medical is an innovative medical device company transforming neuromodulation therapy for the treatment of urge urinary incontinence.  A miniature tibia",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.bluewindmedical.com",
+   "linkedin": "https://www.linkedin.com/company/bluewind-medical/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Salt Lake City, UT, United States",
+   "israel_presence": "Israeli office: Herzliya; about 45 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "StimCardio Medical",
+   "city": "Ness Ziona",
+   "commute_zone": "Borderline",
+   "segment": "Medical Equipment Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "2-10",
+   "business_leader_in_place": "To check",
+   "signal": "StimCardio Medical (formerly CardiaCare) is a medical device company developing a non-invasive, wearable neuromodulation platform designed to support patients w",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.stimcardio.com",
+   "linkedin": "https://www.linkedin.com/company/stimcardio/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Los Angeles, CA, United States",
+   "israel_presence": "Israeli office: Ness Ziona; about 5 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "Assia Medical",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Medical Device",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "11-50",
+   "business_leader_in_place": "To check",
+   "signal": "The largest surgical group practice in Israel",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.assia.co.il",
+   "linkedin": "https://www.linkedin.com/company/assia-medical/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "Israeli office: Tel Aviv; about 18 employees on LinkedIn in Israel"
+  },
+  {
+   "name": "Eurofins Medical Device Services Europe",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Medical Equipment Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "5001-10000",
+   "business_leader_in_place": "To check",
+   "signal": "Testing for Life - Follow us to stay updated on new events, analytical techniques and services.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.eurofins.com/medical-device",
+   "linkedin": "https://www.linkedin.com/company/eurofins-medical-device-testing-europe/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Canton of Luxembourg, Luxembourg",
+   "israel_presence": "Israeli office: Tel Aviv"
+  },
+  {
+   "name": "Intratech Medical",
+   "city": "Shefayim",
+   "commute_zone": "To check",
+   "segment": "Medical Equipment Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "2-10",
+   "business_leader_in_place": "To check",
+   "signal": "Boosting Cardiac Care",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.intratechmedical.com",
+   "linkedin": "https://www.linkedin.com/company/intratech-medical-ltd-/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "Israeli office: Shefayim; about 2 employees on LinkedIn in Israel"
   }
  ],
  "headhunters": [

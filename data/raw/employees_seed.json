@@ -1,0 +1,728 @@
+[
+ {
+  "id": "ACwAAABsSy4BBVTtwnvTNqdv-urPudnYMTK09UI",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAABsSy4BBVTtwnvTNqdv-urPudnYMTK09UI",
+  "firstName": "Omri",
+  "lastName": "Hayet",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 6,
+     "numMonths": 2
+    },
+    "companyName": "Datos Health",
+    "title": "Chief Operating Officer",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:9450850",
+     "name": "Datos Health",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D4D0BAQGGMwWK548Qrg/company-logo_",
+      "artifacts": [
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B4DZ.yJrcGJAAI-/0/1785400309790/datos_health_logo?e=1795046400&v=beta&t=QJ5-_EBQKqWkWw45jtp8J0UlbAG7tehQMDvHgehFeFU",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B4DZ.yJrcGJAAU-/0/1785400309790/datos_health_logo?e=1795046400&v=beta&t=iUVrRx5kp_SqnG9tSAcoXnCMzZRzYt4fCem-kgRRA_A",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B4DZ.yJrcGJAAE-/0/1785400309790/datos_health_logo?e=1795046400&v=beta&t=aoPTEL1OCB7JumQUxP_Rv-k3r_6h06Fwzl1VGVeGOf8",
+        "height": 200
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "New York, New York, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 6,
+     "numMonths": 2
+    },
+    "startedOn": {
+     "month": 9,
+     "year": 2020
+    },
+    "companyId": "9450850",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/9450850"
+   }
+  ],
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 8,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/guardoc-health/",
+     "https://www.linkedin.com/company/nyx-tech/",
+     "https://www.linkedin.com/company/datos-health/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:36:38.798Z"
+  }
+ },
+ {
+  "id": "ACwAAAAlRZ4B-JI1cZOTgeqwvWYTUns7A9C6MhU",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAAlRZ4B-JI1cZOTgeqwvWYTUns7A9C6MhU",
+  "firstName": "Meir",
+  "lastName": "Stein",
+  "summary": "I advise healthcare and technology companies on positioning, go-to-market, and growth.With senior leadership experience across strategy, marketing, and business development, I partner with founders, CEOs, and C-suite executives as an advisor and fractional leader, helping companies address critical growth and commercialization challenges.My work sits at the intersection of strategy and execution - turning priorities into market momentum.",
+  "openProfile": false,
+  "premium": true,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 2,
+     "numMonths": 10
+    },
+    "companyName": "NYX Technologies",
+    "description": "Personalized neuromodulation that transforms lives.",
+    "title": "VP of Business Development & Strategic Marketing",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:18130015",
+     "name": "NYX Technologies",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQEW_QbtyH0uGg/company-logo_",
+      "artifacts": [
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/company-logo_200_200/0/1651570512723/nyx_tech_logo?e=1795046400&v=beta&t=AZ6F0vbpiLfn0Rs5pSL6vshoVerKDitOCm3r4MlZ4xI",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/company-logo_100_100/0/1651570512723/nyx_tech_logo?e=1795046400&v=beta&t=H5gPT2gzb9L_N5wlpkho9mDqEAmTogbWbKOfg-O0Pi4",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/company-logo_400_400/0/1651570512723/nyx_tech_logo?e=1795046400&v=beta&t=tutbI7JXGwjNv0_H0BvieH5KebyMsBUE1k1gKRYWOTQ",
+        "height": 400
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "Herzliya, Tel Aviv District, Israel"
+    },
+    "tenureAtCompany": {
+     "numYears": 2,
+     "numMonths": 10
+    },
+    "startedOn": {
+     "year": 2024
+    },
+    "companyId": "18130015",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/18130015"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C5603AQG-xMq1bOIaOA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1518201742240?e=1795046400&v=beta&t=R33F4nK-vwyB3Fx7EfCYiI5T9u-UR6xX4E858dNnEg8",
+  "location": {
+   "linkedinText": "Tel Aviv District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 8,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/guardoc-health/",
+     "https://www.linkedin.com/company/nyx-tech/",
+     "https://www.linkedin.com/company/datos-health/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:36:38.873Z"
+  }
+ },
+ {
+  "id": "ACwAAAAJELYBxQH8c-KJNzeIBqEH_m11WobjTq8",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAAJELYBxQH8c-KJNzeIBqEH_m11WobjTq8",
+  "firstName": "David",
+  "lastName": "Yavin, PhD",
+  "openProfile": false,
+  "premium": true,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 5,
+     "numMonths": 5
+    },
+    "companyName": "Datos Health",
+    "title": "Chief Strategy Officer and Director of Strategic Accounts",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:9450850",
+     "name": "Datos Health",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D4D0BAQGGMwWK548Qrg/company-logo_",
+      "artifacts": [
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B4DZ.yJrcGJAAI-/0/1785400309790/datos_health_logo?e=1795046400&v=beta&t=QJ5-_EBQKqWkWw45jtp8J0UlbAG7tehQMDvHgehFeFU",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B4DZ.yJrcGJAAU-/0/1785400309790/datos_health_logo?e=1795046400&v=beta&t=iUVrRx5kp_SqnG9tSAcoXnCMzZRzYt4fCem-kgRRA_A",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B4DZ.yJrcGJAAE-/0/1785400309790/datos_health_logo?e=1795046400&v=beta&t=aoPTEL1OCB7JumQUxP_Rv-k3r_6h06Fwzl1VGVeGOf8",
+        "height": 200
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "New York, New York, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 6,
+     "numMonths": 7
+    },
+    "startedOn": {
+     "month": 6,
+     "year": 2021
+    },
+    "companyId": "9450850",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/9450850"
+   }
+  ],
+  "location": {
+   "linkedinText": "Newton Centre, Massachusetts, United States"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 8,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/guardoc-health/",
+     "https://www.linkedin.com/company/nyx-tech/",
+     "https://www.linkedin.com/company/datos-health/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:36:38.916Z"
+  }
+ },
+ {
+  "id": "ACwAABUkEgoBhyzzJyJ77BboDqqkDtbLia4OJUo",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAABUkEgoBhyzzJyJ77BboDqqkDtbLia4OJUo",
+  "firstName": "Adi",
+  "lastName": "Golan",
+  "summary": "Experienced VP Finance with a demonstrated history of working in SAAS Companies. Skilled in Corporate Finance, External Audit, Accounting, Sarbanes-Oxley Act, and Generally Accepted Accounting Principles (GAAP). Strong accounting professional with a Bachelor's degree focused in accounting and economics from Tel Aviv University.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 2,
+     "numMonths": 9
+    },
+    "companyName": "Datos Health",
+    "title": "VP Finance and operations",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:9450850",
+     "name": "Datos Health",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D4D0BAQGGMwWK548Qrg/company-logo_",
+      "artifacts": [
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B4DZ.yJrcGJAAI-/0/1785400309790/datos_health_logo?e=1795046400&v=beta&t=QJ5-_EBQKqWkWw45jtp8J0UlbAG7tehQMDvHgehFeFU",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B4DZ.yJrcGJAAU-/0/1785400309790/datos_health_logo?e=1795046400&v=beta&t=iUVrRx5kp_SqnG9tSAcoXnCMzZRzYt4fCem-kgRRA_A",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B4DZ.yJrcGJAAE-/0/1785400309790/datos_health_logo?e=1795046400&v=beta&t=aoPTEL1OCB7JumQUxP_Rv-k3r_6h06Fwzl1VGVeGOf8",
+        "height": 200
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "New York, New York, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 5,
+     "numMonths": 11
+    },
+    "startedOn": {
+     "month": 2,
+     "year": 2024
+    },
+    "companyId": "9450850",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/9450850"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C4E03AQEOR09UekzpxA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516952711768?e=1795046400&v=beta&t=3-ddUNVjd2LoGFqB6P1A4ro12-YmtRQVhBO_OZ25Mo0",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 8,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/guardoc-health/",
+     "https://www.linkedin.com/company/nyx-tech/",
+     "https://www.linkedin.com/company/datos-health/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:36:38.985Z"
+  }
+ },
+ {
+  "id": "ACwAAAXS39QBxQ-ip_YXtEt-pNWYHQ7qcsleisE",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAXS39QBxQ-ip_YXtEt-pNWYHQ7qcsleisE",
+  "firstName": "Orit",
+  "lastName": "Yashpe",
+  "summary": "I’m an Operations &amp; Projects Leader who thrives at the intersection of strategy, structure, and scale. For the past decade, I’ve built and optimized operational frameworks across marketing, product, engineering and compliance — turning ambiguity into clarity and ideas into execution.At Fiverr, I built a Program Operations &amp; Projects function from the ground up, creating alignment between teams, enabling data-driven decision-making, and designing processes that allowed people to do their best work. I love creating systems that are structured yet flexible — frameworks that empower, not restrict.Whether leading cross-company planning, operationalizing complex initiatives, or orchestrating large-scale events (including company-wide Marketing Hackathons with 100–150 participants), I bring a can-do approach, high energy, and a strong people-first mindset. As a sustainability and social impact advocate, I naturally infuse purpose, responsibility, and community-building into the workplace.What I’m known for:• Creating order and clarity where none exists• Designing and implementing scalable work methodologies• Leading people with empathy, confidence, and high standards• Enabling GTM execution, KPI visibility, and operational governance• Managing diverse stakeholders — from engineers to creatives to C-level• Getting things done fast, thoughtfully, and collaborativelyWhat’s next:Roles in Program Management, Operations Leadership — also open to expanding into equivalent roles, where structured execution meets creativity and human connection.",
+  "openProfile": false,
+  "premium": true,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numMonths": 2
+    },
+    "companyName": "Guardoc Health",
+    "description": "Building the operational backbone of a seed-stage HealthTech startup. Guardoc uses AI that works inside the electronic health record to catch clinical charting errors in real time, so nurses and clinicians can focus on patient care.\nI own business operations end to end: processes, planning, tooling and cross-company visibility.\n- Manage financial operations: AR/AP, vendor and employee payments, budget planning and hands-on execution.\n- Build and run the hiring engine: open roles, interview process, and onboarding as we scale the team.\n- Partner with the CEO and leadership on priorities, execution cadence and company-wide alignment.\nTurn startup chaos into clear, scalable ways of working, from day one.",
+    "title": "Director of Business Operations",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:102082824",
+     "name": "Guardoc Health",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D560BAQFdph2n6dyVxg/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B56aFOTKj5GkAU-/0/1792315009507/guardoc_health_logo?e=1795046400&v=beta&t=w7VPxInrNIJqutVwlyxaasIPxeYLeoB0SzMZ7qU8TOo",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B56aFOTKj5GkAE-/0/1792315009507/guardoc_health_logo?e=1795046400&v=beta&t=4fcgiICJIIfqZtaynAFKRBQ9vlcwujzPgHCyo5eRwSw",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B56aFOTKj5GkAI-/0/1792315009507/guardoc_health_logo?e=1795046400&v=beta&t=uuQBFr_i3580Pc-ZgluMR5x6-ZawY98NFQfTYkKnysY",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "New York, New York, United States"
+    },
+    "tenureAtCompany": {
+     "numMonths": 2
+    },
+    "startedOn": {
+     "month": 9,
+     "year": 2026
+    },
+    "companyId": "102082824",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/102082824"
+   }
+  ],
+  "location": {
+   "linkedinText": "Tel Aviv District, Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 8,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/guardoc-health/",
+     "https://www.linkedin.com/company/nyx-tech/",
+     "https://www.linkedin.com/company/datos-health/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:36:39.034Z"
+  }
+ },
+ {
+  "id": "ACwAAAkvyLEBX4vBqwunCMZCRYQv1Edve5ihurQ",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAkvyLEBX4vBqwunCMZCRYQv1Edve5ihurQ",
+  "firstName": "Dan",
+  "lastName": "Densen",
+  "summary": "I’m a founder/operator, angel investor, and former strategy consultant passionate about building technology that drives impact for people and the planet.\n\nOver the past decade, I’ve helped scale early-stage startups, co-founded a venture-backed SaaS platform, and advised Fortune 500 healthcare and financial services companies. I thrive at the intersection of strategy and execution, whether that’s designing go-to-market strategies, driving operational transformations, or building partnerships that unlock growth.\n\nI'm currently focused on recycling and waste management technology (I'd love to tell you more about what we're building at Wayste!) and have a background that spans healthcare with a focus on diagnostics and life sciences, retail with a focus on F&B, and financial services with a focus on asset management.\n\nBeyond my job as General Manager at Wayste, I continue to build and support mission-driven companies through leadership roles, angel investing, and mentorship. While I’m not currently seeking investment opportunities, I’m always happy to connect with founders, share feedback, and learn from others pushing their industry forward.",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 11,
+     "numMonths": 3
+    },
+    "companyName": "Datos Health",
+    "description": "Datos Health is a pioneering AI-driven remote patient monitoring platform, empowering leading health systems worldwide to deliver safe, proactive care from the comfort of patients’ homes. Its fully automated solution enables providers to monitor, detect, analyze, and predict adverse events or changes in patient conditions, facilitating real-time communication and intervention for even the most complex, chronically ill populations.\n\nProviders can design care pathways using their own protocols or adopt best practices from top healthcare organizations, seamlessly integrating action items with biometric and engagement data. With Datos, health systems gain a turnkey, customizable platform that supports scalable, personalized remote care - helping reduce hospitalizations, improve outcomes, and lower costs.",
+    "title": "Investor",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:9450850",
+     "name": "Datos Health",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D4D0BAQGGMwWK548Qrg/company-logo_",
+      "artifacts": [
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B4DZ.yJrcGJAAI-/0/1785400309790/datos_health_logo?e=1795046400&v=beta&t=QJ5-_EBQKqWkWw45jtp8J0UlbAG7tehQMDvHgehFeFU",
+        "height": 100
+       },
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B4DZ.yJrcGJAAU-/0/1785400309790/datos_health_logo?e=1795046400&v=beta&t=iUVrRx5kp_SqnG9tSAcoXnCMzZRzYt4fCem-kgRRA_A",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B4DZ.yJrcGJAAE-/0/1785400309790/datos_health_logo?e=1795046400&v=beta&t=aoPTEL1OCB7JumQUxP_Rv-k3r_6h06Fwzl1VGVeGOf8",
+        "height": 200
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "New York, New York, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 11,
+     "numMonths": 3
+    },
+    "startedOn": {
+     "month": 8,
+     "year": 2015
+    },
+    "companyId": "9450850",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/9450850"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4D03AQGnXh9L7vgx_A/profile-displayphoto-crop_800_800/B4DZ8TwaJ9K8AI-/0/1782742889716?e=1795046400&v=beta&t=py2ZqSA2BalgJoC0hcW3NIALx18QlC2OkBwo6coDfc4",
+  "location": {
+   "linkedinText": "New York, New York, United States"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 8,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/guardoc-health/",
+     "https://www.linkedin.com/company/nyx-tech/",
+     "https://www.linkedin.com/company/datos-health/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:36:39.073Z"
+  }
+ },
+ {
+  "id": "ACwAAAIuueYBjsiiCla7oAyW6Zdrkb7ZxJVn1aI",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAIuueYBjsiiCla7oAyW6Zdrkb7ZxJVn1aI",
+  "firstName": "Clive",
+  "lastName": "Kabatznik",
+  "summary": "Specialties: Mergers and Acquisitions, Corporate Finance, Private Equity, Angel Investing",
+  "openProfile": false,
+  "premium": false,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 1,
+     "numMonths": 5
+    },
+    "companyName": "RewindingRX",
+    "description": "Co-Founder and Manager #RewindingRX , 100% online platform that connects patients with licensed healthcare professionals across all 50 states. Our mission is to help you take control of your longevity and well-being by offering science-backed treatments for anti-aging, skin health, weight loss, and sleep improvement.  WWW.Rewinding.com",
+    "title": "Co- Founder, Investor, Manager ",
+    "current": true,
+    "tenureAtCompany": {
+     "numYears": 1,
+     "numMonths": 5
+    },
+    "startedOn": {
+     "month": 6,
+     "year": 2025
+    }
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/C4E03AQGwORKiH55CZQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1571334114848?e=1795046400&v=beta&t=mRdBNXJI1dUPCOeu9OFCsva3V0pXRD0tA5a8q8Y8oN0",
+  "location": {
+   "linkedinText": "Boca Raton, Florida, United States"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 8,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/guardoc-health/",
+     "https://www.linkedin.com/company/nyx-tech/",
+     "https://www.linkedin.com/company/datos-health/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:36:39.137Z"
+  }
+ },
+ {
+  "id": "ACwAAAQbRSwBnNo2BYSFOfloZQzHpSP9slDsNVI",
+  "linkedinUrl": "https://www.linkedin.com/in/ACwAAAQbRSwBnNo2BYSFOfloZQzHpSP9slDsNVI",
+  "firstName": "Yonatan",
+  "lastName": "Brender",
+  "summary": "Managing Partner &amp; Serve on multiple Board of Directors:ATOORO is an Israeli investment family fund that aims to support innovative entrepreneurs and assist them in building great global companies.Selected Portfolio Companies: ➤ Beewise ➤ QuantHealth➤ Bex Robotics➤ Arithmo Inference Computing➤ Firedome➤ Liva Bio-protection➤ RangeMark Long-range visual detection➤ Inland Ocean➤ Credcompare➤ Kardome➤ Guardoc Clinical Ai➤ Scieline Lab Informatics➤ Usearch➤ Wisor Logistics➤ ProjectM➤ Honeydew Semantic ➤ Verbit.ai ➤ Mars Dental ➤ Rep Ai➤ SnfAi➤ Bringoz ➤ CallApp ➤ Zoey➤ Camerai - Acquired by Apple (Nasdaq: AAPL)➤ Aiode - Acquired by BandLab Technologies➤ Ikido - Acquired by PTC Inc. (Nasdaq: PTC)➤ Blue Ribbon - Acquired by DraftKings Inc. (Nasdaq: DKNG)➤ Ginzi - Acquired by Argmax➤ SafeBeyond - Acquired by Directives",
+  "openProfile": false,
+  "premium": true,
+  "currentPositions": [
+   {
+    "tenureAtPosition": {
+     "numYears": 1
+    },
+    "companyName": "Guardoc Health",
+    "title": "Investor",
+    "current": true,
+    "company": {
+     "entityUrn": "urn:li:fs_salesCompany:102082824",
+     "name": "Guardoc Health",
+     "companyPictureDisplayImage": {
+      "rootUrl": "https://media.licdn.com/dms/image/v2/D560BAQFdph2n6dyVxg/company-logo_",
+      "artifacts": [
+       {
+        "width": 400,
+        "fileIdentifyingUrlPathSegment": "400_400/B56aFOTKj5GkAU-/0/1792315009507/guardoc_health_logo?e=1795046400&v=beta&t=w7VPxInrNIJqutVwlyxaasIPxeYLeoB0SzMZ7qU8TOo",
+        "height": 400
+       },
+       {
+        "width": 200,
+        "fileIdentifyingUrlPathSegment": "200_200/B56aFOTKj5GkAE-/0/1792315009507/guardoc_health_logo?e=1795046400&v=beta&t=4fcgiICJIIfqZtaynAFKRBQ9vlcwujzPgHCyo5eRwSw",
+        "height": 200
+       },
+       {
+        "width": 100,
+        "fileIdentifyingUrlPathSegment": "100_100/B56aFOTKj5GkAI-/0/1792315009507/guardoc_health_logo?e=1795046400&v=beta&t=uuQBFr_i3580Pc-ZgluMR5x6-ZawY98NFQfTYkKnysY",
+        "height": 100
+       }
+      ]
+     },
+     "industry": "Hospitals and Health Care",
+     "location": "New York, New York, United States"
+    },
+    "tenureAtCompany": {
+     "numYears": 1
+    },
+    "startedOn": {
+     "month": 11,
+     "year": 2025
+    },
+    "companyId": "102082824",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/102082824"
+   }
+  ],
+  "pictureUrl": "https://media.licdn.com/dms/image/v2/D4D03AQEeGwt5_KvyNQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1709124349007?e=1795046400&v=beta&t=2G3sFGc88tKWS0B9_NLwZ22NTx6K8wwMB-LW4UkmM10",
+  "location": {
+   "linkedinText": "Israel"
+  },
+  "_meta": {
+   "pagination": {
+    "totalElements": 8,
+    "totalPages": 1,
+    "pageNumber": 1,
+    "previousElements": 0,
+    "pageSize": 25
+   },
+   "query": {
+    "currentJobTitles": [
+     "COO",
+     "Chief Operating Officer",
+     "Chief of Staff",
+     "VP Operations",
+     "VP Business Operations",
+     "Head of Operations",
+     "Director of Operations",
+     "Operations Director",
+     "Director of Business Operations",
+     "Head of Business Operations",
+     "Chief Business Officer",
+     "VP Strategy",
+     "Head of Strategy",
+     "General Manager",
+     "VP Business Development",
+     "Managing Director"
+    ],
+    "currentCompanies": [
+     "https://www.linkedin.com/company/guardoc-health/",
+     "https://www.linkedin.com/company/nyx-tech/",
+     "https://www.linkedin.com/company/datos-health/"
+    ]
+   },
+   "scrapedAt": "2026-10-31T09:36:39.192Z"
+  }
+ }
+]
