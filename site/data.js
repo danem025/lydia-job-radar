@@ -871,7 +871,7 @@ window.RADAR_DATA = {
    "confidence": "Low",
    "status": "To check",
    "notes": "",
-   "hiring": "No fitting role open",
+   "hiring": "Yes: Client Solutions Manager",
    "open_roles": "112"
   },
   {
@@ -4137,7 +4137,7 @@ window.RADAR_DATA = {
    "confidence": "Low",
    "status": "To check",
    "notes": "",
-   "hiring": "No fitting role open",
+   "hiring": "Yes: Team8 - Cybersecurity Business Development Manager; Solid- Senior Product Manager; FlowRx-  Product Lead; Team8 Cyber Stealth Startup- Product Manager, SASE Infrastructure; Popai H",
    "open_roles": "20"
   },
   {
@@ -8116,7 +8116,7 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "4",
-   "hiring": "No fitting role open",
+   "hiring": "Yes: מנהל.ת מרחב צפון מחוז ירושלים 13130",
    "hq": "",
    "israel_presence": ""
   },
@@ -8541,7 +8541,7 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "1",
-   "hiring": "No fitting role open",
+   "hiring": "Yes: AI Labs Lead",
    "hq": "",
    "israel_presence": ""
   },
@@ -18666,7 +18666,7 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "18",
-   "hiring": "No fitting role open",
+   "hiring": "Yes: Product Manager; Senior Manager, DMPK Project Leader; AI Technical Lead; Senior Manager, Medical Writing; Global Program Associate Director (GPAD), Innovative Medicines Global Prog",
    "hq": "",
    "israel_presence": ""
   },
@@ -18991,7 +18991,7 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "10",
-   "hiring": "No fitting role open",
+   "hiring": "Yes: Senior Applications Specialist; Product Manager, Specialty, Israel; Senior AI Enablement; Senior Product Designer, Business Technology; Global Planning Director",
    "hq": "",
    "israel_presence": ""
   },
@@ -19816,7 +19816,7 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "4",
-   "hiring": "No fitting role open",
+   "hiring": "Yes: Product Manager",
    "hq": "",
    "israel_presence": ""
   },
@@ -21890,8 +21890,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found; HQ abroad, Israeli office; added from the seed list",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "1",
+   "hiring": "Yes: Product Manager",
    "hq": "New York City, NY, United States",
    "israel_presence": "Israeli office: Tel Aviv; about 32 employees on LinkedIn in Israel"
   },
@@ -21940,8 +21940,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open",
    "hq": "",
    "israel_presence": "Israeli office: Savyon"
   },
@@ -21965,8 +21965,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "5",
+   "hiring": "Yes: Information Technology Manager",
    "hq": "",
    "israel_presence": "Israeli office: Kadima; about 89 employees on LinkedIn in Israel"
   },
@@ -21990,8 +21990,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open",
    "hq": "",
    "israel_presence": "Israeli office: Hertzeliya; about 4 employees on LinkedIn in Israel"
   },
@@ -22015,8 +22015,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found; HQ abroad, Israeli office",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open",
    "hq": "New York City, NY, United States",
    "israel_presence": "Israeli office: Tel Aviv; about 19 employees on LinkedIn in Israel"
   },
@@ -22040,8 +22040,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found; HQ abroad, Israeli office",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open",
    "hq": "Basel, Switzerland",
    "israel_presence": "Israeli office: Ramat Gan; about 5 employees on LinkedIn in Israel"
   },
@@ -22065,8 +22065,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found; HQ abroad, Israeli office",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open",
    "hq": "Boston, MA, United States",
    "israel_presence": "Israeli office: Tel Aviv; about 4 employees on LinkedIn in Israel"
   },
@@ -22090,8 +22090,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open",
    "hq": "",
    "israel_presence": "Israeli office: Tel-HaShomer; about 1 employees on LinkedIn in Israel"
   },
@@ -22115,8 +22115,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found; HQ abroad, Israeli office",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "7",
+   "hiring": "Yes: Senior Information Security Manager (GRC Focus)",
    "hq": "San Francisco, CA, United States",
    "israel_presence": "Israeli office: Tel Aviv; about 127 employees on LinkedIn in Israel"
   },
@@ -22140,8 +22140,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open",
    "hq": "",
    "israel_presence": "Israeli office: Tel Aviv; about 1 employees on LinkedIn in Israel"
   },
@@ -22165,8 +22165,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found; HQ abroad, Israeli office",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open",
    "hq": "Boston, MA, United States",
    "israel_presence": "Israeli office: Tel Aviv; about 18 employees on LinkedIn in Israel"
   },
@@ -22190,8 +22190,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open",
    "hq": "",
    "israel_presence": "Israeli office: Beersheba, Ramat Gan; about 16 employees on LinkedIn in Israel"
   },
@@ -22215,8 +22215,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open",
    "hq": "",
    "israel_presence": "Israeli office: Ganei Tikva; about 1 employees on LinkedIn in Israel"
   },
@@ -22240,8 +22240,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open",
    "hq": "",
    "israel_presence": "Israeli office: Sde Warburg; about 1 employees on LinkedIn in Israel"
   },
@@ -22265,8 +22265,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found; HQ abroad, Israeli office",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open",
    "hq": "Framingham, MA, United States",
    "israel_presence": "Israeli office: Tel Aviv; about 4 employees on LinkedIn in Israel"
   },
@@ -22290,8 +22290,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open",
    "hq": "",
    "israel_presence": "Israeli office: Herzlya; about 2 employees on LinkedIn in Israel"
   },
@@ -22315,8 +22315,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found; HQ abroad, Israeli office",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open",
    "hq": "Salt Lake City, UT, United States",
    "israel_presence": "Israeli office: Herzliya; about 45 employees on LinkedIn in Israel"
   },
@@ -22340,8 +22340,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found; HQ abroad, Israeli office",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open",
    "hq": "Los Angeles, CA, United States",
    "israel_presence": "Israeli office: Ness Ziona; about 5 employees on LinkedIn in Israel"
   },
@@ -22365,8 +22365,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open",
    "hq": "",
    "israel_presence": "Israeli office: Tel Aviv; about 18 employees on LinkedIn in Israel"
   },
@@ -22390,8 +22390,8 @@ window.RADAR_DATA = {
    "confidence": "Medium",
    "status": "To check",
    "notes": "Auto-found",
-   "open_roles": "",
-   "hiring": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open",
    "hq": "",
    "israel_presence": "Israeli office: Shefayim; about 2 employees on LinkedIn in Israel"
   }
@@ -24250,20 +24250,21 @@ window.RADAR_DATA = {
     "LinkedIn"
    ],
    "open_total": 4,
-   "jobs": [],
+   "jobs": [
+    {
+     "title": "מנהל.ת מרחב צפון מחוז ירושלים 13130",
+     "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%9E%D7%A8%D7%97%D7%91-%D7%A6%D7%A4%D7%95%D7%9F-%D7%9E%D7%97%D7%95%D7%96-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-13130-at-meuhedet-health-services-%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA-4480939588",
+     "location": "West Jerusalem, Jerusalem District, Israel",
+     "date": "2026-10-19",
+     "source": "LinkedIn"
+    }
+   ],
    "others": [
     {
      "title": "Psychiatrist פסיכיאטר",
      "url": "https://il.linkedin.com/jobs/view/psychiatrist-%D7%A4%D7%A1%D7%99%D7%9B%D7%99%D7%90%D7%98%D7%A8-at-meuhedet-health-services-%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA-4481832709",
      "location": "Ashdod, South District, Israel",
      "date": "2026-10-27",
-     "source": "LinkedIn"
-    },
-    {
-     "title": "מנהל.ת מרחב צפון מחוז ירושלים 13130",
-     "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%9E%D7%A8%D7%97%D7%91-%D7%A6%D7%A4%D7%95%D7%9F-%D7%9E%D7%97%D7%95%D7%96-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-13130-at-meuhedet-health-services-%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA-4480939588",
-     "location": "West Jerusalem, Jerusalem District, Israel",
-     "date": "2026-10-19",
      "source": "LinkedIn"
     },
     {
@@ -24475,8 +24476,7 @@ window.RADAR_DATA = {
     "LinkedIn"
    ],
    "open_total": 1,
-   "jobs": [],
-   "others": [
+   "jobs": [
     {
      "title": "AI Labs Lead",
      "url": "https://il.linkedin.com/jobs/view/ai-labs-lead-at-clalit-innovation-4478667704",
@@ -24485,6 +24485,7 @@ window.RADAR_DATA = {
      "source": "LinkedIn"
     }
    ],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:GistMD": {
@@ -28227,15 +28228,7 @@ window.RADAR_DATA = {
     "LinkedIn"
    ],
    "open_total": 18,
-   "jobs": [],
-   "others": [
-    {
-     "title": "Test Req",
-     "url": "https://il.linkedin.com/jobs/view/test-req-at-teva-pharmaceuticals-4478307876",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "date": "2026-10-11",
-     "source": "LinkedIn"
-    },
+   "jobs": [
     {
      "title": "Product Manager",
      "url": "https://il.linkedin.com/jobs/view/product-manager-at-teva-pharmaceuticals-4472779784",
@@ -28244,31 +28237,10 @@ window.RADAR_DATA = {
      "source": "LinkedIn"
     },
     {
-     "title": "ERP & Commercial Applications IT Team Lead",
-     "url": "https://il.linkedin.com/jobs/view/erp-commercial-applications-it-team-lead-at-teva-pharmaceuticals-4455198223",
-     "location": "Shoham, Center District, Israel",
-     "date": "2026-08-16",
-     "source": "LinkedIn"
-    },
-    {
-     "title": "Senior Director, HR Business Partner  Global Corporate Functions",
-     "url": "https://il.linkedin.com/jobs/view/senior-director-hr-business-partner-global-corporate-functions-at-teva-pharmaceuticals-4484972610",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "date": "2026-10-29",
-     "source": "LinkedIn"
-    },
-    {
      "title": "Senior Manager, DMPK Project Leader",
      "url": "https://il.linkedin.com/jobs/view/senior-manager-dmpk-project-leader-at-teva-pharmaceuticals-4484485432",
      "location": "Netanya, Center District, Israel",
      "date": "2026-10-28",
-     "source": "LinkedIn"
-    },
-    {
-     "title": "אנליטיקאי/ת מעבדת חומרים",
-     "url": "https://il.linkedin.com/jobs/view/%D7%90%D7%A0%D7%9C%D7%99%D7%98%D7%99%D7%A7%D7%90%D7%99-%D7%AA-%D7%9E%D7%A2%D7%91%D7%93%D7%AA-%D7%97%D7%95%D7%9E%D7%A8%D7%99%D7%9D-at-teva-pharmaceuticals-4475534657",
-     "location": "Kfar Saba, Center District, Israel",
-     "date": "2026-10-05",
      "source": "LinkedIn"
     },
     {
@@ -28297,6 +28269,36 @@ window.RADAR_DATA = {
      "url": "https://il.linkedin.com/jobs/view/director-budgets-and-forecasting-at-teva-pharmaceuticals-4479077269",
      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
      "date": "2026-10-13",
+     "source": "LinkedIn"
+    }
+   ],
+   "others": [
+    {
+     "title": "Test Req",
+     "url": "https://il.linkedin.com/jobs/view/test-req-at-teva-pharmaceuticals-4478307876",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-11",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "ERP & Commercial Applications IT Team Lead",
+     "url": "https://il.linkedin.com/jobs/view/erp-commercial-applications-it-team-lead-at-teva-pharmaceuticals-4455198223",
+     "location": "Shoham, Center District, Israel",
+     "date": "2026-08-16",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Senior Director, HR Business Partner  Global Corporate Functions",
+     "url": "https://il.linkedin.com/jobs/view/senior-director-hr-business-partner-global-corporate-functions-at-teva-pharmaceuticals-4484972610",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-29",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "אנליטיקאי/ת מעבדת חומרים",
+     "url": "https://il.linkedin.com/jobs/view/%D7%90%D7%A0%D7%9C%D7%99%D7%98%D7%99%D7%A7%D7%90%D7%99-%D7%AA-%D7%9E%D7%A2%D7%91%D7%93%D7%AA-%D7%97%D7%95%D7%9E%D7%A8%D7%99%D7%9D-at-teva-pharmaceuticals-4475534657",
+     "location": "Kfar Saba, Center District, Israel",
+     "date": "2026-10-05",
      "source": "LinkedIn"
     },
     {
@@ -28332,6 +28334,27 @@ window.RADAR_DATA = {
      "url": "https://il.linkedin.com/jobs/view/%D7%A0%D7%A6%D7%99%D7%92-%D7%94-%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%AA-%D7%90%D7%96%D7%95%D7%A8-%D7%9E%D7%A8%D7%9B%D7%96-%D7%A9%D7%A8%D7%95%D7%9F-at-teva-pharmaceuticals-4450246317",
      "location": "Shoham, Center District, Israel",
      "date": "2026-08-06",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "נציג/ה רפואית | החלפה לחל\"ד - אזור מרכז\\צפון",
+     "url": "https://il.linkedin.com/jobs/view/%D7%A0%D7%A6%D7%99%D7%92-%D7%94-%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%AA-%D7%94%D7%97%D7%9C%D7%A4%D7%94-%D7%9C%D7%97%D7%9C-%D7%93-%D7%90%D7%96%D7%95%D7%A8-%D7%9E%D7%A8%D7%9B%D7%96-%D7%A6%D7%A4%D7%95%D7%9F-at-teva-pharmaceuticals-4450260007",
+     "location": "Shoham, Center District, Israel",
+     "date": "2026-10-21",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Supply Service Associate",
+     "url": "https://il.linkedin.com/jobs/view/supply-service-associate-at-teva-pharmaceuticals-4434280856",
+     "location": "Kfar Saba, Center District, Israel",
+     "date": "2026-06-28",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "סטודנט\\ית תכנון ובקרה",
+     "url": "https://il.linkedin.com/jobs/view/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%99%D7%AA-%D7%AA%D7%9B%D7%A0%D7%95%D7%9F-%D7%95%D7%91%D7%A7%D7%A8%D7%94-at-teva-pharmaceuticals-4479826499",
+     "location": "Shoham, Center District, Israel",
+     "date": "2026-10-15",
      "source": "LinkedIn"
     }
    ],
@@ -28450,27 +28473,12 @@ window.RADAR_DATA = {
     "LinkedIn"
    ],
    "open_total": 10,
-   "jobs": [],
-   "others": [
-    {
-     "title": "Regulatory Affairs Specialist, Israel",
-     "url": "https://il.linkedin.com/jobs/view/regulatory-affairs-specialist-israel-at-medison-pharma-4478441569",
-     "location": "Petah Tikva, Center District, Israel",
-     "date": "2026-10-14",
-     "source": "LinkedIn"
-    },
+   "jobs": [
     {
      "title": "Senior Applications Specialist",
      "url": "https://il.linkedin.com/jobs/view/senior-applications-specialist-at-medison-pharma-4477270088",
      "location": "Petah Tikva, Center District, Israel",
      "date": "2026-10-11",
-     "source": "LinkedIn"
-    },
-    {
-     "title": "Quality Assurance Specialist | Pharma (Temporary Role)",
-     "url": "https://il.linkedin.com/jobs/view/quality-assurance-specialist-pharma-temporary-role-at-medison-pharma-4471095507",
-     "location": "Petah Tikva, Center District, Israel",
-     "date": "2026-10-19",
      "source": "LinkedIn"
     },
     {
@@ -28488,13 +28496,6 @@ window.RADAR_DATA = {
      "source": "LinkedIn"
     },
     {
-     "title": "Director, Indirect Procurement & Facilities, Finance",
-     "url": "https://il.linkedin.com/jobs/view/director-indirect-procurement-facilities-finance-at-medison-pharma-4288811288",
-     "location": "Petah Tikva, Center District, Israel",
-     "date": "2026-10-28",
-     "source": "LinkedIn"
-    },
-    {
      "title": "Senior Product Designer, Business Technology",
      "url": "https://il.linkedin.com/jobs/view/senior-product-designer-business-technology-at-medison-pharma-4466105592",
      "location": "Petah Tikva, Center District, Israel",
@@ -28506,6 +28507,29 @@ window.RADAR_DATA = {
      "url": "https://il.linkedin.com/jobs/view/global-planning-director-at-medison-pharma-4478899716",
      "location": "Petah Tikva, Center District, Israel",
      "date": "2026-10-15",
+     "source": "LinkedIn"
+    }
+   ],
+   "others": [
+    {
+     "title": "Regulatory Affairs Specialist, Israel",
+     "url": "https://il.linkedin.com/jobs/view/regulatory-affairs-specialist-israel-at-medison-pharma-4478441569",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-14",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Quality Assurance Specialist | Pharma (Temporary Role)",
+     "url": "https://il.linkedin.com/jobs/view/quality-assurance-specialist-pharma-temporary-role-at-medison-pharma-4471095507",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-19",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Director, Indirect Procurement & Facilities, Finance",
+     "url": "https://il.linkedin.com/jobs/view/director-indirect-procurement-facilities-finance-at-medison-pharma-4288811288",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-28",
      "source": "LinkedIn"
     },
     {
@@ -28855,15 +28879,16 @@ window.RADAR_DATA = {
     "LinkedIn"
    ],
    "open_total": 4,
-   "jobs": [],
-   "others": [
+   "jobs": [
     {
      "title": "Product Manager",
      "url": "https://il.linkedin.com/jobs/view/product-manager-at-neopharm-group-4482452658",
      "location": "Petah Tikva, Center District, Israel",
      "date": "2026-10-22",
      "source": "LinkedIn"
-    },
+    }
+   ],
+   "others": [
     {
      "title": "Procurement Manager",
      "url": "https://il.linkedin.com/jobs/view/procurement-manager-at-neopharm-group-4482460059",
@@ -29647,6 +29672,282 @@ window.RADAR_DATA = {
    "others": [],
    "updated": "2026-10-31"
   },
+  "c:Guardoc Health": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 1,
+   "jobs": [
+    {
+     "title": "Product Manager",
+     "url": "https://il.linkedin.com/jobs/view/product-manager-at-guardoc-health-4475417838",
+     "location": "Tel Aviv District, Israel",
+     "date": "2026-10-07",
+     "source": "LinkedIn"
+    }
+   ],
+   "others": [],
+   "updated": "2026-10-31"
+  },
+  "c:S.A.SAGUY Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "others": [],
+   "updated": "2026-10-31"
+  },
+  "c:Magenta Medical Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 5,
+   "jobs": [
+    {
+     "title": "Information Technology Manager",
+     "url": "https://il.linkedin.com/jobs/view/information-technology-manager-at-magenta-medical-ltd-4482669768",
+     "location": "Center District, Israel",
+     "date": "2026-10-25",
+     "source": "LinkedIn"
+    }
+   ],
+   "others": [
+    {
+     "title": "Design Assurance Engineer",
+     "url": "https://il.linkedin.com/jobs/view/design-assurance-engineer-at-magenta-medical-ltd-4477565952",
+     "location": "Center District, Israel",
+     "date": "2026-10-12",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Electronics Lab Technician | R&D | Medical Device",
+     "url": "https://il.linkedin.com/jobs/view/electronics-lab-technician-r-d-medical-device-at-magenta-medical-ltd-4484512446",
+     "location": "Center District, Israel",
+     "date": "2026-10-29",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Mechanical Engineer",
+     "url": "https://il.linkedin.com/jobs/view/mechanical-engineer-at-magenta-medical-ltd-4474669701",
+     "location": "Center District, Israel",
+     "date": "2026-10-06",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Clinical Specialist",
+     "url": "https://il.linkedin.com/jobs/view/clinical-specialist-at-magenta-medical-ltd-4483867366",
+     "location": "Center District, Israel",
+     "date": "2026-10-28",
+     "source": "LinkedIn"
+    }
+   ],
+   "updated": "2026-10-31"
+  },
+  "c:MedTech Commercialization Institute": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "others": [],
+   "updated": "2026-10-31"
+  },
+  "c:AEYE Health": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "others": [],
+   "updated": "2026-10-31"
+  },
+  "c:docdok.health": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "others": [],
+   "updated": "2026-10-31"
+  },
+  "c:Grid Health": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "others": [],
+   "updated": "2026-10-31"
+  },
+  "c:HealthHub, MTIIR, Israel Ministry of Health": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "others": [],
+   "updated": "2026-10-31"
+  },
+  "c:Viz.ai": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 7,
+   "jobs": [
+    {
+     "title": "Senior Information Security Manager (GRC Focus)",
+     "url": "https://il.linkedin.com/jobs/view/senior-information-security-manager-grc-focus-at-viz-ai-4462678681",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-19",
+     "source": "LinkedIn"
+    }
+   ],
+   "others": [
+    {
+     "title": "Senior Software  Engineer -Platform Team",
+     "url": "https://il.linkedin.com/jobs/view/senior-software-engineer-platform-team-at-viz-ai-4437383686",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-23",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Senior Backend Engineer - Edge Services",
+     "url": "https://il.linkedin.com/jobs/view/senior-backend-engineer-edge-services-at-viz-ai-4463889539",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-22",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Clinical AI Specialist",
+     "url": "https://il.linkedin.com/jobs/view/clinical-ai-specialist-at-viz-ai-4469056852",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-14",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Finance & Accounting Manager",
+     "url": "https://il.linkedin.com/jobs/view/finance-accounting-manager-at-viz-ai-4477273468",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-11",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Senior DevSecOps Engineer",
+     "url": "https://il.linkedin.com/jobs/view/senior-devsecops-engineer-at-viz-ai-4474234017",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-26",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Senior System Engineer",
+     "url": "https://il.linkedin.com/jobs/view/senior-system-engineer-at-viz-ai-4474636462",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-27",
+     "source": "LinkedIn"
+    }
+   ],
+   "updated": "2026-10-31"
+  },
+  "c:Life-Medic": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "others": [],
+   "updated": "2026-10-31"
+  },
+  "c:FeelBetter": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "others": [],
+   "updated": "2026-10-31"
+  },
+  "c:DiA Imaging Analysis - acquired by Philips": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "others": [],
+   "updated": "2026-10-31"
+  },
+  "c:Dan Innovation": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "others": [],
+   "updated": "2026-10-31"
+  },
+  "c:Medical Link": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "others": [],
+   "updated": "2026-10-31"
+  },
+  "c:VALFIX Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "others": [],
+   "updated": "2026-10-31"
+  },
+  "c:LifeOnKey Inc.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "others": [],
+   "updated": "2026-10-31"
+  },
+  "c:BlueWind Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "others": [],
+   "updated": "2026-10-31"
+  },
+  "c:StimCardio Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "others": [],
+   "updated": "2026-10-31"
+  },
+  "c:Assia Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "others": [],
+   "updated": "2026-10-31"
+  },
+  "c:Intratech Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "others": [],
+   "updated": "2026-10-31"
+  },
   "v:Peregrine Ventures": {
    "checked": [
     "LinkedIn"
@@ -29860,7 +30161,15 @@ window.RADAR_DATA = {
     "Lever"
    ],
    "open_total": 112,
-   "jobs": [],
+   "jobs": [
+    {
+     "title": "Client Solutions Manager",
+     "url": "https://jobs.lever.co/aleph/a61d724b-7aa4-47e7-9005-d1f0364c4a57",
+     "location": "Hertzelia, Israel",
+     "date": "2026-10-15",
+     "source": "Lever"
+    }
+   ],
    "others": [
     {
      "title": "🎧 Account Manager - Spotify Ads",
@@ -31244,7 +31553,50 @@ window.RADAR_DATA = {
     "LinkedIn"
    ],
    "open_total": 20,
-   "jobs": [],
+   "jobs": [
+    {
+     "title": "Team8 - Cybersecurity Business Development Manager",
+     "url": "https://il.linkedin.com/jobs/view/team8-cybersecurity-business-development-manager-at-team8-4459753049",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-08-05",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Solid- Senior Product Manager",
+     "url": "https://il.linkedin.com/jobs/view/solid-senior-product-manager-at-team8-4456689950",
+     "location": "Kfar Saba, Center District, Israel",
+     "date": "2026-08-23",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "FlowRx-  Product Lead",
+     "url": "https://il.linkedin.com/jobs/view/flowrx-product-lead-at-team8-4459753131",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-08-30",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Team8 Cyber Stealth Startup- Product Manager, SASE Infrastructure",
+     "url": "https://il.linkedin.com/jobs/view/team8-cyber-stealth-startup-product-manager-sase-infrastructure-at-team8-4451659907",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-08-11",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Popai Health- Senior Product Manager",
+     "url": "https://il.linkedin.com/jobs/view/popai-health-senior-product-manager-at-team8-4463262257",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-09-08",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Team8 Stealth Mode Startup-Marketing Lead",
+     "url": "https://il.linkedin.com/jobs/view/team8-stealth-mode-startup-marketing-lead-at-team8-4437038775",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-07-08",
+     "source": "LinkedIn"
+    }
+   ],
    "others": [
     {
      "title": "Team8 Cyber Stealth Startup- Business Development Representative (BDR)",
@@ -31268,24 +31620,10 @@ window.RADAR_DATA = {
      "source": "LinkedIn"
     },
     {
-     "title": "Team8 - Cybersecurity Business Development Manager",
-     "url": "https://il.linkedin.com/jobs/view/team8-cybersecurity-business-development-manager-at-team8-4459753049",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "date": "2026-08-05",
-     "source": "LinkedIn"
-    },
-    {
      "title": "Lumia Security- Senior Software Engineer",
      "url": "https://il.linkedin.com/jobs/view/lumia-security-senior-software-engineer-at-team8-4472304442",
      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
      "date": "2026-09-30",
-     "source": "LinkedIn"
-    },
-    {
-     "title": "Solid- Senior Product Manager",
-     "url": "https://il.linkedin.com/jobs/view/solid-senior-product-manager-at-team8-4456689950",
-     "location": "Kfar Saba, Center District, Israel",
-     "date": "2026-08-23",
      "source": "LinkedIn"
     },
     {
@@ -31303,38 +31641,10 @@ window.RADAR_DATA = {
      "source": "LinkedIn"
     },
     {
-     "title": "FlowRx-  Product Lead",
-     "url": "https://il.linkedin.com/jobs/view/flowrx-product-lead-at-team8-4459753131",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "date": "2026-08-30",
-     "source": "LinkedIn"
-    },
-    {
-     "title": "Team8 Cyber Stealth Startup- Product Manager, SASE Infrastructure",
-     "url": "https://il.linkedin.com/jobs/view/team8-cyber-stealth-startup-product-manager-sase-infrastructure-at-team8-4451659907",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "date": "2026-08-11",
-     "source": "LinkedIn"
-    },
-    {
      "title": "Team8- Financial Controller:  Maternity Leave Cover",
      "url": "https://il.linkedin.com/jobs/view/team8-financial-controller-maternity-leave-cover-at-team8-4460959100",
      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
      "date": "2026-09-02",
-     "source": "LinkedIn"
-    },
-    {
-     "title": "Popai Health- Senior Product Manager",
-     "url": "https://il.linkedin.com/jobs/view/popai-health-senior-product-manager-at-team8-4463262257",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "date": "2026-09-08",
-     "source": "LinkedIn"
-    },
-    {
-     "title": "Team8 Stealth Mode Startup-Marketing Lead",
-     "url": "https://il.linkedin.com/jobs/view/team8-stealth-mode-startup-marketing-lead-at-team8-4437038775",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "date": "2026-07-08",
      "source": "LinkedIn"
     },
     {
@@ -31349,6 +31659,41 @@ window.RADAR_DATA = {
      "url": "https://il.linkedin.com/jobs/view/charm-security-senior-backend-engineer-%E2%80%93-platform-at-team8-4480791259",
      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
      "date": "2026-10-21",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Popai Health- Full Stack Developer",
+     "url": "https://il.linkedin.com/jobs/view/popai-health-full-stack-developer-at-team8-4474274347",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-05",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Team8 Stealth Cyber Startup- Solution Engineer",
+     "url": "https://il.linkedin.com/jobs/view/team8-stealth-cyber-startup-solution-engineer-at-team8-4471406883",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-09-24",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Team8 Cyber Stealth Startup-AI GTM Engineer",
+     "url": "https://il.linkedin.com/jobs/view/team8-cyber-stealth-startup-ai-gtm-engineer-at-team8-4436222232",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-07-06",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Charm Security-Product Designer",
+     "url": "https://il.linkedin.com/jobs/view/charm-security-product-designer-at-team8-4474959447",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-06",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Briya- Full Stack Engineer (Frontend Oriented)",
+     "url": "https://il.linkedin.com/jobs/view/briya-full-stack-engineer-frontend-oriented-at-team8-4415616821",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-05-18",
      "source": "LinkedIn"
     }
    ],

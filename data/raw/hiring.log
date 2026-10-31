@@ -1,11 +1,20 @@
-899 rows, 863 with a LinkedIn company id
-  linkedin batches 1/87: {'li_requests': 2, 'li_fail': 0, 'li_jobs': 5, 'ats_found': 0}
-  linkedin batches 11/87: {'li_requests': 16, 'li_fail': 0, 'li_jobs': 22, 'ats_found': 0}
-  linkedin batches 21/87: {'li_requests': 28, 'li_fail': 0, 'li_jobs': 25, 'ats_found': 0}
-  linkedin batches 31/87: {'li_requests': 41, 'li_fail': 0, 'li_jobs': 35, 'ats_found': 0}
-  linkedin batches 41/87: {'li_requests': 52, 'li_fail': 0, 'li_jobs': 36, 'ats_found': 0}
-  linkedin batches 51/87: {'li_requests': 68, 'li_fail': 0, 'li_jobs': 74, 'ats_found': 0}
-  linkedin batches 61/87: {'li_requests': 79, 'li_fail': 0, 'li_jobs': 77, 'ats_found': 0}
-  linkedin batches 71/87: {'li_requests': 89, 'li_fail': 0, 'li_jobs': 77, 'ats_found': 0}
-  linkedin batches 81/87: {'li_requests': 101, 'li_fail': 0, 'li_jobs': 97, 'ats_found': 0}
-DONE {'li_requests': 107, 'li_fail': 0, 'li_jobs': 97, 'ats_found': 7} | companies hiring for her: 0 | VCs hiring: 0 | checked rows: 865/899 | radar +0
+921 rows, 883 with a LinkedIn company id
+  linkedin batches 1/89: {'li_requests': 2, 'li_fail': 0, 'li_jobs': 5, 'ats_found': 0}
+  linkedin batches 11/89: {'li_requests': 16, 'li_fail': 0, 'li_jobs': 22, 'ats_found': 0}
+  linkedin batches 21/89: {'li_requests': 28, 'li_fail': 0, 'li_jobs': 25, 'ats_found': 0}
+  linkedin batches 31/89: {'li_requests': 41, 'li_fail': 0, 'li_jobs': 35, 'ats_found': 0}
+  linkedin batches 41/89: {'li_requests': 52, 'li_fail': 0, 'li_jobs': 36, 'ats_found': 0}
+  linkedin batches 51/89: {'li_requests': 68, 'li_fail': 0, 'li_jobs': 74, 'ats_found': 0}
+  linkedin batches 61/89: {'li_requests': 81, 'li_fail': 0, 'li_jobs': 90, 'ats_found': 0}
+  linkedin batches 71/89: {'li_requests': 91, 'li_fail': 0, 'li_jobs': 90, 'ats_found': 0}
+  linkedin batches 81/89: {'li_requests': 103, 'li_fail': 0, 'li_jobs': 110, 'ats_found': 0}
+Traceback (most recent call last):
+  File "/home/runner/work/lydia-job-radar/lydia-job-radar/scripts/hiring.py", line 298, in <module>
+    main()
+  File "/home/runner/work/lydia-job-radar/lydia-job-radar/scripts/hiring.py", line 283, in main
+    C.score(it)
+  File "/home/runner/work/lydia-job-radar/lydia-job-radar/scripts/collect.py", line 167, in score
+    strong = len(STRONG_DOMAIN.findall(item.get("summary", "").lower()))
+                 ^^^^^^^^^^^^^
+NameError: name 'STRONG_DOMAIN' is not defined
+FAILED 1
