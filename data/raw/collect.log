@@ -1,8 +1,9 @@
-linkedin_jobs: 1133 items
-drushim_jobs: 2056 items
-google_news: 53 items
+cache seeded with 400 items from the previous Radar
+linkedin_jobs: 868 items
+drushim_jobs: 2080 items
+google_news: 55 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 315, 'detail_status': {200: 315, 404: 3, 429: 2}, 'kept_candidates': 0} | new items: 1837 | jobs among new: 1788 | jobs in sector: 514
-new kept: 151 / total: 151
+details: {'detail_ok': 199, 'detail_status': {200: 199, 429: 2, 404: 119}, 'kept_candidates': 0}
+radar published: 161 items (cache holds 1784)
