@@ -1,0 +1,11 @@
+901 rows, 865 with a LinkedIn company id
+  linkedin batches 1/87: {'li_requests': 2, 'li_fail': 0, 'li_jobs': 5, 'ats_found': 0}
+  linkedin batches 11/87: {'li_requests': 16, 'li_fail': 0, 'li_jobs': 22, 'ats_found': 0}
+  linkedin batches 21/87: {'li_requests': 28, 'li_fail': 0, 'li_jobs': 25, 'ats_found': 0}
+  linkedin batches 31/87: {'li_requests': 41, 'li_fail': 0, 'li_jobs': 34, 'ats_found': 0}
+  linkedin batches 41/87: {'li_requests': 52, 'li_fail': 0, 'li_jobs': 35, 'ats_found': 0}
+  linkedin batches 51/87: {'li_requests': 67, 'li_fail': 0, 'li_jobs': 73, 'ats_found': 0}
+  linkedin batches 61/87: {'li_requests': 78, 'li_fail': 0, 'li_jobs': 76, 'ats_found': 0}
+  linkedin batches 71/87: {'li_requests': 88, 'li_fail': 0, 'li_jobs': 76, 'ats_found': 0}
+  linkedin batches 81/87: {'li_requests': 100, 'li_fail': 0, 'li_jobs': 96, 'ats_found': 0}
+DONE {'li_requests': 106, 'li_fail': 0, 'li_jobs': 96, 'ats_found': 6} | companies hiring for her: 0 | VCs hiring: 1 | checked rows: 867/901 | radar +1

@@ -19,7 +19,9 @@ window.RADAR_DATA = {
    "source": "mobihealthnews.com; tech.eu",
    "confidence": "High",
    "status": "To contact",
-   "notes": ""
+   "notes": "",
+   "hiring": "",
+   "open_roles": ""
   },
   {
    "name": "Pitango HealthTech",
@@ -40,7 +42,9 @@ window.RADAR_DATA = {
    "source": "timesofisrael.com; techleap",
    "confidence": "High",
    "status": "To contact",
-   "notes": "Team: Jonathan Glazer, Ittai Harel, Hila Karah, Joel Schoppig"
+   "notes": "Team: Jonathan Glazer, Ittai Harel, Hila Karah, Joel Schoppig",
+   "hiring": "",
+   "open_roles": ""
   },
   {
    "name": "aMoon",
@@ -61,7 +65,9 @@ window.RADAR_DATA = {
    "source": "ellty.com",
    "confidence": "Medium",
    "status": "To contact",
-   "notes": "Check exact office city"
+   "notes": "Check exact office city",
+   "hiring": "",
+   "open_roles": ""
   },
   {
    "name": "Peregrine Ventures",
@@ -82,7 +88,9 @@ window.RADAR_DATA = {
    "source": "ellty.com; mobihealthnews.com",
    "confidence": "High",
    "status": "To contact",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Triventures",
@@ -103,7 +111,9 @@ window.RADAR_DATA = {
    "source": "startupim.com; globalventuring.com",
    "confidence": "Medium",
    "status": "To contact",
-   "notes": "LinkedIn says Tel Aviv; directories say Herzliya"
+   "notes": "LinkedIn says Tel Aviv; directories say Herzliya",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "eHealth Ventures (eHV)",
@@ -124,7 +134,9 @@ window.RADAR_DATA = {
    "source": "pitchbook.com; mobihealthnews.com",
    "confidence": "High",
    "status": "To contact",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "ALIVE Israel HealthTech Fund",
@@ -145,7 +157,9 @@ window.RADAR_DATA = {
    "source": "ellty.com",
    "confidence": "Medium",
    "status": "To contact",
-   "notes": ""
+   "notes": "",
+   "hiring": "",
+   "open_roles": ""
   },
   {
    "name": "Welltech Ventures",
@@ -166,7 +180,9 @@ window.RADAR_DATA = {
    "source": "altss.com; ellty.com",
    "confidence": "Medium",
    "status": "To contact",
-   "notes": ""
+   "notes": "",
+   "hiring": "",
+   "open_roles": ""
   },
   {
    "name": "Sanara Ventures",
@@ -187,7 +203,9 @@ window.RADAR_DATA = {
    "source": "ellty.com",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Check location and team"
+   "notes": "Check location and team",
+   "hiring": "",
+   "open_roles": ""
   },
   {
    "name": "Firstime VC",
@@ -208,7 +226,9 @@ window.RADAR_DATA = {
    "source": "shizune.co; pitchbook.com",
    "confidence": "Medium",
    "status": "To check",
-   "notes": "Address: Hanechoshet St"
+   "notes": "Address: Hanechoshet St",
+   "hiring": "",
+   "open_roles": ""
   },
   {
    "name": "Vertex Ventures Israel",
@@ -229,7 +249,9 @@ window.RADAR_DATA = {
    "source": "ellty.com",
    "confidence": "Medium",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "OrbiMed Israel",
@@ -250,7 +272,9 @@ window.RADAR_DATA = {
    "source": "ellty.com",
    "confidence": "Medium",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "",
+   "open_roles": ""
   },
   {
    "name": "Arkin Bio Ventures",
@@ -271,7 +295,9 @@ window.RADAR_DATA = {
    "source": "ellty.com",
    "confidence": "Medium",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "",
+   "open_roles": ""
   },
   {
    "name": "TAU Ventures",
@@ -292,7 +318,9 @@ window.RADAR_DATA = {
    "source": "shizune.co",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "",
+   "open_roles": ""
   },
   {
    "name": "10D",
@@ -313,7 +341,9 @@ window.RADAR_DATA = {
    "source": "shizune.co",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "",
+   "open_roles": ""
   },
   {
    "name": "Edge Medical Ventures",
@@ -334,7 +364,9 @@ window.RADAR_DATA = {
    "source": "shizune.co",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "",
+   "open_roles": ""
   },
   {
    "name": "Shoni Health Ventures",
@@ -355,7 +387,9 @@ window.RADAR_DATA = {
    "source": "bioworld.com",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Maverick Ventures Israel",
@@ -376,7 +410,9 @@ window.RADAR_DATA = {
    "source": "ellty.com",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "OurCrowd",
@@ -397,7 +433,9 @@ window.RADAR_DATA = {
    "source": "shizune.co",
    "confidence": "Medium",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "",
+   "open_roles": ""
   },
   {
    "name": "Kamet Ventures",
@@ -418,7 +456,9 @@ window.RADAR_DATA = {
    "source": "Lydia's CV",
    "confidence": "High",
    "status": "Network",
-   "notes": ""
+   "notes": "",
+   "hiring": "",
+   "open_roles": ""
   },
   {
    "name": "Venture Capital",
@@ -439,7 +479,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Giza Venture Capital",
@@ -460,7 +502,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "MASTERKEY Venture Capital",
@@ -481,7 +525,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "XT Venture Capital",
@@ -502,7 +548,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Pushttie Venture Capital",
@@ -523,7 +571,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Elements Venture Capital",
@@ -544,7 +594,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "F2 Venture Capital",
@@ -565,7 +617,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Capital Nature",
@@ -586,7 +640,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Venture Capital Experts",
@@ -607,7 +663,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "One Line Venture Capital",
@@ -628,7 +686,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Private Equity & Venture Capital Club",
@@ -649,7 +709,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "ITI Venture Capital Partners",
@@ -670,7 +732,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Disruptive AI  Venture Capital",
@@ -691,7 +755,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Aristagora Venture Capital",
@@ -712,7 +778,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Entrée Capital",
@@ -733,7 +801,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "TLV Partners",
@@ -754,7 +824,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Qumra Capital",
@@ -775,7 +847,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Aleph",
@@ -796,7 +870,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "112"
   },
   {
    "name": "iAngels",
@@ -817,7 +893,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "aMoon Fund",
@@ -838,7 +916,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Maniv",
@@ -859,7 +939,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Red Dot Capital Partners",
@@ -880,7 +962,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Pitango",
@@ -901,7 +985,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Viola Ventures",
@@ -922,7 +1008,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Magma Venture Partners",
@@ -943,7 +1031,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Mensch Capital Partners",
@@ -964,7 +1054,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "PICO Venture Partners",
@@ -985,7 +1077,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Remagine Ventures",
@@ -1006,7 +1100,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Fresh Fund",
@@ -1027,7 +1123,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Hanaco Ventures",
@@ -1048,7 +1146,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "RUNI Ventures",
@@ -1069,7 +1169,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "ALIVE HealthTech Fund",
@@ -1090,7 +1192,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "TPY Capital",
@@ -1111,7 +1215,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Collider",
@@ -1132,7 +1238,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "lool ventures",
@@ -1153,7 +1261,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "VC Club",
@@ -1174,7 +1284,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Amiti",
@@ -1195,7 +1307,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "State of Mind Ventures (SOMV)",
@@ -1216,7 +1330,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Infinity Equity Group",
@@ -1237,7 +1353,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Horizon Capital",
@@ -1258,7 +1376,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Mobilion Ventures",
@@ -1279,7 +1399,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Millennium Food-Tech",
@@ -1300,7 +1422,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "ISF Israel Secondary Fund",
@@ -1321,7 +1445,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "2B.VC",
@@ -1342,7 +1468,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "BuiltUp Ventures",
@@ -1363,7 +1491,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "FinTLV Ventures",
@@ -1384,7 +1514,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "TechAviv",
@@ -1405,7 +1537,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Blockchain Capital Market Pulse",
@@ -1426,7 +1560,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "New Era Capital Partners",
@@ -1447,7 +1583,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Cockpit Innovation",
@@ -1468,7 +1606,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Crescendo Venture Partners",
@@ -1489,7 +1629,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Tal Ventures",
@@ -1510,7 +1652,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "ZORA Ventures",
@@ -1531,7 +1675,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "REACH Israel",
@@ -1552,7 +1698,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Stratos Ventures",
@@ -1573,7 +1721,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Genesis Partners",
@@ -1594,7 +1744,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Kaedan Capital",
@@ -1615,7 +1767,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Precede Technologies",
@@ -1636,7 +1790,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "JAL Ventures Fund",
@@ -1657,7 +1813,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "TAU VC Club",
@@ -1678,7 +1836,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Sulis",
@@ -1699,7 +1859,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Milk & Honey Ventures",
@@ -1720,7 +1882,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Israel Startup Network",
@@ -1741,7 +1905,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Saban Ventures",
@@ -1762,7 +1928,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Peak Ventures",
@@ -1783,7 +1951,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "i3 Equity Partners",
@@ -1804,7 +1974,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "ADIR Capital",
@@ -1825,7 +1997,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "DB Group Investments",
@@ -1846,7 +2020,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Stardom Ventures",
@@ -1867,7 +2043,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Kidron Capital Assets LP",
@@ -1888,7 +2066,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Israel VC",
@@ -1909,7 +2089,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Magenta Venture Partners",
@@ -1930,7 +2112,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Menomadin Investments",
@@ -1951,7 +2135,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Beyond ventures",
@@ -1972,7 +2158,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "COLMAN VC Club",
@@ -1993,7 +2181,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "TLVC - Tel Aviv Capital",
@@ -2014,7 +2204,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Skywell Capital Partners",
@@ -2035,7 +2227,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "HCS",
@@ -2056,7 +2250,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Elevator Fund",
@@ -2077,7 +2273,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Selah Ventures",
@@ -2098,7 +2296,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Supersonic Capital",
@@ -2119,7 +2319,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Malbec Ventures",
@@ -2140,7 +2342,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "TARGET VENTURE",
@@ -2161,7 +2365,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "NuVC",
@@ -2182,7 +2388,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "ATOORO FUND",
@@ -2203,7 +2411,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Samurai Incubate Inc (IL Branch)",
@@ -2224,7 +2434,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Other Sources Energy Group (OSEG)",
@@ -2245,7 +2457,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Aquagro Fund LP",
@@ -2266,7 +2480,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Seyata Innovations",
@@ -2287,7 +2503,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "SureTech Investments (TLV: STEC)",
@@ -2308,7 +2526,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Unicorn Technologies - LP",
@@ -2329,7 +2549,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Rimonim Agro Fund",
@@ -2350,7 +2572,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Flag Capital",
@@ -2371,7 +2595,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "FEAT Investments",
@@ -2392,7 +2618,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Primavera Ventures",
@@ -2413,7 +2641,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "4Tech Capital Ventures",
@@ -2434,7 +2664,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Sabra Capital",
@@ -2455,7 +2687,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Sarona Space",
@@ -2476,7 +2710,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Almog Venture",
@@ -2497,7 +2733,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Clear Future - Arabov Family Office",
@@ -2518,7 +2756,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Sadot Innovation",
@@ -2539,7 +2779,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Craft Capital",
@@ -2560,7 +2802,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Agate Medical Investments Group",
@@ -2581,7 +2825,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "AI10 Ventures",
@@ -2602,7 +2848,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Rose Innovation",
@@ -2623,7 +2871,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Final Ventures",
@@ -2644,7 +2894,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "GN-Z11 Ventures",
@@ -2665,7 +2917,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Israel Japan Fund",
@@ -2686,7 +2940,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "HDI (Hawk Digital Innovation)",
@@ -2707,7 +2963,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "RI.Group",
@@ -2728,7 +2986,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Asor Capital",
@@ -2749,7 +3009,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "RePlate Ventures",
@@ -2770,7 +3032,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Europe-Israel Private Client Initiative",
@@ -2791,7 +3055,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Medrica Ventures",
@@ -2812,7 +3078,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "InovGate",
@@ -2833,7 +3101,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Saragus Partners",
@@ -2854,7 +3124,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Exponential Growth Partners",
@@ -2875,7 +3147,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "SeedingSocial",
@@ -2896,7 +3170,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "10/10",
@@ -2917,7 +3193,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Bamboo Venture Partners",
@@ -2938,7 +3216,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Motion Venture Partners",
@@ -2959,7 +3239,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Elrom Ventures",
@@ -2980,7 +3262,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Tatum Goodman & Associates",
@@ -3001,7 +3285,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Meta3Ventures",
@@ -3022,7 +3308,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "IVF Capital",
@@ -3043,7 +3331,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Pecan Ventures",
@@ -3064,7 +3354,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "TeamDiligent",
@@ -3085,7 +3377,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Om Maya",
@@ -3106,7 +3400,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Incede Ventures",
@@ -3127,7 +3423,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Chess Capital & Consulting",
@@ -3148,7 +3446,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Epic Endeavor",
@@ -3169,7 +3469,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "------",
@@ -3190,7 +3492,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Infundity",
@@ -3211,7 +3515,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Light Saber Ventures",
@@ -3232,7 +3538,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "MTD Ventures",
@@ -3253,7 +3561,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Reassembly Point",
@@ -3274,7 +3584,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "The Challenge Fund - Edgar II LP",
@@ -3295,7 +3607,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Shefa Connect",
@@ -3316,7 +3630,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "RBH Pioneers",
@@ -3337,7 +3653,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "EitanCapital",
@@ -3358,7 +3676,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Eigercom",
@@ -3379,7 +3699,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Orot Luces",
@@ -3400,7 +3722,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Toffee - Online Media Venture Studio",
@@ -3421,7 +3745,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "ByondNetwork",
@@ -3442,7 +3768,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "IN Venture",
@@ -3463,7 +3791,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Israel Venture Network (IVN)",
@@ -3484,7 +3814,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "UNIC Venture Studio",
@@ -3505,7 +3837,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Venture On",
@@ -3526,7 +3860,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Tmura - The Israeli Public Service Venture Fund",
@@ -3547,7 +3883,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Coller Institute of Venture at Tel Aviv University",
@@ -3568,7 +3906,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Retail Add-Venture",
@@ -3589,7 +3929,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "KKN Venture Capital",
@@ -3610,7 +3952,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Sinteza Venture Studio",
@@ -3631,7 +3975,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Kātao Venture Partners",
@@ -3652,7 +3998,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Zed Venture Partners",
@@ -3673,7 +4021,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "GMT Venture",
@@ -3694,7 +4044,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Lynx Venture Studio",
@@ -3715,7 +4067,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Limitless Joint Venture",
@@ -3736,7 +4090,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Startup Mastery Venture Studio",
@@ -3757,7 +4113,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Cyrus Venture Partners",
@@ -3778,7 +4136,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Team8",
@@ -3799,7 +4159,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "Yes: Team8 - Cybersecurity Business Development Manager",
+   "open_roles": "20"
   },
   {
    "name": "Corundum Neuroscience",
@@ -3820,7 +4182,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "ICI Meeting December 6-8, 2026",
@@ -3841,7 +4205,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Cukierman & Co. Life Sciences",
@@ -3862,7 +4228,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Nevita Ltd.",
@@ -3883,7 +4251,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "MESH Executive Solutions",
@@ -3904,7 +4274,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "embARC Ventures",
@@ -3925,7 +4297,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Gate Israel - China Business Center LTD",
@@ -3946,7 +4320,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Rational Economic & Strategic Projects",
@@ -3967,7 +4343,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Asfiro",
@@ -3988,7 +4366,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "PreSense",
@@ -4009,7 +4389,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Eisenberg Ventures",
@@ -4030,7 +4412,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "The Net Profit Group",
@@ -4051,7 +4435,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Mayeroff Menda",
@@ -4072,7 +4458,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Spinach Angel Fund",
@@ -4093,7 +4481,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "q Fund",
@@ -4114,7 +4504,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "40RTY Fund",
@@ -4135,7 +4527,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Gravity Climate Fund",
@@ -4156,7 +4550,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Sky Fund",
@@ -4177,7 +4573,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Iron Nation Fund",
@@ -4198,7 +4596,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Greenlight Renewable Fund",
@@ -4219,7 +4619,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "KDC Media Fund",
@@ -4240,7 +4642,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Bricks Proptech Fund",
@@ -4261,7 +4665,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "UIRD Fund",
@@ -4282,7 +4688,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Finance3 Yield (DeFi) Fund",
@@ -4303,7 +4711,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Ventures Fund",
@@ -4324,7 +4734,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Incentive, Peregrine Ventures Incubator",
@@ -4345,7 +4757,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Technological innovation incubator - The new approach",
@@ -4366,7 +4780,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "ICO-Incubator",
@@ -4387,7 +4803,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "REMODEL - Accelerator for SMEs",
@@ -4408,7 +4826,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "EXODUS Accelerator HUB",
@@ -4429,7 +4849,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "CannavateX Accelerator",
@@ -4450,7 +4872,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "IDCX Studio Accelerator",
@@ -4471,7 +4895,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Women of Startup Nation Accelerator",
@@ -4492,7 +4918,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "ST-Up Accelerator",
@@ -4513,7 +4941,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Ti-Space Career Accelerator",
@@ -4534,7 +4964,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "HAC - Herzliya Accelerator Center",
@@ -4555,7 +4987,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Synthesizer - The Accelerator Program for Musicians",
@@ -4576,7 +5010,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "The Israeli Insurtech Accelerator",
@@ -4597,7 +5033,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "EdStart Accelerator",
@@ -4618,7 +5056,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Hailo",
@@ -4639,7 +5079,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Intel Ignite",
@@ -4660,7 +5102,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "8200 Impact",
@@ -4681,7 +5125,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Sarona Ventures",
@@ -4702,7 +5148,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Tech It Forward",
@@ -4723,7 +5171,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Wisdom To Lead",
@@ -4744,7 +5194,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "8200EISP",
@@ -4765,7 +5217,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Kiloma Advanced Solutions",
@@ -4786,7 +5240,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "InsurTech Israel",
@@ -4807,7 +5263,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Dan Launchpad (TAU Startup Program)",
@@ -4828,7 +5286,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Modern Agriculture Foundation (MAF)",
@@ -4849,7 +5309,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "The Scale Up Accelerator",
@@ -4870,7 +5332,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Proptech Zone",
@@ -4891,7 +5355,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Engineers Without Borders Israel",
@@ -4912,7 +5378,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "IMed TLV",
@@ -4933,7 +5401,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Twinno",
@@ -4954,7 +5424,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Techstars Tel Aviv",
@@ -4975,7 +5447,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "iHLS Israel Homeland Security",
@@ -4996,7 +5470,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "French Tech Tel Aviv",
@@ -5017,7 +5493,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Dagola || Product & UX/UI Career Accelerator",
@@ -5038,7 +5516,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "RealTech",
@@ -5059,7 +5539,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Xelerate",
@@ -5080,7 +5562,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "AIONZ Ltd (formerly ALGOLiON LTD)",
@@ -5101,7 +5585,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Tal Catran",
@@ -5122,7 +5608,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Itur AI",
@@ -5143,7 +5631,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Noble",
@@ -5164,7 +5654,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Insurtech Israel 2023 Global Summit",
@@ -5185,7 +5677,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "NERA - Orthodox Women Entrepreneurs",
@@ -5206,7 +5700,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Automation Test Accelerator",
@@ -5227,7 +5723,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "FUTURE- innovation and entrepreneurship center by HIT",
@@ -5248,7 +5746,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "WePower a non-profit organization",
@@ -5269,7 +5769,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Investable Solutions",
@@ -5290,7 +5792,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "CS AI Accelerator",
@@ -5311,7 +5815,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "RGB total Strategy",
@@ -5332,7 +5838,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Shizim Group",
@@ -5353,7 +5861,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Leumit Weccelerate",
@@ -5374,7 +5884,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Women of Startup Nation",
@@ -5395,7 +5907,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Awz X-Seed Careers",
@@ -5416,7 +5930,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "PantheraPro",
@@ -5437,7 +5953,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "IturanTech",
@@ -5458,7 +5976,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Axell",
@@ -5479,7 +5999,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Techcode Israel",
@@ -5500,7 +6022,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Biz Aid - Microsoft Certified Partner",
@@ -5521,7 +6045,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "MLAIA Data Science",
@@ -5542,7 +6068,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "eBeam4Therapy",
@@ -5563,7 +6091,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Target Ops",
@@ -5584,7 +6114,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Under Construction",
@@ -5605,7 +6137,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Assaf Luxembourg",
@@ -5626,7 +6160,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "CVN-Tools",
@@ -5647,7 +6183,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Unison",
@@ -5668,7 +6206,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Fifty-Fifty-Five",
@@ -5689,7 +6229,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Oz Labs",
@@ -5710,7 +6252,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "ARGAMON-MED",
@@ -5731,7 +6275,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Gossip Media |  Creative Growth Marketing",
@@ -5752,7 +6298,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Cannabis Innovation Center",
@@ -5773,7 +6321,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Escala Ventures",
@@ -5794,7 +6344,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "INNORETAIL.VC",
@@ -5815,7 +6367,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Founder Institute Tel Aviv",
@@ -5836,7 +6390,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Capsula TAU",
@@ -5857,7 +6413,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "McFly",
@@ -5878,7 +6436,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Upneti",
@@ -5899,7 +6459,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "turba tech-storytelling",
@@ -5920,7 +6482,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Startup Nation Academy",
@@ -5941,7 +6505,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "FungO3",
@@ -5962,7 +6528,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "G-Factor",
@@ -5983,7 +6551,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "ShizimXL",
@@ -6004,7 +6574,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "HCAT - Harris Consulting and Tax",
@@ -6025,7 +6597,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "O'Daddy",
@@ -6046,7 +6620,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "PropTech TLV",
@@ -6067,7 +6643,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Moris Hasky Innovation",
@@ -6088,7 +6666,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "PEAK.IP",
@@ -6109,7 +6689,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Selentiq Technologies Ltd.",
@@ -6130,7 +6712,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Airstrument",
@@ -6151,7 +6735,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "StartupIL",
@@ -6172,7 +6758,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Highdele Holdings LTD",
@@ -6193,7 +6781,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "POC - Prove It",
@@ -6214,7 +6804,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "B. I. Group (OD)",
@@ -6235,7 +6827,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Kesher Ben Dori  קשר בין דורי",
@@ -6256,7 +6850,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Livewell Health and Wellness",
@@ -6277,7 +6873,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "ValueCreation®",
@@ -6298,7 +6896,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "LinkUP",
@@ -6319,7 +6919,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Mazu- Saving Lives",
@@ -6340,7 +6942,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Blipsy",
@@ -6361,7 +6965,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Playgroundsgg",
@@ -6382,7 +6988,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "jAy-I",
@@ -6403,7 +7011,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "FIT Makers Labs",
@@ -6424,7 +7034,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Hemo AI",
@@ -6445,7 +7057,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Meet.Alice",
@@ -6466,7 +7080,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Arion.io",
@@ -6487,7 +7103,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Touchgroup Ltd",
@@ -6508,7 +7126,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Raz Law Firm",
@@ -6529,7 +7149,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "AvailabilitySciences",
@@ -6550,7 +7172,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "MyDresser",
@@ -6571,7 +7195,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Adam LeAdam Ze Lev",
@@ -6592,7 +7218,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Yazam Ole",
@@ -6613,7 +7241,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Tailoz",
@@ -6634,7 +7264,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   },
   {
    "name": "Level Up Pro",
@@ -6655,7 +7287,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "hiring": "No fitting role open",
+   "open_roles": "0"
   }
  ],
  "companies": [
@@ -6678,7 +7312,9 @@ window.RADAR_DATA = {
    "source": "globes.co.il",
    "confidence": "High",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "4",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MedFlow AI",
@@ -6699,7 +7335,9 @@ window.RADAR_DATA = {
    "source": "vcbeast.com",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Source is weak; confirm the company exists as described"
+   "notes": "Source is weak; confirm the company exists as described",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "Vortex Imaging",
@@ -6720,7 +7358,9 @@ window.RADAR_DATA = {
    "source": "fundediq.co",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "Urologic Health",
@@ -6741,7 +7381,9 @@ window.RADAR_DATA = {
    "source": "fundediq.co",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "FIZE Medical",
@@ -6762,7 +7404,9 @@ window.RADAR_DATA = {
    "source": "calcalistech.com; pitchbook.com",
    "confidence": "Medium",
    "status": "To check",
-   "notes": "Check location (one source says Haifa)"
+   "notes": "Check location (one source says Haifa)",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Scopio Labs",
@@ -6783,7 +7427,9 @@ window.RADAR_DATA = {
    "source": "seedtable.com; mobihealthnews.com",
    "confidence": "Medium",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "Ibex Medical Analytics",
@@ -6804,7 +7450,9 @@ window.RADAR_DATA = {
    "source": "mobihealthnews.com",
    "confidence": "Medium",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "Fairtility",
@@ -6825,7 +7473,9 @@ window.RADAR_DATA = {
    "source": "bioworld.com",
    "confidence": "Medium",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Eleos Health",
@@ -6846,7 +7496,9 @@ window.RADAR_DATA = {
    "source": "seedtable.com",
    "confidence": "Medium",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Navina",
@@ -6867,7 +7519,9 @@ window.RADAR_DATA = {
    "source": "calcalistech.com",
    "confidence": "Medium",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "Diagnostic Robotics",
@@ -6888,7 +7542,9 @@ window.RADAR_DATA = {
    "source": "calcalistech.com",
    "confidence": "Medium",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "Healthy.io",
@@ -6909,7 +7565,9 @@ window.RADAR_DATA = {
    "source": "seedtable.com",
    "confidence": "Medium",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "TytoCare",
@@ -6930,7 +7588,9 @@ window.RADAR_DATA = {
    "source": "mobihealthnews.com",
    "confidence": "Medium",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "Biobeat",
@@ -6951,7 +7611,9 @@ window.RADAR_DATA = {
    "source": "seedtable.com",
    "confidence": "Medium",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "Theranica",
@@ -6972,7 +7634,9 @@ window.RADAR_DATA = {
    "source": "calcalistech.com",
    "confidence": "Medium",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "TailorMed",
@@ -6993,7 +7657,9 @@ window.RADAR_DATA = {
    "source": "seedtable.com",
    "confidence": "Medium",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "PulseNmore",
@@ -7014,7 +7680,9 @@ window.RADAR_DATA = {
    "source": "seedtable.com",
    "confidence": "Medium",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "2",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Alpha Tau Medical",
@@ -7035,7 +7703,9 @@ window.RADAR_DATA = {
    "source": "fundediq.co",
    "confidence": "Medium",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "X-trodes",
@@ -7056,7 +7726,9 @@ window.RADAR_DATA = {
    "source": "vcbacked.co",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "1",
+   "hiring": "No fitting role open"
   },
   {
    "name": "VenoBotic",
@@ -7077,7 +7749,9 @@ window.RADAR_DATA = {
    "source": "pitchbook.com",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "Hairstetics",
@@ -7098,7 +7772,9 @@ window.RADAR_DATA = {
    "source": "ellty.com",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "Remepy",
@@ -7119,7 +7795,9 @@ window.RADAR_DATA = {
    "source": "ascendants.in",
    "confidence": "Low",
    "status": "To check",
-   "notes": ""
+   "notes": "",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "IMMA Health",
@@ -7140,7 +7818,9 @@ window.RADAR_DATA = {
    "source": "Lydia's proposal",
    "confidence": "High",
    "status": "In discussion",
-   "notes": "Fractional track"
+   "notes": "Fractional track",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Digital Health Israel",
@@ -7161,7 +7841,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2012; specialities: Digital Health, Telemedicine, Health Informatics, Business Intelligence, Medication Adherence & Health Behavioral Economics"
+   "notes": "Auto-found; founded 2012; specialities: Digital Health, Telemedicine, Health Informatics, Business Intelligence, Medication Adherence & Health Behavioral Economics",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MakeSense Digital Health",
@@ -7182,7 +7864,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "digital health connection",
@@ -7203,7 +7887,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2018; specialities: Digital Health, Medical devices, Healthcare Innovation, gotomarket, Scouting"
+   "notes": "Auto-found; founded 2018; specialities: Digital Health, Medical devices, Healthcare Innovation, gotomarket, Scouting",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "RISE: Scaling Healthtech at Assuta",
@@ -7224,7 +7910,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; specialities: Innovation, Healthtech, Collaborations"
+   "notes": "Auto-found; specialities: Innovation, Healthtech, Collaborations",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Pulse - Healthtech | Innovation | Entrepreneurship",
@@ -7245,7 +7933,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Israeli Society for HealthTech",
@@ -7266,7 +7956,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Rami Shachar I MedTech",
@@ -7287,7 +7979,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Pulsar Medtech",
@@ -7308,7 +8002,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2021; specialities: Bone Growth Stimulation, Wearable Devices, Fracture healing, Pulsed Electro-Magnetic Fields, MedTech"
+   "notes": "Auto-found; founded 2021; specialities: Bone Growth Stimulation, Wearable Devices, Fracture healing, Pulsed Electro-Magnetic Fields, MedTech",
+   "open_roles": "1",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MedTech Go2Market Workshop",
@@ -7329,7 +8025,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MedTech Innovation Hub",
@@ -7350,7 +8048,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Meuhedet Health Services - מאוחדת",
@@ -7371,7 +8071,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "4",
+   "hiring": "No fitting role open"
   },
   {
    "name": "HIU - Health Initiatives Unit",
@@ -7392,7 +8094,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Novolog - Delivering Health",
@@ -7413,7 +8117,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "8400 The Health Network",
@@ -7434,7 +8140,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Ummanu Health",
@@ -7455,7 +8163,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "PhysioFlow Health",
@@ -7476,7 +8186,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Clalit Health Services",
@@ -7497,7 +8209,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "6",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Mental Health Innovations IL",
@@ -7518,7 +8232,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2022; specialities: Mental health care, Innovation"
+   "notes": "Auto-found; founded 2022; specialities: Mental health care, Innovation",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Geha Mental Health Center",
@@ -7539,7 +8255,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Get Help Israel - The Israel Association of Mental Health Professionals",
@@ -7560,7 +8278,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "OffRa Health",
@@ -7581,7 +8301,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "המכון הלאומי לחקר שרותי בריאות ומדיניות בריאות Israel National Institute for Health Policy Research",
@@ -7602,7 +8324,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Miberesheet: Health Promotion and Smoking Cessation",
@@ -7623,7 +8347,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Daru Health",
@@ -7644,7 +8370,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2019; specialities: mobile, microscopy, africa, optics, artificial intelligence"
+   "notes": "Auto-found; founded 2019; specialities: mobile, microscopy, africa, optics, artificial intelligence",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Abarbanel Mental Health Center",
@@ -7665,7 +8393,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Mentalics - Experts in Mental Health",
@@ -7686,7 +8416,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Sheba Medical Center, Tel Hashomer",
@@ -7707,7 +8439,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Clalit Innovation",
@@ -7728,7 +8462,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "1",
+   "hiring": "No fitting role open"
   },
   {
    "name": "GistMD",
@@ -7749,7 +8485,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Nanox AI",
@@ -7770,7 +8508,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2014; specialities: big data, computer vision, healthcare, machine learning, deep learning"
+   "notes": "Auto-found; founded 2014; specialities: big data, computer vision, healthcare, machine learning, deep learning",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Dover Medical & Scientific Equipment Ltd.",
@@ -7791,7 +8531,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 1974; specialities: medical device"
+   "notes": "Auto-found; founded 1974; specialities: medical device",
+   "open_roles": "3",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Cognishine",
@@ -7812,7 +8554,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2019; specialities: Occupational Therapy, Speech Therapy, Communication Enhancement, Rehabilitation, Autism"
+   "notes": "Auto-found; founded 2019; specialities: Occupational Therapy, Speech Therapy, Communication Enhancement, Rehabilitation, Autism",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Sweetch",
@@ -7833,7 +8577,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2013; specialities: Digital Health, Chronic Conditions, Behavior Change"
+   "notes": "Auto-found; founded 2013; specialities: Digital Health, Chronic Conditions, Behavior Change",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Aliyah Angels Health Care Management",
@@ -7854,7 +8600,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Beilinson - Rabin Medical Center",
@@ -7875,7 +8623,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Femi",
@@ -7896,7 +8646,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "iMDsoft",
@@ -7917,7 +8669,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Suit Case - Consultation and Direction for Mental Health",
@@ -7938,7 +8692,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "HT BioImaging (HTVet)",
@@ -7959,7 +8715,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2015; specialities: Cancer detection, Digital health, Medical Imaging"
+   "notes": "Auto-found; founded 2015; specialities: Cancer detection, Digital health, Medical Imaging",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Clalit Biomedical Engineering",
@@ -7980,7 +8738,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 1995; specialities: Medical Devices, Medical Technology, HMO, Healthcare Engineering"
+   "notes": "Auto-found; founded 1995; specialities: Medical Devices, Medical Technology, HMO, Healthcare Engineering",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Meir Medical Center",
@@ -8001,7 +8761,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MedINT",
@@ -8022,7 +8784,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Kemtai",
@@ -8043,7 +8807,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2019; specialities: Software, Physiotherapy, Computer Vision, Motion Tracking, Digital Assessments"
+   "notes": "Auto-found; founded 2019; specialities: Software, Physiotherapy, Computer Vision, Motion Tracking, Digital Assessments",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Essence SmartCare",
@@ -8064,7 +8830,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Mental Health Center Ness Ziona",
@@ -8085,7 +8853,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Pery",
@@ -8106,7 +8876,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Herzliya Medical Center - הרצליה מדיקל סנטר",
@@ -8127,7 +8899,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "2",
+   "hiring": "No fitting role open"
   },
   {
    "name": "The Institute of Innovation & Medicine of the Future",
@@ -8148,7 +8922,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2021"
+   "notes": "Auto-found; founded 2021",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "8200Bio",
@@ -8169,7 +8945,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Medial EarlySign",
@@ -8190,7 +8968,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2013; specialities: Machine Learning, Healthcare, Big Data, Prediction, AI"
+   "notes": "Auto-found; founded 2013; specialities: Machine Learning, Healthcare, Big Data, Prediction, AI",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Clalit Nursing Division",
@@ -8211,7 +8991,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Mentaily",
@@ -8232,7 +9014,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Iluria",
@@ -8253,7 +9037,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2018; specialities: ADHD, Monitoring, Digital Health, Precision Medicine, Remote Patient Monitoring"
+   "notes": "Auto-found; founded 2018; specialities: ADHD, Monitoring, Digital Health, Precision Medicine, Remote Patient Monitoring",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "DTI Digital Technologies and Innovation Division",
@@ -8274,7 +9060,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "OutSense",
@@ -8295,7 +9083,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2016; specialities:   Colorectal cancer, Urinary Tract Infection (UTI), Diarrhea, Dehydration, Constipation"
+   "notes": "Auto-found; founded 2016; specialities:   Colorectal cancer, Urinary Tract Infection (UTI), Diarrhea, Dehydration, Constipation",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "SimHawk",
@@ -8316,7 +9106,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2021; specialities: medicine, Ultrasound, POCUS, telemedicine, tele-radiology"
+   "notes": "Auto-found; founded 2021; specialities: medicine, Ultrasound, POCUS, telemedicine, tele-radiology",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Shemesh Wellness",
@@ -8337,7 +9129,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Hedonia",
@@ -8358,7 +9152,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "שרן רפואה עד הבית - Sharan medical",
@@ -8379,7 +9175,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "IMIL - Israel Med Innovation Lab",
@@ -8400,7 +9198,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Embie Clinic",
@@ -8421,7 +9221,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Ichilov Well",
@@ -8442,7 +9244,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Self Help Doctor",
@@ -8463,7 +9267,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Cordio Medical",
@@ -8484,7 +9290,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2013"
+   "notes": "Auto-found; founded 2013",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "CannX",
@@ -8505,7 +9313,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Free Feeling",
@@ -8526,7 +9336,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "SpearHealth",
@@ -8547,7 +9359,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "GGTUDE",
@@ -8568,7 +9382,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2019; specialities: mental health, depression, OCD, Workplace Mental Health, ROCD"
+   "notes": "Auto-found; founded 2019; specialities: mental health, depression, OCD, Workplace Mental Health, ROCD",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ADI Israel -  Rehab Innovation",
@@ -8589,7 +9405,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Owlytics Healthcare",
@@ -8610,7 +9428,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "IntraPosition",
@@ -8631,7 +9451,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Sheba Longevity Center",
@@ -8652,7 +9474,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Relaxelf- The Emotional Regulation Platform",
@@ -8673,7 +9497,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2023; specialities: Health, Mental health, healthcare, KIDS"
+   "notes": "Auto-found; founded 2023; specialities: Health, Mental health, healthcare, KIDS",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Mor Research Applications",
@@ -8694,7 +9520,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "HaBait Shel Bar - Israel's Women's Cancer Association (RA)",
@@ -8715,7 +9543,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Telesofia Medical",
@@ -8736,7 +9566,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Leumit Start",
@@ -8757,7 +9589,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "K2Ai",
@@ -8778,7 +9612,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2024; specialities: AI Integration, Strategic Projects, Healthcare Technology, Operational Efficiency, Patient Outcomes"
+   "notes": "Auto-found; founded 2024; specialities: AI Integration, Strategic Projects, Healthcare Technology, Operational Efficiency, Patient Outcomes",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Amygdala",
@@ -8799,7 +9635,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Head Habitat",
@@ -8820,7 +9658,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2021; specialities: Mental Health, Digital Health"
+   "notes": "Auto-found; founded 2021; specialities: Mental Health, Digital Health",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Wotch",
@@ -8841,7 +9681,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2021; specialities: Digital Health, Primary Care, Patient Journey"
+   "notes": "Auto-found; founded 2021; specialities: Digital Health, Primary Care, Patient Journey",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Wellplay",
@@ -8862,7 +9704,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2022"
+   "notes": "Auto-found; founded 2022",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ISRAEL HEART SOCIETY",
@@ -8883,7 +9727,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Eyecuracy",
@@ -8904,7 +9750,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2022; specialities: AI, Eye tracking, digital health, AI in healthcare, healthcare"
+   "notes": "Auto-found; founded 2022; specialities: AI, Eye tracking, digital health, AI in healthcare, healthcare",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "مختبرات المدينة الطبية",
@@ -8925,7 +9773,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Sheba Negev",
@@ -8946,7 +9796,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "InnoWolfson- Research & Innovation Authority",
@@ -8967,7 +9819,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Keheala",
@@ -8988,7 +9842,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Levana.ai",
@@ -9009,7 +9865,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2022; specialities: digital health, femtech, health equity, artificial intelligence, ambient intelligence"
+   "notes": "Auto-found; founded 2022; specialities: digital health, femtech, health equity, artificial intelligence, ambient intelligence",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "The Samueli Integrative Cancer Pioneering Institute",
@@ -9030,7 +9888,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Israeli Medical Association",
@@ -9051,7 +9911,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Geha Innovation Center",
@@ -9072,7 +9934,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Anxiio",
@@ -9093,7 +9957,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "JHMedical",
@@ -9114,7 +9980,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "CatAI",
@@ -9135,7 +10003,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2021"
+   "notes": "Auto-found; founded 2021",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Betteryou",
@@ -9156,7 +10026,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; specialities: PTSD care, Digital mental health, Wearables, Voice AI, Psychophysiology"
+   "notes": "Auto-found; specialities: PTSD care, Digital mental health, Wearables, Voice AI, Psychophysiology",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Imagine Bio",
@@ -9177,7 +10049,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2014; specialities: Healthcare, Life Science, Pharmaceuticals, Open Innovation Strategy, Israel Launchpad"
+   "notes": "Auto-found; founded 2014; specialities: Healthcare, Life Science, Pharmaceuticals, Open Innovation Strategy, Israel Launchpad",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Manor Group",
@@ -9198,7 +10072,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "EMO2YOU",
@@ -9219,7 +10095,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "AMIT Care",
@@ -9240,7 +10118,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Rescue - Instant Help When You Need It",
@@ -9261,7 +10141,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "OmnySense",
@@ -9282,7 +10164,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MOR -  Medical Centers",
@@ -9303,7 +10187,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Atvisor",
@@ -9324,7 +10210,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "OPERATING TOGETHER",
@@ -9345,7 +10233,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Israeli National Academy of Science in Medicine",
@@ -9366,7 +10256,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "AVAMind",
@@ -9387,7 +10279,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2021; specialities: mental health, mental wellbeing, wellbeing, AI, chatbot"
+   "notes": "Auto-found; founded 2021; specialities: mental health, mental wellbeing, wellbeing, AI, chatbot",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Squadron 325 טייסת",
@@ -9408,7 +10302,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "SAHAR-Online Mental Support",
@@ -9429,7 +10325,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Monitor Innovative Telemedicine",
@@ -9450,7 +10348,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2003; specialities: monitoring"
+   "notes": "Auto-found; founded 2003; specialities: monitoring",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "JoyMee",
@@ -9471,7 +10371,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "CureFacts",
@@ -9492,7 +10394,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Istishari Arab Hospital",
@@ -9513,7 +10417,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ARHIMOTION",
@@ -9534,7 +10440,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2023; specialities: Meantal Health, Robotics, Longevity, Quality of Sleeping, Wellbeing"
+   "notes": "Auto-found; founded 2023; specialities: Meantal Health, Robotics, Longevity, Quality of Sleeping, Wellbeing",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Clinical Research Center of Tel Aviv",
@@ -9555,7 +10463,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Kalir Israel",
@@ -9576,7 +10486,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "HealthONE – Israel Center for Healthcare Innovation and Collaboration",
@@ -9597,7 +10509,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2026"
+   "notes": "Auto-found; founded 2026",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "IMFA - Integrative Medicine For All",
@@ -9618,7 +10532,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "LONGEVIX",
@@ -9639,7 +10555,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2025; specialities: Longevity Medicine, Preventive Health, Clinic in a Box, Healthspan Optimization, Advanced Diagnostics"
+   "notes": "Auto-found; founded 2025; specialities: Longevity Medicine, Preventive Health, Clinic in a Box, Healthspan Optimization, Advanced Diagnostics",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "BAYIT CHAM",
@@ -9660,7 +10578,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ShizimVS",
@@ -9681,7 +10601,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "QualiGene Ltd. - Proficiency Testing for Molecular Diagnostic Laboratories",
@@ -9702,7 +10624,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Shoenbrun Acadmic Nursing School (Ichilov)",
@@ -9723,7 +10647,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Voiceover Israel - הקול שבפנים",
@@ -9744,7 +10670,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MediSparks (acquired)",
@@ -9765,7 +10693,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2018; specialities: mHealth, Patient Centered Care, Patient Safety, Patient Engagement, Patient Awareness"
+   "notes": "Auto-found; founded 2018; specialities: mHealth, Patient Centered Care, Patient Safety, Patient Engagement, Patient Awareness",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Global Healthcare Direct",
@@ -9786,7 +10716,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "PreSee",
@@ -9807,7 +10739,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "PrevisionDX",
@@ -9828,7 +10762,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2025; specialities: Medical Image Analysis, Computer Vision, Artificial Intelligence, Machine Learning, Healthcare Technology"
+   "notes": "Auto-found; founded 2025; specialities: Medical Image Analysis, Computer Vision, Artificial Intelligence, Machine Learning, Healthcare Technology",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ManageMed",
@@ -9849,7 +10785,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Artisan Sonics",
@@ -9870,7 +10808,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "EMASMED",
@@ -9891,7 +10831,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "KetaMind Israel",
@@ -9912,7 +10854,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Aprinove",
@@ -9933,7 +10877,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Sensible Labs",
@@ -9954,7 +10900,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2021; specialities: game design, psychological skills"
+   "notes": "Auto-found; founded 2021; specialities: game design, psychological skills",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Medisafe medical tourism",
@@ -9975,7 +10923,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "CliniCult",
@@ -9996,7 +10946,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Dror LaNefesh Israel",
@@ -10017,7 +10969,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Plexidoc",
@@ -10038,7 +10992,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2017; specialities: EHR"
+   "notes": "Auto-found; founded 2017; specialities: EHR",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Help Plus (Help+)",
@@ -10059,7 +11015,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Liv",
@@ -10080,7 +11038,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Ezra Le'Marpeh by Rabbi Firer",
@@ -10101,7 +11061,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Goaceit",
@@ -10122,7 +11084,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2017; specialities: Peak Performance, Digital Health, EdTech, Managing Stress"
+   "notes": "Auto-found; founded 2017; specialities: Peak Performance, Digital Health, EdTech, Managing Stress",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Innovito MD",
@@ -10143,7 +11107,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Med2Cast",
@@ -10164,7 +11130,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "DoQme",
@@ -10185,7 +11153,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Bloomlist 🇮🇱",
@@ -10206,7 +11176,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; specialities: Mental Health, Therapy"
+   "notes": "Auto-found; specialities: Mental Health, Therapy",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Toch Creative",
@@ -10227,7 +11199,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; specialities: content, creative, patient education, patient engagement, AI"
+   "notes": "Auto-found; specialities: content, creative, patient education, patient engagement, AI",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Theranote",
@@ -10248,7 +11222,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ARIEL LABORATOIRE",
@@ -10269,7 +11245,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Yisheng9.com",
@@ -10290,7 +11268,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "inivee",
@@ -10311,7 +11291,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2024; specialities: HealthTech Innovation, Medical Device Development, Patient-Centered Healthcare Solutions, Medical Procedure Optimization, Healthcare Technology Solutions"
+   "notes": "Auto-found; founded 2024; specialities: HealthTech Innovation, Medical Device Development, Patient-Centered Healthcare Solutions, Medical Procedure Optimization, Healthcare Technology Solutions",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Healife Systems",
@@ -10332,7 +11314,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2019"
+   "notes": "Auto-found; founded 2019",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Cognitive Behavioral Therapy (LI) טיפול קוגניטיבי התנהגותי",
@@ -10353,7 +11337,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "DiaHeroes",
@@ -10374,7 +11360,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Innoccu",
@@ -10395,7 +11383,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "FlowPed Ltd",
@@ -10416,7 +11406,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2021; specialities: Remote Patient Monitoring, Treatment of moderately-severe incontinent sufferers, 24 hour self drying interactive nursing pad, Patient Digital Diary that defines severity of condition, AI enabled analysis of collected urine physical attributes leading to \"critical health warnings\" sent to primary clinicians"
+   "notes": "Auto-found; founded 2021; specialities: Remote Patient Monitoring, Treatment of moderately-severe incontinent sufferers, 24 hour self drying interactive nursing pad, Patient Digital Diary that defines severity of condition, AI enabled analysis of collected urine physical attributes leading to \"critical health warnings\" sent to primary clinicians",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "S.L Medical&Nursing",
@@ -10437,7 +11429,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "TherapyAlly",
@@ -10458,7 +11452,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "GADY Group",
@@ -10479,7 +11475,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Home care stack - Hacking COVID-19",
@@ -10500,7 +11498,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Friends of the Edith Wolfson Medical Center",
@@ -10521,7 +11521,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "YallaDoctors",
@@ -10542,7 +11544,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Goodha",
@@ -10563,7 +11567,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Mindomics",
@@ -10584,7 +11590,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Managemed-Future-Hospital",
@@ -10605,7 +11613,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "קונסיליום - מומחים בליווי רפואי - Consilium",
@@ -10626,7 +11636,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Bikurim",
@@ -10647,7 +11659,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Neurobica",
@@ -10668,7 +11682,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Carenet IL",
@@ -10689,7 +11705,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2024"
+   "notes": "Auto-found; founded 2024",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "VertiGoes",
@@ -10710,7 +11728,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "HOBar",
@@ -10731,7 +11751,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2015"
+   "notes": "Auto-found; founded 2015",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "TechCare Ventures",
@@ -10752,7 +11774,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "One on One - Your Home in the World of Therapy",
@@ -10773,7 +11797,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Loving Lions",
@@ -10794,7 +11820,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ThetaFlow",
@@ -10815,7 +11843,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Dr. Avi Ohayon",
@@ -10836,7 +11866,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Play & Reality",
@@ -10857,7 +11889,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Dorot Geriatric Centre",
@@ -10878,7 +11912,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Spokoino.me",
@@ -10899,7 +11935,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Vectorious Medical Technologies",
@@ -10920,7 +11958,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2011; specialities: Medical Devices, Wireless communication, Miniature Implants, Heart Failure, Remote Monitoring"
+   "notes": "Auto-found; founded 2011; specialities: Medical Devices, Wireless communication, Miniature Implants, Heart Failure, Remote Monitoring",
+   "open_roles": "1",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Q Core Medical Ltd.",
@@ -10941,7 +11981,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MST - Medical Surgery Technologies",
@@ -10962,7 +12004,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2005; specialities: minimally invasive surgery, robotic surgery, surgical, laparoscopic surgery, medical devices"
+   "notes": "Auto-found; founded 2005; specialities: minimally invasive surgery, robotic surgery, surgical, laparoscopic surgery, medical devices",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Vensica Medical",
@@ -10983,7 +12027,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "DALI Medical Devices",
@@ -11004,7 +12050,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Tzamal Medical Group",
@@ -11025,7 +12073,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Oxitone Medical",
@@ -11046,7 +12096,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2010; specialities: Pulse oximetry, Medical and wellness devices, Telehealth and Home care, Prolonged and continuous monitoring, Digital Health"
+   "notes": "Auto-found; founded 2010; specialities: Pulse oximetry, Medical and wellness devices, Telehealth and Home care, Prolonged and continuous monitoring, Digital Health",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Healium Medical",
@@ -11067,7 +12119,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Laminate Medical Technologies Ltd.",
@@ -11088,7 +12142,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2012; specialities: medical devices, dialysis, healthcare, vascular access, healthtech"
+   "notes": "Auto-found; founded 2012; specialities: medical devices, dialysis, healthcare, vascular access, healthtech",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Perflow Medical",
@@ -11109,7 +12165,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Estar Medical",
@@ -11130,7 +12188,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "EyeYon Medical",
@@ -11151,7 +12211,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Ornim Medical",
@@ -11172,7 +12234,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Stratasys Medical",
@@ -11193,7 +12257,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Sealantium Medical",
@@ -11214,7 +12280,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2011; specialities: Fibrin sealant patch, Medical Device, Minimally Invasive Surgery, Laparoscopic Surgery, Bio Polymers"
+   "notes": "Auto-found; founded 2011; specialities: Fibrin sealant patch, Medical Device, Minimally Invasive Surgery, Laparoscopic Surgery, Bio Polymers",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Restore Medical",
@@ -11235,7 +12303,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Sensible Medical Innovations Ltd.",
@@ -11256,7 +12326,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Synchrony Medical",
@@ -11277,7 +12349,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2020"
+   "notes": "Auto-found; founded 2020",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ClearCut Medical Ltd.",
@@ -11298,7 +12372,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Append Medical",
@@ -11319,7 +12395,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2017"
+   "notes": "Auto-found; founded 2017",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "IVT Medical Ltd.",
@@ -11340,7 +12418,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; specialities: Research development, Wound healing, Skin streching, Development of Medical equipment"
+   "notes": "Auto-found; specialities: Research development, Wound healing, Skin streching, Development of Medical equipment",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "VVT Medical",
@@ -11361,7 +12441,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Exero Medical",
@@ -11382,7 +12464,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ART MEDICAL Ltd.",
@@ -11403,7 +12487,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "2",
+   "hiring": "No fitting role open"
   },
   {
    "name": "EndoGI Medical",
@@ -11424,7 +12510,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2017; specialities: Maintain guidewire access, after depolying a plastic stent ,without manipulation, Advanced Biliary pre-mounted plastic stent system"
+   "notes": "Auto-found; founded 2017; specialities: Maintain guidewire access, after depolying a plastic stent ,without manipulation, Advanced Biliary pre-mounted plastic stent system",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "CAPS Medical",
@@ -11445,7 +12533,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Sela Medical Ltd.",
@@ -11466,7 +12556,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "EARWAYS Medical Ltd.",
@@ -11487,7 +12579,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Valve Medical",
@@ -11508,7 +12602,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Flight Medical Innovations Ltd.",
@@ -11529,7 +12625,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 1996"
+   "notes": "Auto-found; founded 1996",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "GTI Medical Ltd",
@@ -11550,7 +12648,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "SMART Medical Systems LTD.",
@@ -11571,7 +12671,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2005; specialities: Balloon Colonoscopy, Double Balloon Enteroscopy, Increase Detection Rate, GI Endoscope, Increased diagnostic yield in colonoscopy"
+   "notes": "Auto-found; founded 2005; specialities: Balloon Colonoscopy, Double Balloon Enteroscopy, Increase Detection Rate, GI Endoscope, Increased diagnostic yield in colonoscopy",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Aerotel Medical Systems",
@@ -11592,7 +12694,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "NINA Medical",
@@ -11613,7 +12717,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "NI Medical",
@@ -11634,7 +12740,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; specialities: Non-invasive cardiac diagnostics"
+   "notes": "Auto-found; specialities: Non-invasive cardiac diagnostics",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Sinusafe Medical",
@@ -11655,7 +12763,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Gad Medical",
@@ -11676,7 +12786,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2012"
+   "notes": "Auto-found; founded 2012",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "PhotoPill Medical",
@@ -11697,7 +12809,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Neopharm Medical Supplies",
@@ -11718,7 +12832,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Snipe Medical",
@@ -11739,7 +12855,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2021"
+   "notes": "Auto-found; founded 2021",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Eternium Medical",
@@ -11760,7 +12878,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "R-Cure Medical Ltd.",
@@ -11781,7 +12901,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "1",
+   "hiring": "No fitting role open"
   },
   {
    "name": "IDEA Bio-Medical",
@@ -11802,7 +12924,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MICA AI Medical",
@@ -11823,7 +12947,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2018"
+   "notes": "Auto-found; founded 2018",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Gil Medical Group Ltd.",
@@ -11844,7 +12970,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Pylon Medical",
@@ -11865,7 +12993,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Paieon Medical",
@@ -11886,7 +13016,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2000; specialities: Interventional cardiologist imaging&navigation products"
+   "notes": "Auto-found; founded 2000; specialities: Interventional cardiologist imaging&navigation products",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Eximo Medical",
@@ -11907,7 +13039,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Matskin Medical Devices LTD",
@@ -11928,7 +13062,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "E-Motion Medical Ltd",
@@ -11949,7 +13085,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2011; specialities: Medical Technology, ICU, Medical Devices, GI, Stroke"
+   "notes": "Auto-found; founded 2011; specialities: Medical Technology, ICU, Medical Devices, GI, Stroke",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Reborn Medical",
@@ -11970,7 +13108,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Focal Medical Technology LTD.",
@@ -11991,7 +13131,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2022"
+   "notes": "Auto-found; founded 2022",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Biop Medical Ltd.",
@@ -12012,7 +13154,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2012; specialities: Cervical Cancer, Cancer Screening, Epithelium Cancer Screening"
+   "notes": "Auto-found; founded 2012; specialities: Cervical Cancer, Cancer Screening, Epithelium Cancer Screening",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ALTHEA MEDICAL LTD",
@@ -12033,7 +13177,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2020; specialities: Pulmonary Embolism, Thrombectomy, R&D"
+   "notes": "Auto-found; founded 2020; specialities: Pulmonary Embolism, Thrombectomy, R&D",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ClearMargin Medical LTD",
@@ -12054,7 +13200,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "RMD - Rose Medical Device",
@@ -12075,7 +13223,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2017; specialities: medical device, technology, AI, datta, pre"
+   "notes": "Auto-found; founded 2017; specialities: medical device, technology, AI, datta, pre",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Discover Medical Devices Ltd.",
@@ -12096,7 +13246,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2008; specialities: OSA, sleep apnea, NIV, cpap mask, oral mask"
+   "notes": "Auto-found; founded 2008; specialities: OSA, sleep apnea, NIV, cpap mask, oral mask",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "BeWeld Medical",
@@ -12117,7 +13269,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "in2 By Virility Medical",
@@ -12138,7 +13292,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "TINGO MEDICAL LTD",
@@ -12159,7 +13315,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Actics Medical",
@@ -12180,7 +13338,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MDR&D 2021- Medical Device R&D Summit",
@@ -12201,7 +13361,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2018; specialities: medical devices, startup nation, research&development, innovation, entrepreneurship"
+   "notes": "Auto-found; founded 2018; specialities: medical devices, startup nation, research&development, innovation, entrepreneurship",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "TRILIO - Medical",
@@ -12222,7 +13384,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Kudu Medical Technologies",
@@ -12243,7 +13407,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2024"
+   "notes": "Auto-found; founded 2024",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Voyager Medical Research",
@@ -12264,7 +13430,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Lensy Medical",
@@ -12285,7 +13453,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "AnaCure Medical",
@@ -12306,7 +13476,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 202"
+   "notes": "Auto-found; founded 202",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Galaxy Medical Tecnologies Ltd",
@@ -12327,7 +13499,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Chemitec - Advanced Medical Solutions",
@@ -12348,7 +13522,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 1988; specialities: Rehabilitation & Mobility, Orthopedics, Patient Care, Wound Care, Operating Theater"
+   "notes": "Auto-found; founded 1988; specialities: Rehabilitation & Mobility, Orthopedics, Patient Care, Wound Care, Operating Theater",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Insuline Medical",
@@ -12369,7 +13545,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "AL-RAD Medical",
@@ -12390,7 +13568,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Triticum Medical",
@@ -12411,7 +13591,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2012"
+   "notes": "Auto-found; founded 2012",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Avnet Medical Equipment Ltd.",
@@ -12432,7 +13614,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "SetBone Medical",
@@ -12453,7 +13637,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "BSP Medical",
@@ -12474,7 +13660,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2000; specialities: ECG, High Frequency ECG, Coronary artery disease, Diagnosis"
+   "notes": "Auto-found; founded 2000; specialities: ECG, High Frequency ECG, Coronary artery disease, Diagnosis",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Dimedico Medical Technologies Ltd.",
@@ -12495,7 +13683,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2015; specialities: B2C, Full Solution Company, Consulting, Media production, Direct marketing"
+   "notes": "Auto-found; founded 2015; specialities: B2C, Full Solution Company, Consulting, Media production, Direct marketing",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "HM Medical Solution",
@@ -12516,7 +13706,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Maksons Medical",
@@ -12537,7 +13729,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2025; specialities: Medical Device Distribution, Women’s Health, Surgical Technologies, Hospital Market Access, Capital Equipment Implementation"
+   "notes": "Auto-found; founded 2025; specialities: Medical Device Distribution, Women’s Health, Surgical Technologies, Hospital Market Access, Capital Equipment Implementation",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Yehonatan Medical",
@@ -12558,7 +13752,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Dimoveo Medical",
@@ -12579,7 +13775,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Beaty - By Medical Feedback Technologies Ltd",
@@ -12600,7 +13798,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2017"
+   "notes": "Auto-found; founded 2017",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Renalyte Medical",
@@ -12621,7 +13821,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "CORSENS Medical",
@@ -12642,7 +13844,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Pythagoras Medical Ltd.",
@@ -12663,7 +13867,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2014"
+   "notes": "Auto-found; founded 2014",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Under Pressure Medical ltd.",
@@ -12684,7 +13890,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Peak Medical Ltd",
@@ -12705,7 +13913,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "HumanTouch Surgical",
@@ -12726,7 +13936,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "LapSpace Medical",
@@ -12747,7 +13959,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Nanox Vision",
@@ -12768,7 +13982,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; specialities: Nanotechnology, X-ray Imaging, medical imaging"
+   "notes": "Auto-found; specialities: Nanotechnology, X-ray Imaging, medical imaging",
+   "open_roles": "4",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Pi-Cardia",
@@ -12789,7 +14005,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "3",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Momentis Surgical™",
@@ -12810,7 +14028,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2013; specialities: Robotic Surgery, Medical Device"
+   "notes": "Auto-found; founded 2013; specialities: Robotic Surgery, Medical Device",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Neurolief",
@@ -12831,7 +14051,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "CorNeat Vision",
@@ -12852,7 +14074,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2015; specialities: Ophthalmology, Medical Devices, Keratoprosthesis"
+   "notes": "Auto-found; founded 2015; specialities: Ophthalmology, Medical Devices, Keratoprosthesis",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Noraly Medical",
@@ -12873,7 +14097,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Physio-Logic Ltd.",
@@ -12894,7 +14120,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "EyeControl",
@@ -12915,7 +14143,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2016; specialities: algorithms, eye tracking, medical device, assistive communication, eyecontrol"
+   "notes": "Auto-found; founded 2016; specialities: algorithms, eye tracking, medical device, assistive communication, eyecontrol",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Inovytec",
@@ -12936,7 +14166,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2011; specialities: Medical Devices, Emergency Medicine Solutions, Telemedicine, Airway Management Devices, Ultra-Portable Ventilators"
+   "notes": "Auto-found; founded 2011; specialities: Medical Devices, Emergency Medicine Solutions, Telemedicine, Airway Management Devices, Ultra-Portable Ventilators",
+   "open_roles": "1",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Anatomy Medical Technologies",
@@ -12957,7 +14189,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ProIV Medical",
@@ -12978,7 +14212,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Laserlux Medical ltd",
@@ -12999,7 +14235,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Longan Medical Ltd.",
@@ -13020,7 +14258,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Synergy3DMed",
@@ -13041,7 +14281,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Quintra Medical",
@@ -13062,7 +14304,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2026"
+   "notes": "Auto-found; founded 2026",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Bioxtreme Rehabilitation Robotics",
@@ -13083,7 +14327,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2010; specialities: Neurorehabilitation, robotics, Error Enhancement technology, Motor learning , Stroke rehabilitation"
+   "notes": "Auto-found; founded 2010; specialities: Neurorehabilitation, robotics, Error Enhancement technology, Motor learning , Stroke rehabilitation",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Shell-Case Ltd",
@@ -13104,7 +14350,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MEDX Xelerator LP",
@@ -13125,7 +14373,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found; founded 2017; specialities: Minimally Invasive, Medical Robotics, NOTES, Medical Implants, Preventative Medicine"
+   "notes": "Auto-found; founded 2017; specialities: Minimally Invasive, Medical Robotics, NOTES, Medical Implants, Preventative Medicine",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Radiaction Ltd.",
@@ -13146,7 +14396,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Magna Mater Medical",
@@ -13167,7 +14419,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Inspira Technologies",
@@ -13188,7 +14442,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MENIMED Medical",
@@ -13209,7 +14465,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Meir-Roz Medical",
@@ -13230,7 +14488,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Sarel Medical Equipment and Medicine Services",
@@ -13251,7 +14511,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "AH2I Medical Group",
@@ -13272,7 +14534,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Techsomed",
@@ -13293,7 +14557,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MobileODT",
@@ -13314,7 +14580,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "R.S NESS Group - Solutions For Life Science Companies",
@@ -13335,7 +14603,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "VeinWay Ltd.",
@@ -13356,7 +14626,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Israel",
@@ -13377,7 +14649,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "B. Medical Logistics B.M.L",
@@ -13398,7 +14672,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "VITALERTER",
@@ -13419,7 +14695,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Pollogen",
@@ -13440,7 +14718,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Bendit Technologies",
@@ -13461,7 +14741,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "PathKeeper",
@@ -13482,7 +14764,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "New Phase",
@@ -13503,7 +14787,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "INNOVENTRIC",
@@ -13524,7 +14810,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "CartiHeal",
@@ -13545,7 +14833,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MedHub-AI",
@@ -13566,7 +14856,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "EZbra",
@@ -13587,7 +14879,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "RevitalVision",
@@ -13608,7 +14902,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ICI Meeting December 6-8, 2026",
@@ -13629,7 +14925,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "AMI Technologies",
@@ -13650,7 +14948,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "CardioVia",
@@ -13671,7 +14971,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "CRIL Tech",
@@ -13692,7 +14994,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "P.Square Medical Ltd.",
@@ -13713,7 +15017,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "BDR Group",
@@ -13734,7 +15040,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Picodya",
@@ -13755,7 +15063,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Gamida Ltd.",
@@ -13776,7 +15086,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Trupharm Ltd.",
@@ -13797,7 +15109,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Orimed GTD",
@@ -13818,7 +15132,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Exalenz Bioscience Ltd.",
@@ -13839,7 +15155,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Luminera LTD",
@@ -13860,7 +15178,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Shizim Group",
@@ -13881,7 +15201,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "NeuroAudit",
@@ -13902,7 +15224,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "OrSense",
@@ -13923,7 +15247,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Sanoculis Ltd.",
@@ -13944,7 +15270,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Nanopass Technologies Ltd.",
@@ -13965,7 +15293,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Curespec",
@@ -13986,7 +15316,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Dr. David Yakobi- Cardiac Surgeon / Medical Consultant",
@@ -14007,7 +15339,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ATLASense Biomed",
@@ -14028,7 +15362,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Levant",
@@ -14049,7 +15385,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "CASTOMADE",
@@ -14070,7 +15408,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "S.T International Ophthalmic Lenses",
@@ -14091,7 +15431,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "LuminX",
@@ -14112,7 +15454,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Medisim Ltd.",
@@ -14133,7 +15477,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Tonson-Labs",
@@ -14154,7 +15500,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Hospitech Respiration Ltd.",
@@ -14175,7 +15523,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Medassist Private Medical Services",
@@ -14196,7 +15546,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "HealthWatch Technologies",
@@ -14217,7 +15569,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Core Scientific Creations Ltd.",
@@ -14238,7 +15592,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Amos Gazit Ltd.",
@@ -14259,7 +15615,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Body Space Medical",
@@ -14280,7 +15638,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "SignaLife",
@@ -14301,7 +15661,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "SILBERMANN",
@@ -14322,7 +15684,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "CTS Dental Israel",
@@ -14343,7 +15707,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "M.R.C Ltd-Laboratory Equipment",
@@ -14364,7 +15730,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "1",
+   "hiring": "No fitting role open"
   },
   {
    "name": "TavTech, Ltd",
@@ -14385,7 +15753,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Mediplast Sterilization Services by Novolog",
@@ -14406,7 +15776,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Equanimity AI",
@@ -14427,7 +15799,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Cellenis",
@@ -14448,7 +15822,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "NeoraVision",
@@ -14469,7 +15845,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Symbiosis",
@@ -14490,7 +15868,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "BesTech Ltd.",
@@ -14511,7 +15891,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Al Shaker Scientific u0026 Medical Supplies Co",
@@ -14532,7 +15914,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Amitai",
@@ -14553,7 +15937,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "NLT SPINE",
@@ -14574,7 +15960,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Inspir Labs",
@@ -14595,7 +15983,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "PhenoTA",
@@ -14616,7 +16006,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "EndoWays",
@@ -14637,7 +16029,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Headovations",
@@ -14658,7 +16052,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "eBeam4Therapy",
@@ -14679,7 +16075,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "Active Lasers",
@@ -14700,7 +16098,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "CoreBone",
@@ -14721,7 +16121,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "AdOM Advanced Optical Technologies Ltd.",
@@ -14742,7 +16144,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "EndoPulse Ltd.",
@@ -14763,7 +16167,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "I.C.S Integrity Consulting Services",
@@ -14784,7 +16190,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "LensFree",
@@ -14805,7 +16213,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "LINE-A Technologies",
@@ -14826,7 +16236,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "VVT Med Ltd.",
@@ -14847,7 +16259,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Step of Mind ltd",
@@ -14868,7 +16282,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Bio ReFine Ltd.",
@@ -14889,7 +16305,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Magnetics Ltd.",
@@ -14910,7 +16328,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "TinnitX",
@@ -14931,7 +16351,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Cassit",
@@ -14952,7 +16374,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "JewelSplint",
@@ -14973,7 +16397,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "3Dsil",
@@ -14994,7 +16420,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ARGAMON-MED",
@@ -15015,7 +16443,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "H.R.Z. Software Services LTD",
@@ -15036,7 +16466,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Orcamed",
@@ -15057,7 +16489,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "LDP Consulting",
@@ -15078,7 +16512,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "emsight ltd",
@@ -15099,7 +16535,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Nephronyx",
@@ -15120,7 +16558,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "oggii.",
@@ -15141,7 +16581,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "SinoMedIs Ltd",
@@ -15162,7 +16604,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Medi-Rom",
@@ -15183,7 +16627,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Rafimed Ltd.",
@@ -15204,7 +16650,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "UNFO Med Ltd.",
@@ -15225,7 +16673,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "NOHAYO Ltd",
@@ -15246,7 +16696,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "SYBIONIX",
@@ -15267,7 +16719,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Mediseb Ltd.",
@@ -15288,7 +16742,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Blueyes",
@@ -15309,7 +16765,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Yakar Engineering",
@@ -15330,7 +16788,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Neurokeeper",
@@ -15351,7 +16811,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MTRE Advanced Technologies Ltd.",
@@ -15372,7 +16834,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "S.L.P. ltd.",
@@ -15393,7 +16857,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Alviv Laser Solutions",
@@ -15414,7 +16880,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Prime Medics LTD Israel",
@@ -15435,7 +16903,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "qualityworks.",
@@ -15456,7 +16926,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "eve medics",
@@ -15477,7 +16949,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "T. Golan Technologies Ltd.",
@@ -15498,7 +16972,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Accurate Studio",
@@ -15519,7 +16995,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ASAP View",
@@ -15540,7 +17018,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "TREMCO Rubber & Plastic Products",
@@ -15561,7 +17041,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "QABOOST",
@@ -15582,7 +17064,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "KeyMedic",
@@ -15603,7 +17087,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Aerotel Ltd",
@@ -15624,7 +17110,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Fotona Israel",
@@ -15645,7 +17133,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ACS med - Advanced Customized Solutions",
@@ -15666,7 +17156,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "I.M.S DISTRIBUTORS",
@@ -15687,7 +17179,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "RegulogPlus (Medical Device)",
@@ -15708,7 +17202,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Gamidor Diagnostics",
@@ -15729,7 +17225,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "POCARED Diagnostics Ltd.",
@@ -15750,7 +17248,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ENCO Scientific Services and Diagnostics",
@@ -15771,7 +17271,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "SANA Diagnostics LTD",
@@ -15792,7 +17294,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Hemo AI",
@@ -15813,7 +17317,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": ""
   },
   {
    "name": "Stabilix AI",
@@ -15834,7 +17340,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Morpheus.AI",
@@ -15855,7 +17363,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "2Care - 24\\7 AI supervision for your elderly & caregivers",
@@ -15876,7 +17386,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Serenus.AI",
@@ -15897,7 +17409,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Maverick Medical AI",
@@ -15918,7 +17432,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Bookit.ai",
@@ -15939,7 +17455,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Haya AI",
@@ -15960,7 +17478,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "SHL Telemedicine",
@@ -15981,7 +17501,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Elfi-Tech",
@@ -16002,7 +17524,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Vaica",
@@ -16023,7 +17547,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Commwell Research & Development",
@@ -16044,7 +17570,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Da-Ta Biotech Ltd",
@@ -16065,7 +17593,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ImPact Biotech",
@@ -16086,7 +17616,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "DenovAI Biotech",
@@ -16107,7 +17639,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "BioLink - TAU Biotech Club",
@@ -16128,7 +17662,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Restart Biotech Ltd",
@@ -16149,7 +17685,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ADRES Int'l Biotech Consultation & Execution",
@@ -16170,7 +17708,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Oligo Biotech Ltd.",
@@ -16191,7 +17731,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Weizmann Biotech Club",
@@ -16212,7 +17754,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "HBI BIOTECH SCIENCES",
@@ -16233,7 +17777,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Teva Pharmaceuticals",
@@ -16254,7 +17800,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "18",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Tzamal Bio Pharma",
@@ -16275,7 +17823,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Reinvent Pharma",
@@ -16296,7 +17846,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MSICS Pharma",
@@ -16317,7 +17869,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "InnoCan Pharma",
@@ -16338,7 +17892,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Ravona Pharma",
@@ -16359,7 +17915,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Dr. Samuelov Better Pharma",
@@ -16380,7 +17938,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Nasus Pharma",
@@ -16401,7 +17961,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Kamari Pharma",
@@ -16422,7 +17984,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Levation Pharma, Ltd.",
@@ -16443,7 +18007,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Pharma Israel",
@@ -16464,7 +18030,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Pharma Tamar",
@@ -16485,7 +18053,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "3R Pharma LTD",
@@ -16506,7 +18076,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Medison Pharma",
@@ -16527,7 +18099,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "10",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Mapi Pharma",
@@ -16548,7 +18122,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "PHARMA C",
@@ -16569,7 +18145,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "TRIAL•IN Pharma Ltd",
@@ -16590,7 +18168,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Mybiotics Pharma LTD",
@@ -16611,7 +18191,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "OWC Pharma",
@@ -16632,7 +18214,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Pharma Clinical S.A.G (2003) Ltd.",
@@ -16653,7 +18237,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Peritech Pharma",
@@ -16674,7 +18260,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Calathea Pharma",
@@ -16695,7 +18283,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Trigone Pharma",
@@ -16716,7 +18306,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "CTG Pharma",
@@ -16737,7 +18329,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Bionic Pharma",
@@ -16758,7 +18352,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Biobis Pharma",
@@ -16779,7 +18375,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Cornes Pharma",
@@ -16800,7 +18398,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Wize Pharma",
@@ -16821,7 +18421,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "BAIBYS™ Fertility",
@@ -16842,7 +18444,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "FertilAI",
@@ -16863,7 +18467,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Zotal",
@@ -16884,7 +18490,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ORM Fertility Israel | פונדקאות בארה",
@@ -16905,7 +18513,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "AIVF",
@@ -16926,7 +18536,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Cocoa Cure Center, Israel",
@@ -16947,7 +18559,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MFC Male Fertility Center",
@@ -16968,7 +18582,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Alternative Pain Clinic in Memory of Dr. Rosa Kotlyar",
@@ -16989,7 +18605,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Axiovale Life Sciences",
@@ -17010,7 +18628,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "FertileSAFE Ltd",
@@ -17031,7 +18651,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Eilei-Thyia",
@@ -17052,7 +18674,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MFC Global",
@@ -17073,7 +18697,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Lotus Femtech AI",
@@ -17094,7 +18720,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Olympus BioProtect",
@@ -17115,7 +18743,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "4",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Compugen",
@@ -17136,7 +18766,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "1",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Isotopia Molecular Imaging ltd",
@@ -17157,7 +18789,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Novartis Israel",
@@ -17178,7 +18812,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Sight",
@@ -17199,7 +18835,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Neopharm Group",
@@ -17220,7 +18858,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "4",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Neopharm Israel",
@@ -17241,7 +18881,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Pangea Biomed",
@@ -17262,7 +18904,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "1E Therapeutics",
@@ -17283,7 +18927,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Schneider Children's Medical Center of Israel",
@@ -17304,7 +18950,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "NeoTX Therapeutics LTD",
@@ -17325,7 +18973,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "KinBio",
@@ -17346,7 +18996,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "TargetGene Biotechnologies LTD",
@@ -17367,7 +19019,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Nexentis Technologies",
@@ -17388,7 +19042,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Biopharma Investment and Management",
@@ -17409,7 +19065,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "RGL Research",
@@ -17430,7 +19088,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Vidac Pharma",
@@ -17451,7 +19111,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "NanoGhost",
@@ -17472,7 +19134,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "1",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Metabomed Ltd.",
@@ -17493,7 +19157,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Vaxil Bio Ltd.",
@@ -17514,7 +19180,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Infiniplex",
@@ -17535,7 +19203,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ViruCure Therapeutics",
@@ -17556,7 +19226,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "DeepOncology AI",
@@ -17577,7 +19249,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Nanorobotics",
@@ -17598,7 +19272,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Sheba International Division",
@@ -17619,7 +19295,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Cancer Hope",
@@ -17640,7 +19318,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Urology Department, Sheba Medical Center",
@@ -17661,7 +19341,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Medinex",
@@ -17682,7 +19364,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "AIEMD.ai",
@@ -17703,7 +19387,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "NetwoRx Bio",
@@ -17724,7 +19410,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Hiveomics",
@@ -17745,7 +19433,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "medisracenter medical tourism",
@@ -17766,7 +19456,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ThinkingBio",
@@ -17787,7 +19479,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Metabomed",
@@ -17808,7 +19502,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Smartomica Clinic",
@@ -17829,7 +19525,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Medilis Systems ltd.",
@@ -17850,7 +19548,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MetaBrain-BioSystesms",
@@ -17871,7 +19571,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Future MD Solutions",
@@ -17892,7 +19594,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "eSelf AI (acquired by Kaltura)",
@@ -17913,7 +19617,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "NeuroKaire",
@@ -17934,7 +19640,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Mind Guard",
@@ -17955,7 +19663,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Dive Health",
@@ -17976,7 +19686,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MoodKnight by 4Girls, Ltd.",
@@ -17997,7 +19709,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "SmartClinic קליניקה חכמה",
@@ -18018,7 +19732,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Day21",
@@ -18039,7 +19755,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "The Red Swan - Universal natural medicine",
@@ -18060,7 +19778,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "בואו Come Together",
@@ -18081,7 +19801,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Vision Elements",
@@ -18102,7 +19824,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Algotec",
@@ -18123,7 +19847,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "QART Medical",
@@ -18144,7 +19870,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "RTC-Vision Ltd.",
@@ -18165,7 +19893,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Virusight Diagnostic",
@@ -18186,7 +19916,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Spectralics",
@@ -18207,7 +19939,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Knell Family Institute for Artificial Intelligence",
@@ -18228,7 +19962,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Sagol Brain Institute",
@@ -18249,7 +19985,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Getter Bio Med",
@@ -18270,7 +20008,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Deep Vision Systems",
@@ -18291,7 +20031,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Ardon Medical Equipment Ltd",
@@ -18312,7 +20054,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "RF With Care",
@@ -18333,7 +20077,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "SAMPL Lab",
@@ -18354,7 +20100,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Zebrafish community IDEA Bio-Medical",
@@ -18375,7 +20123,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Niev Pacific Connections",
@@ -18396,7 +20146,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "PacsSee Imaging Platforms Ltd.",
@@ -18417,7 +20169,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MedSof-Imaging",
@@ -18438,7 +20192,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "BOARDTECH-LTD",
@@ -18459,7 +20215,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Medgate Global",
@@ -18480,7 +20238,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Offner Technologies",
@@ -18501,7 +20261,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Dentstorm Ltd.",
@@ -18522,7 +20284,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "3D Surgical Center",
@@ -18543,7 +20307,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "OCON Therapeutics",
@@ -18564,7 +20330,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MediWound",
@@ -18585,7 +20353,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "3",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Valtech Cardio",
@@ -18606,7 +20376,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Phantom GI",
@@ -18627,7 +20399,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "WoundClot",
@@ -18648,7 +20422,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "XPlan",
@@ -18669,7 +20445,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "PolyPid Ltd.",
@@ -18690,7 +20468,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Med-Pro Co'​",
@@ -18711,7 +20491,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Vvital Biomed Ltd.",
@@ -18732,7 +20514,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Implay Technologies Ltd - Dental Implants and Accessories Manufacturer",
@@ -18753,7 +20537,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "ClickDent",
@@ -18774,7 +20560,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Dr Zubery - dental clinic",
@@ -18795,7 +20583,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Magnolia Aesthetics",
@@ -18816,7 +20606,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Melav",
@@ -18837,7 +20629,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Dr. Eidelman's Tel Aviv Dental Clinic",
@@ -18858,7 +20652,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MediSale",
@@ -18879,7 +20675,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "Mediclase",
@@ -18900,7 +20698,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   },
   {
    "name": "MediGlow IL",
@@ -18921,7 +20721,9 @@ window.RADAR_DATA = {
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
-   "notes": "Auto-found, not yet reviewed"
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "0",
+   "hiring": "No fitting role open"
   }
  ],
  "headhunters": [
@@ -20548,6 +22350,21 @@ window.RADAR_DATA = {
  ],
  "radar": [
   {
+   "id": "fbd433ace8ad3881",
+   "kind": "job",
+   "source": "LinkedIn",
+   "title": "Team8 - Cybersecurity Business Development Manager",
+   "company": "Team8",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "date": "2026-08-05",
+   "url": "https://il.linkedin.com/jobs/view/team8-cybersecurity-business-development-manager-at-team8-4459753049",
+   "industry": "Health / medtech (company on her map)",
+   "detail": true,
+   "found": "2026-10-31",
+   "score": 90,
+   "why": "target role: business development; health: health, medtech; near home: Tel Aviv; sector ok; company on her map"
+  },
+  {
    "id": "ad91ed9ffb887305",
    "kind": "job",
    "source": "LinkedIn",
@@ -20767,5 +22584,6954 @@ window.RADAR_DATA = {
    "why": "health: medtech; on her map: Biobeat"
   }
  ],
- "hiring": {}
+ "hiring": {
+  "c:QuantHealth": {
+   "checked": [
+    "LinkedIn",
+    "Greenhouse"
+   ],
+   "open_total": 4,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:FIZE Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Fairtility": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Eleos Health": {
+   "checked": [
+    "Workable"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Theranica": {
+   "checked": [
+    "Workable"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:PulseNmore": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 2,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:X-trodes": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 1,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:IMMA Health": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Digital Health Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MakeSense Digital Health": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:digital health connection": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:RISE: Scaling Healthtech at Assuta": {
+   "checked": [
+    "LinkedIn",
+    "Workable"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Pulse - Healthtech | Innovation | Entrepreneurship": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Israeli Society for HealthTech": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Rami Shachar I MedTech": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Pulsar Medtech": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 1,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MedTech Go2Market Workshop": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MedTech Innovation Hub": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Meuhedet Health Services - מאוחדת": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 4,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:HIU - Health Initiatives Unit": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Novolog - Delivering Health": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:8400 The Health Network": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Ummanu Health": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:PhysioFlow Health": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Clalit Health Services": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 6,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Mental Health Innovations IL": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Geha Mental Health Center": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Get Help Israel - The Israel Association of Mental Health Professionals": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:OffRa Health": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:המכון הלאומי לחקר שרותי בריאות ומדיניות בריאות Israel National Institute for Health Policy Research": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Miberesheet: Health Promotion and Smoking Cessation": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Daru Health": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Abarbanel Mental Health Center": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Mentalics - Experts in Mental Health": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Sheba Medical Center, Tel Hashomer": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Clalit Innovation": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 1,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:GistMD": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Nanox AI": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Dover Medical & Scientific Equipment Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 3,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Cognishine": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Sweetch": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Aliyah Angels Health Care Management": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Beilinson - Rabin Medical Center": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Femi": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:iMDsoft": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Suit Case - Consultation and Direction for Mental Health": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:HT BioImaging (HTVet)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Clalit Biomedical Engineering": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Meir Medical Center": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MedINT": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Kemtai": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Essence SmartCare": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Mental Health Center Ness Ziona": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Pery": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Herzliya Medical Center - הרצליה מדיקל סנטר": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 2,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:The Institute of Innovation & Medicine of the Future": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:8200Bio": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Medial EarlySign": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Clalit Nursing Division": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Mentaily": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Iluria": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:DTI Digital Technologies and Innovation Division": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:OutSense": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:SimHawk": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Shemesh Wellness": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Hedonia": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:שרן רפואה עד הבית - Sharan medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:IMIL - Israel Med Innovation Lab": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Embie Clinic": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Ichilov Well": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Self Help Doctor": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Cordio Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:CannX": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Free Feeling": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:SpearHealth": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:GGTUDE": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ADI Israel -  Rehab Innovation": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Owlytics Healthcare": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:IntraPosition": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Sheba Longevity Center": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Relaxelf- The Emotional Regulation Platform": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Mor Research Applications": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:HaBait Shel Bar - Israel's Women's Cancer Association (RA)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Telesofia Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Leumit Start": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:K2Ai": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Amygdala": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Head Habitat": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Wotch": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Wellplay": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ISRAEL HEART SOCIETY": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Eyecuracy": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:مختبرات المدينة الطبية": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Sheba Negev": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:InnoWolfson- Research & Innovation Authority": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Keheala": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Levana.ai": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:The Samueli Integrative Cancer Pioneering Institute": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Israeli Medical Association": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Geha Innovation Center": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Anxiio": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:JHMedical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:CatAI": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Betteryou": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Imagine Bio": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Manor Group": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:EMO2YOU": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:AMIT Care": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Rescue - Instant Help When You Need It": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:OmnySense": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MOR -  Medical Centers": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Atvisor": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:OPERATING TOGETHER": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Israeli National Academy of Science in Medicine": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:AVAMind": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Squadron 325 טייסת": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:SAHAR-Online Mental Support": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Monitor Innovative Telemedicine": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:JoyMee": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:CureFacts": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Istishari Arab Hospital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ARHIMOTION": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Clinical Research Center of Tel Aviv": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Kalir Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:HealthONE – Israel Center for Healthcare Innovation and Collaboration": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:IMFA - Integrative Medicine For All": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:LONGEVIX": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:BAYIT CHAM": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ShizimVS": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:QualiGene Ltd. - Proficiency Testing for Molecular Diagnostic Laboratories": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Shoenbrun Acadmic Nursing School (Ichilov)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Voiceover Israel - הקול שבפנים": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MediSparks (acquired)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Global Healthcare Direct": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:PreSee": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:PrevisionDX": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ManageMed": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Artisan Sonics": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:EMASMED": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:KetaMind Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Aprinove": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Sensible Labs": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Medisafe medical tourism": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:CliniCult": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Dror LaNefesh Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Plexidoc": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Help Plus (Help+)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Liv": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Ezra Le'Marpeh by Rabbi Firer": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Goaceit": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Innovito MD": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Med2Cast": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:DoQme": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Bloomlist 🇮🇱": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Toch Creative": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Theranote": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ARIEL LABORATOIRE": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Yisheng9.com": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:inivee": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Healife Systems": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Cognitive Behavioral Therapy (LI) טיפול קוגניטיבי התנהגותי": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:DiaHeroes": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Innoccu": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:FlowPed Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:S.L Medical&Nursing": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:TherapyAlly": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:GADY Group": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Home care stack - Hacking COVID-19": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Friends of the Edith Wolfson Medical Center": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:YallaDoctors": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Goodha": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Mindomics": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Managemed-Future-Hospital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:קונסיליום - מומחים בליווי רפואי - Consilium": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Bikurim": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Neurobica": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Carenet IL": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:VertiGoes": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:HOBar": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:TechCare Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:One on One - Your Home in the World of Therapy": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Loving Lions": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ThetaFlow": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Dr. Avi Ohayon": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Play & Reality": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Dorot Geriatric Centre": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Spokoino.me": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Vectorious Medical Technologies": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 1,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Q Core Medical Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MST - Medical Surgery Technologies": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Vensica Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:DALI Medical Devices": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Tzamal Medical Group": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Oxitone Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Healium Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Laminate Medical Technologies Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Perflow Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Estar Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:EyeYon Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Ornim Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Stratasys Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Sealantium Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Restore Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Sensible Medical Innovations Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Synchrony Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ClearCut Medical Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Append Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:IVT Medical Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:VVT Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Exero Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ART MEDICAL Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 2,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:EndoGI Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:CAPS Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Sela Medical Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:EARWAYS Medical Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Valve Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Flight Medical Innovations Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:GTI Medical Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:SMART Medical Systems LTD.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Aerotel Medical Systems": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:NINA Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:NI Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Sinusafe Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Gad Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:PhotoPill Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Neopharm Medical Supplies": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Snipe Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Eternium Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:R-Cure Medical Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 1,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:IDEA Bio-Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MICA AI Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Gil Medical Group Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Pylon Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Paieon Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Eximo Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Matskin Medical Devices LTD": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:E-Motion Medical Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Reborn Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Focal Medical Technology LTD.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Biop Medical Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ALTHEA MEDICAL LTD": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ClearMargin Medical LTD": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:RMD - Rose Medical Device": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Discover Medical Devices Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:BeWeld Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:in2 By Virility Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:TINGO MEDICAL LTD": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Actics Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MDR&D 2021- Medical Device R&D Summit": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:TRILIO - Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Kudu Medical Technologies": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Voyager Medical Research": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Lensy Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:AnaCure Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Galaxy Medical Tecnologies Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Chemitec - Advanced Medical Solutions": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Insuline Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:AL-RAD Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Triticum Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Avnet Medical Equipment Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:SetBone Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:BSP Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Dimedico Medical Technologies Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:HM Medical Solution": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Maksons Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Yehonatan Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Dimoveo Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Beaty - By Medical Feedback Technologies Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Renalyte Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:CORSENS Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Pythagoras Medical Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Under Pressure Medical ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Peak Medical Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:HumanTouch Surgical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:LapSpace Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Nanox Vision": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 4,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Pi-Cardia": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 3,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Momentis Surgical™": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Neurolief": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:CorNeat Vision": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Noraly Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Physio-Logic Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:EyeControl": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Inovytec": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 1,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Anatomy Medical Technologies": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ProIV Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Laserlux Medical ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Longan Medical Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Synergy3DMed": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Quintra Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Bioxtreme Rehabilitation Robotics": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Shell-Case Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MEDX Xelerator LP": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Radiaction Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Magna Mater Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Inspira Technologies": {
+   "checked": [
+    "LinkedIn",
+    "Greenhouse"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MENIMED Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Meir-Roz Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Sarel Medical Equipment and Medicine Services": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:AH2I Medical Group": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Techsomed": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MobileODT": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:R.S NESS Group - Solutions For Life Science Companies": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:VeinWay Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:B. Medical Logistics B.M.L": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:VITALERTER": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Pollogen": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Bendit Technologies": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:PathKeeper": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:New Phase": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:INNOVENTRIC": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:CartiHeal": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MedHub-AI": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:EZbra": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:RevitalVision": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:AMI Technologies": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:CardioVia": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:CRIL Tech": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:P.Square Medical Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:BDR Group": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Picodya": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Gamida Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Trupharm Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Orimed GTD": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Exalenz Bioscience Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Luminera LTD": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:NeuroAudit": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:OrSense": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Sanoculis Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Nanopass Technologies Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Curespec": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Dr. David Yakobi- Cardiac Surgeon / Medical Consultant": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ATLASense Biomed": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Levant": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:CASTOMADE": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:S.T International Ophthalmic Lenses": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:LuminX": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Medisim Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Tonson-Labs": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Hospitech Respiration Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Medassist Private Medical Services": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:HealthWatch Technologies": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Core Scientific Creations Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Amos Gazit Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Body Space Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:SignaLife": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:SILBERMANN": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:CTS Dental Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:M.R.C Ltd-Laboratory Equipment": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 1,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:TavTech, Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Mediplast Sterilization Services by Novolog": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Equanimity AI": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Cellenis": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:NeoraVision": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Symbiosis": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:BesTech Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Al Shaker Scientific u0026 Medical Supplies Co": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Amitai": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:NLT SPINE": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Inspir Labs": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:PhenoTA": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:EndoWays": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Headovations": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Active Lasers": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:CoreBone": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:AdOM Advanced Optical Technologies Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:EndoPulse Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:I.C.S Integrity Consulting Services": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:LensFree": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:LINE-A Technologies": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:VVT Med Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Step of Mind ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Bio ReFine Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Magnetics Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:TinnitX": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Cassit": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:JewelSplint": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:3Dsil": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:H.R.Z. Software Services LTD": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Orcamed": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:LDP Consulting": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:emsight ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Nephronyx": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:oggii.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:SinoMedIs Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Medi-Rom": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Rafimed Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:UNFO Med Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:NOHAYO Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:SYBIONIX": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Mediseb Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Blueyes": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Yakar Engineering": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Neurokeeper": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MTRE Advanced Technologies Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:S.L.P. ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Alviv Laser Solutions": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Prime Medics LTD Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:qualityworks.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:eve medics": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:T. Golan Technologies Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Accurate Studio": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ASAP View": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:TREMCO Rubber & Plastic Products": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:QABOOST": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:KeyMedic": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Aerotel Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Fotona Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ACS med - Advanced Customized Solutions": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:I.M.S DISTRIBUTORS": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:RegulogPlus (Medical Device)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Gamidor Diagnostics": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:POCARED Diagnostics Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ENCO Scientific Services and Diagnostics": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:SANA Diagnostics LTD": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Stabilix AI": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Morpheus.AI": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:2Care - 24\\7 AI supervision for your elderly & caregivers": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Serenus.AI": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Maverick Medical AI": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Bookit.ai": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Haya AI": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:SHL Telemedicine": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Elfi-Tech": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Vaica": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Commwell Research & Development": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Da-Ta Biotech Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ImPact Biotech": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:DenovAI Biotech": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:BioLink - TAU Biotech Club": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Restart Biotech Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ADRES Int'l Biotech Consultation & Execution": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Oligo Biotech Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Weizmann Biotech Club": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:HBI BIOTECH SCIENCES": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Teva Pharmaceuticals": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 18,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Tzamal Bio Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Reinvent Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MSICS Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:InnoCan Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Ravona Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Dr. Samuelov Better Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Nasus Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Kamari Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Levation Pharma, Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Pharma Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Pharma Tamar": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:3R Pharma LTD": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Medison Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 10,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Mapi Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:PHARMA C": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:TRIAL•IN Pharma Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Mybiotics Pharma LTD": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:OWC Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Pharma Clinical S.A.G (2003) Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Peritech Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Calathea Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Trigone Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:CTG Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Bionic Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Biobis Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Cornes Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Wize Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:BAIBYS™ Fertility": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:FertilAI": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Zotal": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ORM Fertility Israel | פונדקאות בארה": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:AIVF": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Cocoa Cure Center, Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MFC Male Fertility Center": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Alternative Pain Clinic in Memory of Dr. Rosa Kotlyar": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Axiovale Life Sciences": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:FertileSAFE Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Eilei-Thyia": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MFC Global": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Lotus Femtech AI": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Olympus BioProtect": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 4,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Compugen": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 1,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Isotopia Molecular Imaging ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Novartis Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Sight": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Neopharm Group": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 4,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Neopharm Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Pangea Biomed": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:1E Therapeutics": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Schneider Children's Medical Center of Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:NeoTX Therapeutics LTD": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:KinBio": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:TargetGene Biotechnologies LTD": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Nexentis Technologies": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Biopharma Investment and Management": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:RGL Research": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Vidac Pharma": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:NanoGhost": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 1,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Metabomed Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Vaxil Bio Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Infiniplex": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ViruCure Therapeutics": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:DeepOncology AI": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Nanorobotics": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Sheba International Division": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Cancer Hope": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Urology Department, Sheba Medical Center": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Medinex": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:AIEMD.ai": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:NetwoRx Bio": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Hiveomics": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:medisracenter medical tourism": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ThinkingBio": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Metabomed": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Smartomica Clinic": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Medilis Systems ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MetaBrain-BioSystesms": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Future MD Solutions": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:eSelf AI (acquired by Kaltura)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:NeuroKaire": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Mind Guard": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Dive Health": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MoodKnight by 4Girls, Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:SmartClinic קליניקה חכמה": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Day21": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:The Red Swan - Universal natural medicine": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:בואו Come Together": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Vision Elements": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Algotec": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:QART Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:RTC-Vision Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Virusight Diagnostic": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Spectralics": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Knell Family Institute for Artificial Intelligence": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Sagol Brain Institute": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Getter Bio Med": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Deep Vision Systems": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Ardon Medical Equipment Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:RF With Care": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:SAMPL Lab": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Zebrafish community IDEA Bio-Medical": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Niev Pacific Connections": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:PacsSee Imaging Platforms Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MedSof-Imaging": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:BOARDTECH-LTD": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Medgate Global": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Offner Technologies": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Dentstorm Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:3D Surgical Center": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:OCON Therapeutics": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MediWound": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 3,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Valtech Cardio": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Phantom GI": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:WoundClot": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:XPlan": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:PolyPid Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Med-Pro Co'​": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Vvital Biomed Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Implay Technologies Ltd - Dental Implants and Accessories Manufacturer": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:ClickDent": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Dr Zubery - dental clinic": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Magnolia Aesthetics": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Melav": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Dr. Eidelman's Tel Aviv Dental Clinic": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MediSale": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:Mediclase": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "c:MediGlow IL": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Peregrine Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Triventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:eHealth Ventures (eHV)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Vertex Ventures Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Shoni Health Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Maverick Ventures Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Venture Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Giza Venture Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:MASTERKEY Venture Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:XT Venture Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Pushttie Venture Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Elements Venture Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:F2 Venture Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Capital Nature": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Venture Capital Experts": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:One Line Venture Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Private Equity & Venture Capital Club": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:ITI Venture Capital Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Disruptive AI  Venture Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Aristagora Venture Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Entrée Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:TLV Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Qumra Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Aleph": {
+   "checked": [
+    "LinkedIn",
+    "Lever"
+   ],
+   "open_total": 112,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:iAngels": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:aMoon Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Maniv": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Red Dot Capital Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Pitango": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Viola Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Magma Venture Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Mensch Capital Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:PICO Venture Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Remagine Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Fresh Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Hanaco Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:RUNI Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:ALIVE HealthTech Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:TPY Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Collider": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:lool ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:VC Club": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Amiti": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:State of Mind Ventures (SOMV)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Infinity Equity Group": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Horizon Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Mobilion Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Millennium Food-Tech": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:ISF Israel Secondary Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:2B.VC": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:BuiltUp Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:FinTLV Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:TechAviv": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Blockchain Capital Market Pulse": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:New Era Capital Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Cockpit Innovation": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Crescendo Venture Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Tal Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:ZORA Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:REACH Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Stratos Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Genesis Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Kaedan Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Precede Technologies": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:JAL Ventures Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:TAU VC Club": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Sulis": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Milk & Honey Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Israel Startup Network": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Saban Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Peak Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:i3 Equity Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:ADIR Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:DB Group Investments": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Stardom Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Kidron Capital Assets LP": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Israel VC": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Magenta Venture Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Menomadin Investments": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Beyond ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:COLMAN VC Club": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:TLVC - Tel Aviv Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Skywell Capital Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:HCS": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Elevator Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Selah Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Supersonic Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Malbec Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:TARGET VENTURE": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:NuVC": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:ATOORO FUND": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Samurai Incubate Inc (IL Branch)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Other Sources Energy Group (OSEG)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Aquagro Fund LP": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Seyata Innovations": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:SureTech Investments (TLV: STEC)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Unicorn Technologies - LP": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Rimonim Agro Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Flag Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:FEAT Investments": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Primavera Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:4Tech Capital Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Sabra Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Sarona Space": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Almog Venture": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Clear Future - Arabov Family Office": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Sadot Innovation": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Craft Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Agate Medical Investments Group": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:AI10 Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Rose Innovation": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Final Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:GN-Z11 Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Israel Japan Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:HDI (Hawk Digital Innovation)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:RI.Group": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Asor Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:RePlate Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Europe-Israel Private Client Initiative": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Medrica Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:InovGate": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Saragus Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Exponential Growth Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:SeedingSocial": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:10/10": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Bamboo Venture Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Motion Venture Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Elrom Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Tatum Goodman & Associates": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Meta3Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:IVF Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Pecan Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:TeamDiligent": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Om Maya": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Incede Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Chess Capital & Consulting": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Epic Endeavor": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:------": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Infundity": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Light Saber Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:MTD Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Reassembly Point": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:The Challenge Fund - Edgar II LP": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Shefa Connect": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:RBH Pioneers": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:EitanCapital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Eigercom": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Orot Luces": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Toffee - Online Media Venture Studio": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:ByondNetwork": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:IN Venture": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Israel Venture Network (IVN)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:UNIC Venture Studio": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Venture On": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Tmura - The Israeli Public Service Venture Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Coller Institute of Venture at Tel Aviv University": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Retail Add-Venture": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:KKN Venture Capital": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Sinteza Venture Studio": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Kātao Venture Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Zed Venture Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:GMT Venture": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Lynx Venture Studio": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Limitless Joint Venture": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Startup Mastery Venture Studio": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Cyrus Venture Partners": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Team8": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 20,
+   "jobs": [
+    {
+     "title": "Team8 - Cybersecurity Business Development Manager",
+     "url": "https://il.linkedin.com/jobs/view/team8-cybersecurity-business-development-manager-at-team8-4459753049",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-08-05",
+     "source": "LinkedIn"
+    }
+   ],
+   "updated": "2026-10-31"
+  },
+  "v:Corundum Neuroscience": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:ICI Meeting December 6-8, 2026": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Cukierman & Co. Life Sciences": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Nevita Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:MESH Executive Solutions": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:embARC Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Gate Israel - China Business Center LTD": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Rational Economic & Strategic Projects": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Asfiro": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:PreSense": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Eisenberg Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:The Net Profit Group": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Mayeroff Menda": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Spinach Angel Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:q Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:40RTY Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Gravity Climate Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Sky Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Iron Nation Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Greenlight Renewable Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:KDC Media Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Bricks Proptech Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:UIRD Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Finance3 Yield (DeFi) Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Ventures Fund": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Incentive, Peregrine Ventures Incubator": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Technological innovation incubator - The new approach": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:ICO-Incubator": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:REMODEL - Accelerator for SMEs": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:EXODUS Accelerator HUB": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:CannavateX Accelerator": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:IDCX Studio Accelerator": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Women of Startup Nation Accelerator": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:ST-Up Accelerator": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Ti-Space Career Accelerator": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:HAC - Herzliya Accelerator Center": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Synthesizer - The Accelerator Program for Musicians": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:The Israeli Insurtech Accelerator": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:EdStart Accelerator": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Hailo": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Intel Ignite": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:8200 Impact": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Sarona Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Tech It Forward": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Wisdom To Lead": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:8200EISP": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Kiloma Advanced Solutions": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:InsurTech Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Dan Launchpad (TAU Startup Program)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Modern Agriculture Foundation (MAF)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:The Scale Up Accelerator": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Proptech Zone": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Engineers Without Borders Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:IMed TLV": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Twinno": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Techstars Tel Aviv": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:iHLS Israel Homeland Security": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:French Tech Tel Aviv": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Dagola || Product & UX/UI Career Accelerator": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:RealTech": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Xelerate": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:AIONZ Ltd (formerly ALGOLiON LTD)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Tal Catran": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Itur AI": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Noble": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Insurtech Israel 2023 Global Summit": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:NERA - Orthodox Women Entrepreneurs": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Automation Test Accelerator": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:FUTURE- innovation and entrepreneurship center by HIT": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:WePower a non-profit organization": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Investable Solutions": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:CS AI Accelerator": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:RGB total Strategy": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Shizim Group": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Leumit Weccelerate": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Women of Startup Nation": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Awz X-Seed Careers": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:PantheraPro": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:IturanTech": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Axell": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Techcode Israel": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Biz Aid - Microsoft Certified Partner": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:MLAIA Data Science": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:eBeam4Therapy": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Target Ops": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Under Construction": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Assaf Luxembourg": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:CVN-Tools": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Unison": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Fifty-Fifty-Five": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Oz Labs": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:ARGAMON-MED": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Gossip Media |  Creative Growth Marketing": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Cannabis Innovation Center": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Escala Ventures": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:INNORETAIL.VC": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Founder Institute Tel Aviv": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Capsula TAU": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:McFly": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Upneti": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:turba tech-storytelling": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Startup Nation Academy": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:FungO3": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:G-Factor": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:ShizimXL": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:HCAT - Harris Consulting and Tax": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:O'Daddy": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:PropTech TLV": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Moris Hasky Innovation": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:PEAK.IP": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Selentiq Technologies Ltd.": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Airstrument": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:StartupIL": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Highdele Holdings LTD": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:POC - Prove It": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:B. I. Group (OD)": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Kesher Ben Dori  קשר בין דורי": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Livewell Health and Wellness": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:ValueCreation®": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:LinkUP": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Mazu- Saving Lives": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Blipsy": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Playgroundsgg": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:jAy-I": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:FIT Makers Labs": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Hemo AI": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Meet.Alice": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Arion.io": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Touchgroup Ltd": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Raz Law Firm": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:AvailabilitySciences": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:MyDresser": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Adam LeAdam Ze Lev": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Yazam Ole": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Tailoz": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  },
+  "v:Level Up Pro": {
+   "checked": [
+    "LinkedIn"
+   ],
+   "open_total": 0,
+   "jobs": [],
+   "updated": "2026-10-31"
+  }
+ }
 };
