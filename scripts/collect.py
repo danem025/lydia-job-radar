@@ -76,6 +76,17 @@ STATS = {"detail_ok": 0, "detail_status": {}, "kept_candidates": 0}
 NEWS_JUNK_EXTRA = re.compile(r"stock price|, news, quote|estimates|tradingview|trading|nasdaq:|nyse:|\(drts|\bdrtsw\b|ticker|chart|forecast|dividend", re.I)
 
 
+TITLE_ROLE = re.compile(r"chief of staff|chief operating|\bcoo\b|chief business|\bcbo\b|business operations|biz ?ops|strateg|operations|business development|"
+                        r"general manager|managing director|program director|portfolio|transformation|venture|partner|entrepreneur in residence|\bgrowth\b|\bbd\b")
+TITLE_LEVEL = re.compile(r"chief|\bvp\b|vice president|head|director|\blead\b|senior|manager|principal|partner|general|\bevp\b|\bsvp\b|president")
+
+
+def title_match(item):
+    t = (item.get("title") or "").lower() if item["kind"] == "job" else f"{item.get('title','')} {item.get('summary','')}".lower()
+    m = TITLE_ROLE.search(t)
+    return m.group(0) if (m and TITLE_LEVEL.search(t)) else None
+
+
 def job_details(item):
     """Open the public LinkedIn posting to read its industry and description (no login)."""
     m = re.search(r"(\d{8,})", item.get("url", ""))
@@ -103,14 +114,11 @@ def score(item):
     text = f"{item.get('title','')} {item.get('company','')} {item.get('location','')} {item.get('summary','')} {item.get('industry','')}".lower()
     pts, why = 0, []
 
-    weak = {"platform", "principal", "general manager"}
-    for t in (CONFIG["target_titles"] if item["kind"] != "news" else []):
-        if item["kind"] == "post" and t.lower() in weak:
-            continue
-        if re.search(r"\b" + re.escape(t.lower()) + r"\b", text):
+    if item["kind"] != "news":
+        tm = title_match(item)
+        if tm:
             pts += 35
-            why.append(f"target role: {t}")
-            break
+            why.append(f"target role: {tm}")
     if item["kind"] == "job" and not why:
         pts -= 60
         why.append("not a target role")
@@ -292,7 +300,7 @@ def main():
                 continue
             seen.add(it["id"])
             it["found"] = NOW.date().isoformat()
-            if it["kind"] == "job" and fetched < 70 and any(re.search(r"\b" + re.escape(t.lower()) + r"\b", it["title"].lower()) for t in CONFIG["target_titles"]):
+            if it["kind"] == "job" and fetched < 90 and title_match(it):
                 job_details(it)
                 fetched += 1
                 time.sleep(1.2)
