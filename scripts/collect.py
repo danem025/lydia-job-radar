@@ -81,8 +81,14 @@ TITLE_ROLE = re.compile(r"chief of staff|chief operating|\bcoo\b|chief business|
 TITLE_LEVEL = re.compile(r"chief|\bvp\b|vice president|head|director|\blead\b|senior|manager|principal|partner|general|\bevp\b|\bsvp\b|president")
 
 
+TITLE_EXCLUDE = re.compile(r"hr business|human resources|\bhr\b|talent|recruit|marketing|customer service|customer success|support|legal|counsel|payroll|"
+                           r"finance manager|financial|sales|\bit\b|devops|engineer|supply chain|logistics|procurement|merchandis|store|branch|nurse|teacher", re.I)
+
+
 def title_match(item):
     t = (item.get("title") or "").lower() if item["kind"] == "job" else f"{item.get('title','')} {item.get('summary','')}".lower()
+    if item["kind"] == "job" and TITLE_EXCLUDE.search(t):
+        return None
     m = TITLE_ROLE.search(t)
     return m.group(0) if (m and TITLE_LEVEL.search(t)) else None
 
