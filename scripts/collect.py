@@ -76,24 +76,27 @@ STATS = {"detail_ok": 0, "detail_status": {}, "kept_candidates": 0}
 NEWS_JUNK_EXTRA = re.compile(r"stock price|, news, quote|estimates|tradingview|trading|nasdaq:|nyse:|\(drts|\bdrtsw\b|ticker|chart|forecast|dividend", re.I)
 
 
-TITLE_ROLE = re.compile(r"ראש מטה|סמנכ.?ל|מנכ.?ל|תפעול|אסטרטגי|פיתוח עסקי|שותפויות|מנהל(ת)? תוכניות|מנהל(ת)? פרויקטים|חדשנות|chief of staff|chief operating|\bcoo\b|chief business|\bcbo\b|business operations|biz ?ops|strateg|operations|business development|"
-                        r"general manager|managing director|program director|portfolio|transformation|venture|partner|entrepreneur in residence|\bgrowth\b|\bbd\b")
-TITLE_LEVEL = re.compile(r"סמנכ|מנכ|מנהל|ראש|בכיר|chief|\bvp\b|vice president|head|director|\blead\b|senior|manager|principal|partner|general|\bevp\b|\bsvp\b|president")
-
-
-TITLE_EXCLUDE = re.compile(r"מכירות|שיווק|משאבי אנוש|לוגיסטיקה|מחסן|נהג|רכש|הנהלת חשבונות|מהנדס|אחות|רופא|טכנאי|קבלה|hr business|human resources|\bhr\b|talent|recruit|marketing|customer service|customer success|support|legal|counsel|payroll|"
-                           r"finance manager|financial|sales|\bit\b|devops|engineer|supply chain|logistics|procurement|merchandis|store|branch|nurse|teacher", re.I)
+TITLE_ROLE = re.compile(r"ראש מטה|סמנכ.?ל|מנכ.?ל|תפעול|אסטרטגי|פיתוח עסקי|שותפויות|חדשנות|chief of staff|chief operating|\bcoo\b|chief business|\bcbo\b|business operations|biz ?ops|strateg|operations|"
+                        r"business development|general manager|managing director|program|portfolio|transformation|venture|partner|entrepreneur in residence|growth|\bbd\b|commercial|market access|"
+                        r"partnership|alliance|innovation|consult|business (manager|lead|unit|analyst)|product", re.I)
+TITLE_LEVEL = re.compile(r"סמנכ|מנכ|מנהל|ראש|בכיר|chief|\bvp\b|vice president|head|director|\blead\b|senior|manager|principal|partner|general|\bevp\b|\bsvp\b|president|\bgm\b", re.I)
+TITLE_EXCLUDE = re.compile(r"מכירות|שיווק דיגיטלי|משאבי אנוש|לוגיסטיקה|מחסן|נהג|רכש|הנהלת חשבונות|מהנדס|אחות|רופא|טכנאי|קבלה|מעבדה|מחקר|רגולט|קליני|"
+                           r"hr business|human resources|\bhr\b|talent|recruit|customer service|customer success|support|legal|counsel|payroll|accountant|accounting|finance manager|financial|treasury|"
+                           r"\btax\b|audit|\bit\b|devops|engineer|developer|software|data scien|\bsales\b|account manager|key account|account exec|supply chain|logistics|procurement|purchas|merchandis|"
+                           r"\bstore\b|branch|nurse|pharmacist|physician|teacher|clinical|regulatory|scientist|research|r&d|laborator|pharmacovigilance|drug safety|biostat|process development|"
+                           r"formulation|analytical|validation|manufactur|production|packaging|warehouse|facilit|office manager|administrat|secretary|receptionist|driver|technician|"
+                           r"\bqa\b|quality|assistant|coordinator|intern\b|junior|cashier|chef|cleaner|security guard", re.I)
 
 
 def title_match(item):
     t = (item.get("title") or "").lower() if item["kind"] == "job" else f"{item.get('title','')} {item.get('summary','')}".lower()
     if item["kind"] == "job" and TITLE_EXCLUDE.search(t):
         return None
-    m = TITLE_ROLE.search(t)
-    return m.group(0) if (m and TITLE_LEVEL.search(t)) else None
-
-
-STRONG_DOMAIN = re.compile(r"מטופל|קליני|פארמה|ביוטק|מכשור רפואי|ביטוח|\bpatients?\b|clinical|medtech|medical device|biotech|pharma\w*|healthtech|insurtech|\bFDA\b|diagnostic\w*|hospitals?|life sciences?|underwriting", re.I)
+    lvl = TITLE_LEVEL.search(t)
+    if not lvl:
+        return None
+    role = TITLE_ROLE.search(t)
+    return (role or lvl).group(0)
 
 
 def job_details(item):
@@ -227,6 +230,41 @@ def linkedin_jobs():
                     "url": link, "query": kw,
                 })
             time.sleep(1.5)
+    # sector-first search: every senior posting in her sectors, the sector gate and title filter decide afterwards
+    for term in CONFIG.get("linkedin_sector_queries", []):
+        for page in range(int(CONFIG.get("linkedin_sector_pages", 6))):
+            url = ("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
+                   f"?keywords={quote_plus(term)}&location=Israel&f_E=4%2C5%2C6&f_TPR={WINDOW}&start={page * 25}")
+            try:
+                r = requests.get(url, headers=UA, timeout=20)
+                if r.status_code in (429, 999):
+                    time.sleep(20)
+                    r = requests.get(url, headers=UA, timeout=20)
+                if r.status_code != 200:
+                    break
+            except Exception as e:
+                log("linkedin sector error", term, e)
+                break
+            cards = BeautifulSoup(r.text, "html.parser").select("li")
+            if not cards:
+                break
+            for card in cards:
+                a = card.select_one("a.base-card__full-link") or card.select_one("a")
+                title = card.select_one(".base-search-card__title")
+                comp = card.select_one(".base-search-card__subtitle")
+                loc = card.select_one(".job-search-card__location")
+                date = card.select_one("time")
+                if not (a and title):
+                    continue
+                link = a.get("href", "").split("?")[0]
+                if link in seen_links:
+                    continue
+                seen_links.add(link)
+                items.append({"id": item_id("li", link), "kind": "job", "source": "LinkedIn",
+                              "title": title.get_text(strip=True), "company": comp.get_text(strip=True) if comp else "",
+                              "location": loc.get_text(strip=True) if loc else "",
+                              "date": date.get("datetime", "") if date else NOW.date().isoformat(), "url": link, "query": term})
+            time.sleep(1.4)
     return items
 
 
@@ -362,7 +400,7 @@ def main():
                 continue
             seen.add(it["id"])
             it["found"] = NOW.date().isoformat()
-            if it["kind"] == "job" and fetched < 160 and title_match(it):
+            if it["kind"] == "job" and fetched < 320 and title_match(it):
                 job_details(it)
                 fetched += 1
                 time.sleep(1.2)

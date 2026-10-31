@@ -42,7 +42,7 @@ FIT_EXCLUDE = re.compile(r"\br&d\b|software|developer|\bqa\b|quality|regulatory|
 
 
 def fits(title):
-    return bool(FIT_ROLE.search(title)) and not FIT_EXCLUDE.search(title)
+    return bool(C.title_match({"kind": "job", "title": title}))
 
 
 VC_ROLE = re.compile(r"platform|investment|venture|principal|partner|\beir\b|entrepreneur|portfolio|head of|director", re.I)
