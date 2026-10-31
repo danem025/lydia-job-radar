@@ -4160,7 +4160,7 @@ window.RADAR_DATA = {
    "confidence": "Low",
    "status": "To check",
    "notes": "",
-   "hiring": "Yes: Team8 - Cybersecurity Business Development Manager",
+   "hiring": "No fitting role open",
    "open_roles": "20"
   },
   {
@@ -14168,7 +14168,7 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2011; specialities: Medical Devices, Emergency Medicine Solutions, Telemedicine, Airway Management Devices, Ultra-Portable Ventilators",
    "open_roles": "1",
-   "hiring": "No fitting role open"
+   "hiring": "Yes: Sales Operations Specialist"
   },
   {
    "name": "Anatomy Medical Technologies",
@@ -17802,7 +17802,7 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "18",
-   "hiring": "No fitting role open"
+   "hiring": "Yes: ERP & Commercial Applications IT Team Lead; Global Program Associate Director (GPAD), Innovative Medicines Global Program leadership; Director, Budgets and Forecasting"
   },
   {
    "name": "Tzamal Bio Pharma",
@@ -18101,7 +18101,7 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "10",
-   "hiring": "No fitting role open"
+   "hiring": "Yes: Director, Indirect Procurement & Facilities, Finance; Global Planning Director; Senior Director, Global Accounting, Finance"
   },
   {
    "name": "Mapi Pharma",
@@ -22592,6 +22592,36 @@ window.RADAR_DATA = {
    ],
    "open_total": 4,
    "jobs": [],
+   "others": [
+    {
+     "title": "Bookkeeper",
+     "url": "https://il.linkedin.com/jobs/view/bookkeeper-at-quanthealth-4471605125",
+     "location": "Tel Aviv District, Israel",
+     "date": "2026-10-19",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "IT Specialist",
+     "url": "https://il.linkedin.com/jobs/view/it-specialist-at-quanthealth-4471485953",
+     "location": "Tel Aviv District, Israel",
+     "date": "2026-10-20",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Bookkeeper ",
+     "url": "https://job-boards.eu.greenhouse.io/quanthealth/jobs/4956767101",
+     "location": "Israel",
+     "date": "2026-09-07",
+     "source": "Greenhouse"
+    },
+    {
+     "title": "IT Specialist",
+     "url": "https://job-boards.eu.greenhouse.io/quanthealth/jobs/4860694101",
+     "location": "Israel",
+     "date": "2026-07-21",
+     "source": "Greenhouse"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:FIZE Medical": {
@@ -22600,6 +22630,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Fairtility": {
@@ -22608,6 +22639,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Eleos Health": {
@@ -22616,6 +22648,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Theranica": {
@@ -22624,6 +22657,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:PulseNmore": {
@@ -22632,6 +22666,22 @@ window.RADAR_DATA = {
    ],
    "open_total": 2,
    "jobs": [],
+   "others": [
+    {
+     "title": "FP&A",
+     "url": "https://il.linkedin.com/jobs/view/fp-a-at-pulsenmore-4475554318",
+     "location": "Ramat Gan, Tel Aviv District, Israel",
+     "date": "2026-10-05",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "נציג/ת מכירות ( טלפוניות ופרונטליות) וליווי לקוחות",
+     "url": "https://il.linkedin.com/jobs/view/%D7%A0%D7%A6%D7%99%D7%92-%D7%AA-%D7%9E%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%98%D7%9C%D7%A4%D7%95%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%A4%D7%A8%D7%95%D7%A0%D7%98%D7%9C%D7%99%D7%95%D7%AA-%D7%95%D7%9C%D7%99%D7%95%D7%95%D7%99-%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA-at-pulsenmore-4476732838",
+     "location": "Ramat Gan, Tel Aviv District, Israel",
+     "date": "2026-10-07",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:X-trodes": {
@@ -22640,6 +22690,15 @@ window.RADAR_DATA = {
    ],
    "open_total": 1,
    "jobs": [],
+   "others": [
+    {
+     "title": "Senior System Engineer",
+     "url": "https://il.linkedin.com/jobs/view/senior-system-engineer-at-x-trodes-4446665830",
+     "location": "Herzliya, Tel Aviv District, Israel",
+     "date": "2026-08-20",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:IMMA Health": {
@@ -22648,14 +22707,17 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Digital Health Israel": {
    "checked": [
-    "LinkedIn"
+    "LinkedIn",
+    "Workable"
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MakeSense Digital Health": {
@@ -22664,6 +22726,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:digital health connection": {
@@ -22672,6 +22735,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:RISE: Scaling Healthtech at Assuta": {
@@ -22681,6 +22745,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Pulse - Healthtech | Innovation | Entrepreneurship": {
@@ -22689,6 +22754,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Israeli Society for HealthTech": {
@@ -22697,6 +22763,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Rami Shachar I MedTech": {
@@ -22705,6 +22772,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Pulsar Medtech": {
@@ -22713,6 +22781,15 @@ window.RADAR_DATA = {
    ],
    "open_total": 1,
    "jobs": [],
+   "others": [
+    {
+     "title": "Software Lead (Technical Product) – Medical Device",
+     "url": "https://il.linkedin.com/jobs/view/software-lead-technical-product-%E2%80%93-medical-device-at-pulsar-medtech-4483055251",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-29",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:MedTech Go2Market Workshop": {
@@ -22721,6 +22798,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MedTech Innovation Hub": {
@@ -22729,6 +22807,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Meuhedet Health Services - מאוחדת": {
@@ -22737,6 +22816,36 @@ window.RADAR_DATA = {
    ],
    "open_total": 4,
    "jobs": [],
+   "others": [
+    {
+     "title": "Psychiatrist פסיכיאטר",
+     "url": "https://il.linkedin.com/jobs/view/psychiatrist-%D7%A4%D7%A1%D7%99%D7%9B%D7%99%D7%90%D7%98%D7%A8-at-meuhedet-health-services-%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA-4481832709",
+     "location": "Ashdod, South District, Israel",
+     "date": "2026-10-27",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "מנהל.ת מרחב צפון מחוז ירושלים 13130",
+     "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%9E%D7%A8%D7%97%D7%91-%D7%A6%D7%A4%D7%95%D7%9F-%D7%9E%D7%97%D7%95%D7%96-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-13130-at-meuhedet-health-services-%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA-4480939588",
+     "location": "West Jerusalem, Jerusalem District, Israel",
+     "date": "2026-10-19",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "רכז.ת גיוס - מחוז ירושלים 13624",
+     "url": "https://il.linkedin.com/jobs/view/%D7%A8%D7%9B%D7%96-%D7%AA-%D7%92%D7%99%D7%95%D7%A1-%D7%9E%D7%97%D7%95%D7%96-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-13624-at-meuhedet-health-services-%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA-4482066762",
+     "location": "West Jerusalem, Jerusalem District, Israel",
+     "date": "2026-10-21",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "רכז.ת תחום התמכרויות ופרויקטים בריאות הנפש 13616",
+     "url": "https://il.linkedin.com/jobs/view/%D7%A8%D7%9B%D7%96-%D7%AA-%D7%AA%D7%97%D7%95%D7%9D-%D7%94%D7%AA%D7%9E%D7%9B%D7%A8%D7%95%D7%99%D7%95%D7%AA-%D7%95%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98%D7%99%D7%9D-%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA-%D7%94%D7%A0%D7%A4%D7%A9-13616-at-meuhedet-health-services-%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA-4470933818",
+     "location": "Rishon LeZion, Center District, Israel",
+     "date": "2026-10-20",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:HIU - Health Initiatives Unit": {
@@ -22745,6 +22854,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Novolog - Delivering Health": {
@@ -22753,6 +22863,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:8400 The Health Network": {
@@ -22761,6 +22872,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Ummanu Health": {
@@ -22769,6 +22881,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:PhysioFlow Health": {
@@ -22777,6 +22890,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Clalit Health Services": {
@@ -22785,6 +22899,50 @@ window.RADAR_DATA = {
    ],
    "open_total": 6,
    "jobs": [],
+   "others": [
+    {
+     "title": "(50002) אחראי/ת הכנסות וגביה למרכז הרפואי לשיקום לוינשטיין",
+     "url": "https://il.linkedin.com/jobs/view/50002-%D7%90%D7%97%D7%A8%D7%90%D7%99-%D7%AA-%D7%94%D7%9B%D7%A0%D7%A1%D7%95%D7%AA-%D7%95%D7%92%D7%91%D7%99%D7%94-%D7%9C%D7%9E%D7%A8%D7%9B%D7%96-%D7%94%D7%A8%D7%A4%D7%95%D7%90%D7%99-%D7%9C%D7%A9%D7%99%D7%A7%D7%95%D7%9D-%D7%9C%D7%95%D7%99%D7%A0%D7%A9%D7%98%D7%99%D7%99%D7%9F-at-clalit-health-services-4482676588",
+     "location": "Raanana, Center District, Israel",
+     "date": "2026-10-25",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "רכז/ת פיתוח משאבים לסורוקה מרכז רפואי אוניברסיטאי (48199)",
+     "url": "https://il.linkedin.com/jobs/view/%D7%A8%D7%9B%D7%96-%D7%AA-%D7%A4%D7%99%D7%AA%D7%95%D7%97-%D7%9E%D7%A9%D7%90%D7%91%D7%99%D7%9D-%D7%9C%D7%A1%D7%95%D7%A8%D7%95%D7%A7%D7%94-%D7%9E%D7%A8%D7%9B%D7%96-%D7%A8%D7%A4%D7%95%D7%90%D7%99-%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%90%D7%99-48199-at-clalit-health-services-4477513355",
+     "location": "Be'er Sheva, South District, Israel",
+     "date": "2026-10-12",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "רכז/ת מדיה חברתית למחוז מרכז (50288)",
+     "url": "https://il.linkedin.com/jobs/view/%D7%A8%D7%9B%D7%96-%D7%AA-%D7%9E%D7%93%D7%99%D7%94-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%AA-%D7%9C%D7%9E%D7%97%D7%95%D7%96-%D7%9E%D7%A8%D7%9B%D7%96-50288-at-clalit-health-services-4478439592",
+     "location": "Rishon LeZion, Center District, Israel",
+     "date": "2026-10-14",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "רכז/ת תחום שימור לקוחות למגזר כללי וחרדי במחוז דרום (50289)",
+     "url": "https://il.linkedin.com/jobs/view/%D7%A8%D7%9B%D7%96-%D7%AA-%D7%AA%D7%97%D7%95%D7%9D-%D7%A9%D7%99%D7%9E%D7%95%D7%A8-%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA-%D7%9C%D7%9E%D7%92%D7%96%D7%A8-%D7%9B%D7%9C%D7%9C%D7%99-%D7%95%D7%97%D7%A8%D7%93%D7%99-%D7%91%D7%9E%D7%97%D7%95%D7%96-%D7%93%D7%A8%D7%95%D7%9D-50289-at-clalit-health-services-4475415911",
+     "location": "South District, Israel",
+     "date": "2026-10-07",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "אנליסט/ית למחקרי נתונים במרכז הרפואי העמק (49042)",
+     "url": "https://il.linkedin.com/jobs/view/%D7%90%D7%A0%D7%9C%D7%99%D7%A1%D7%98-%D7%99%D7%AA-%D7%9C%D7%9E%D7%97%D7%A7%D7%A8%D7%99-%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D-%D7%91%D7%9E%D7%A8%D7%9B%D7%96-%D7%94%D7%A8%D7%A4%D7%95%D7%90%D7%99-%D7%94%D7%A2%D7%9E%D7%A7-49042-at-clalit-health-services-4478851775",
+     "location": "Afula, North District, Israel",
+     "date": "2026-10-15",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "כלכלן/ית מינהלת למחוז מרכז (50280)",
+     "url": "https://il.linkedin.com/jobs/view/%D7%9B%D7%9C%D7%9B%D7%9C%D7%9F-%D7%99%D7%AA-%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%AA-%D7%9C%D7%9E%D7%97%D7%95%D7%96-%D7%9E%D7%A8%D7%9B%D7%96-50280-at-clalit-health-services-4475432223",
+     "location": "Lod, Center District, Israel",
+     "date": "2026-10-07",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:Mental Health Innovations IL": {
@@ -22793,6 +22951,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Geha Mental Health Center": {
@@ -22801,6 +22960,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Get Help Israel - The Israel Association of Mental Health Professionals": {
@@ -22809,6 +22969,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:OffRa Health": {
@@ -22817,6 +22978,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:המכון הלאומי לחקר שרותי בריאות ומדיניות בריאות Israel National Institute for Health Policy Research": {
@@ -22825,6 +22987,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Miberesheet: Health Promotion and Smoking Cessation": {
@@ -22833,6 +22996,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Daru Health": {
@@ -22841,6 +23005,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Abarbanel Mental Health Center": {
@@ -22849,6 +23014,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Mentalics - Experts in Mental Health": {
@@ -22857,6 +23023,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Sheba Medical Center, Tel Hashomer": {
@@ -22865,6 +23032,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Clalit Innovation": {
@@ -22873,6 +23041,15 @@ window.RADAR_DATA = {
    ],
    "open_total": 1,
    "jobs": [],
+   "others": [
+    {
+     "title": "AI Labs Lead",
+     "url": "https://il.linkedin.com/jobs/view/ai-labs-lead-at-clalit-innovation-4478667704",
+     "location": "Tel Aviv District, Israel",
+     "date": "2026-10-20",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:GistMD": {
@@ -22881,6 +23058,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Nanox AI": {
@@ -22889,6 +23067,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Dover Medical & Scientific Equipment Ltd.": {
@@ -22897,6 +23076,29 @@ window.RADAR_DATA = {
    ],
    "open_total": 3,
    "jobs": [],
+   "others": [
+    {
+     "title": "Clinical Sales Specialist – da Vinci® Robotic Surgical System | Northern Israel",
+     "url": "https://il.linkedin.com/jobs/view/clinical-sales-specialist-%E2%80%93-da-vinci%C2%AE-robotic-surgical-system-northern-israel-at-dover-medical-scientific-equipment-ltd-4454245570",
+     "location": "North District, Israel",
+     "date": "2026-10-13",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Application Specialist- daVinci robotic system",
+     "url": "https://il.linkedin.com/jobs/view/application-specialist-davinci-robotic-system-at-dover-medical-scientific-equipment-ltd-4473898785",
+     "location": "Israel",
+     "date": "2026-10-04",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Clinical support Specialist - daVinci robotic system",
+     "url": "https://il.linkedin.com/jobs/view/clinical-support-specialist-davinci-robotic-system-at-dover-medical-scientific-equipment-ltd-4474200695",
+     "location": "Israel",
+     "date": "2026-10-04",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:Cognishine": {
@@ -22905,6 +23107,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Sweetch": {
@@ -22913,6 +23116,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Aliyah Angels Health Care Management": {
@@ -22921,6 +23125,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Beilinson - Rabin Medical Center": {
@@ -22929,6 +23134,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Femi": {
@@ -22937,6 +23143,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:iMDsoft": {
@@ -22945,6 +23152,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Suit Case - Consultation and Direction for Mental Health": {
@@ -22953,6 +23161,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:HT BioImaging (HTVet)": {
@@ -22961,6 +23170,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Clalit Biomedical Engineering": {
@@ -22969,6 +23179,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Meir Medical Center": {
@@ -22977,6 +23188,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MedINT": {
@@ -22985,6 +23197,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Kemtai": {
@@ -22993,6 +23206,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Essence SmartCare": {
@@ -23001,6 +23215,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Mental Health Center Ness Ziona": {
@@ -23009,6 +23224,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Pery": {
@@ -23017,6 +23233,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Herzliya Medical Center - הרצליה מדיקל סנטר": {
@@ -23025,6 +23242,22 @@ window.RADAR_DATA = {
    ],
    "open_total": 2,
    "jobs": [],
+   "others": [
+    {
+     "title": "Laboratory Worker",
+     "url": "https://il.linkedin.com/jobs/view/laboratory-worker-at-herzliya-medical-center-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%9E%D7%93%D7%99%D7%A7%D7%9C-%D7%A1%D7%A0%D7%98%D7%A8-4480047372",
+     "location": "Herzliya, Tel Aviv District, Israel",
+     "date": "2026-10-22",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Marketing and Digital Coordinator",
+     "url": "https://il.linkedin.com/jobs/view/marketing-and-digital-coordinator-at-herzliya-medical-center-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%9E%D7%93%D7%99%D7%A7%D7%9C-%D7%A1%D7%A0%D7%98%D7%A8-4473641084",
+     "location": "Herzliya, Tel Aviv District, Israel",
+     "date": "2026-10-05",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:The Institute of Innovation & Medicine of the Future": {
@@ -23033,6 +23266,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:8200Bio": {
@@ -23041,6 +23275,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Medial EarlySign": {
@@ -23049,6 +23284,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Clalit Nursing Division": {
@@ -23057,6 +23293,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Mentaily": {
@@ -23065,6 +23302,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Iluria": {
@@ -23073,6 +23311,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:DTI Digital Technologies and Innovation Division": {
@@ -23081,6 +23320,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:OutSense": {
@@ -23089,6 +23329,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:SimHawk": {
@@ -23097,6 +23338,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Shemesh Wellness": {
@@ -23105,6 +23347,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Hedonia": {
@@ -23113,6 +23356,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:שרן רפואה עד הבית - Sharan medical": {
@@ -23121,6 +23365,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:IMIL - Israel Med Innovation Lab": {
@@ -23129,6 +23374,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Embie Clinic": {
@@ -23137,6 +23383,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Ichilov Well": {
@@ -23145,6 +23392,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Self Help Doctor": {
@@ -23153,6 +23401,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Cordio Medical": {
@@ -23161,6 +23410,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:CannX": {
@@ -23169,6 +23419,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Free Feeling": {
@@ -23177,6 +23428,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:SpearHealth": {
@@ -23185,6 +23437,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:GGTUDE": {
@@ -23193,6 +23446,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ADI Israel -  Rehab Innovation": {
@@ -23201,6 +23455,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Owlytics Healthcare": {
@@ -23209,6 +23464,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:IntraPosition": {
@@ -23217,6 +23473,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Sheba Longevity Center": {
@@ -23225,6 +23482,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Relaxelf- The Emotional Regulation Platform": {
@@ -23233,6 +23491,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Mor Research Applications": {
@@ -23241,6 +23500,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:HaBait Shel Bar - Israel's Women's Cancer Association (RA)": {
@@ -23249,6 +23509,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Telesofia Medical": {
@@ -23257,6 +23518,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Leumit Start": {
@@ -23265,6 +23527,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:K2Ai": {
@@ -23273,6 +23536,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Amygdala": {
@@ -23281,6 +23545,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Head Habitat": {
@@ -23289,6 +23554,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Wotch": {
@@ -23297,6 +23563,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Wellplay": {
@@ -23305,6 +23572,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ISRAEL HEART SOCIETY": {
@@ -23313,6 +23581,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Eyecuracy": {
@@ -23321,6 +23590,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:مختبرات المدينة الطبية": {
@@ -23329,6 +23599,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Sheba Negev": {
@@ -23337,6 +23608,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:InnoWolfson- Research & Innovation Authority": {
@@ -23345,6 +23617,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Keheala": {
@@ -23353,6 +23626,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Levana.ai": {
@@ -23361,6 +23635,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:The Samueli Integrative Cancer Pioneering Institute": {
@@ -23369,6 +23644,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Israeli Medical Association": {
@@ -23377,6 +23653,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Geha Innovation Center": {
@@ -23385,6 +23662,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Anxiio": {
@@ -23393,6 +23671,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:JHMedical": {
@@ -23401,6 +23680,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:CatAI": {
@@ -23409,6 +23689,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Betteryou": {
@@ -23417,6 +23698,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Imagine Bio": {
@@ -23425,6 +23707,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Manor Group": {
@@ -23433,6 +23716,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:EMO2YOU": {
@@ -23441,6 +23725,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:AMIT Care": {
@@ -23449,6 +23734,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Rescue - Instant Help When You Need It": {
@@ -23457,6 +23743,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:OmnySense": {
@@ -23465,6 +23752,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MOR -  Medical Centers": {
@@ -23473,6 +23761,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Atvisor": {
@@ -23481,6 +23770,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:OPERATING TOGETHER": {
@@ -23489,6 +23779,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Israeli National Academy of Science in Medicine": {
@@ -23497,6 +23788,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:AVAMind": {
@@ -23505,6 +23797,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Squadron 325 טייסת": {
@@ -23513,6 +23806,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:SAHAR-Online Mental Support": {
@@ -23521,6 +23815,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Monitor Innovative Telemedicine": {
@@ -23529,6 +23824,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:JoyMee": {
@@ -23537,6 +23833,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:CureFacts": {
@@ -23545,6 +23842,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Istishari Arab Hospital": {
@@ -23553,6 +23851,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ARHIMOTION": {
@@ -23561,6 +23860,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Clinical Research Center of Tel Aviv": {
@@ -23569,6 +23869,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Kalir Israel": {
@@ -23577,6 +23878,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:HealthONE – Israel Center for Healthcare Innovation and Collaboration": {
@@ -23585,6 +23887,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:IMFA - Integrative Medicine For All": {
@@ -23593,6 +23896,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:LONGEVIX": {
@@ -23601,6 +23905,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:BAYIT CHAM": {
@@ -23609,6 +23914,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ShizimVS": {
@@ -23617,6 +23923,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:QualiGene Ltd. - Proficiency Testing for Molecular Diagnostic Laboratories": {
@@ -23625,6 +23932,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Shoenbrun Acadmic Nursing School (Ichilov)": {
@@ -23633,6 +23941,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Voiceover Israel - הקול שבפנים": {
@@ -23641,6 +23950,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MediSparks (acquired)": {
@@ -23649,6 +23959,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Global Healthcare Direct": {
@@ -23657,6 +23968,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:PreSee": {
@@ -23665,6 +23977,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:PrevisionDX": {
@@ -23673,6 +23986,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ManageMed": {
@@ -23681,6 +23995,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Artisan Sonics": {
@@ -23689,6 +24004,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:EMASMED": {
@@ -23697,6 +24013,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:KetaMind Israel": {
@@ -23705,6 +24022,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Aprinove": {
@@ -23713,6 +24031,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Sensible Labs": {
@@ -23721,6 +24040,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Medisafe medical tourism": {
@@ -23729,6 +24049,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:CliniCult": {
@@ -23737,6 +24058,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Dror LaNefesh Israel": {
@@ -23745,6 +24067,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Plexidoc": {
@@ -23753,6 +24076,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Help Plus (Help+)": {
@@ -23761,6 +24085,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Liv": {
@@ -23769,6 +24094,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Ezra Le'Marpeh by Rabbi Firer": {
@@ -23777,6 +24103,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Goaceit": {
@@ -23785,6 +24112,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Innovito MD": {
@@ -23793,6 +24121,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Med2Cast": {
@@ -23801,6 +24130,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:DoQme": {
@@ -23809,6 +24139,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Bloomlist 🇮🇱": {
@@ -23817,6 +24148,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Toch Creative": {
@@ -23825,6 +24157,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Theranote": {
@@ -23833,6 +24166,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ARIEL LABORATOIRE": {
@@ -23841,6 +24175,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Yisheng9.com": {
@@ -23849,6 +24184,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:inivee": {
@@ -23857,6 +24193,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Healife Systems": {
@@ -23865,6 +24202,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Cognitive Behavioral Therapy (LI) טיפול קוגניטיבי התנהגותי": {
@@ -23873,6 +24211,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:DiaHeroes": {
@@ -23881,6 +24220,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Innoccu": {
@@ -23889,6 +24229,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:FlowPed Ltd": {
@@ -23897,6 +24238,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:S.L Medical&Nursing": {
@@ -23905,6 +24247,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:TherapyAlly": {
@@ -23913,6 +24256,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:GADY Group": {
@@ -23921,6 +24265,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Home care stack - Hacking COVID-19": {
@@ -23929,6 +24274,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Friends of the Edith Wolfson Medical Center": {
@@ -23937,6 +24283,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:YallaDoctors": {
@@ -23945,6 +24292,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Goodha": {
@@ -23953,6 +24301,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Mindomics": {
@@ -23961,6 +24310,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Managemed-Future-Hospital": {
@@ -23969,6 +24319,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:קונסיליום - מומחים בליווי רפואי - Consilium": {
@@ -23977,6 +24328,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Bikurim": {
@@ -23985,6 +24337,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Neurobica": {
@@ -23993,6 +24346,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Carenet IL": {
@@ -24001,6 +24355,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:VertiGoes": {
@@ -24009,6 +24364,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:HOBar": {
@@ -24017,6 +24373,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:TechCare Ventures": {
@@ -24025,6 +24382,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:One on One - Your Home in the World of Therapy": {
@@ -24033,6 +24391,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Loving Lions": {
@@ -24041,6 +24400,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ThetaFlow": {
@@ -24049,6 +24409,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Dr. Avi Ohayon": {
@@ -24057,6 +24418,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Play & Reality": {
@@ -24065,6 +24427,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Dorot Geriatric Centre": {
@@ -24073,6 +24436,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Spokoino.me": {
@@ -24081,6 +24445,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Vectorious Medical Technologies": {
@@ -24089,6 +24454,15 @@ window.RADAR_DATA = {
    ],
    "open_total": 1,
    "jobs": [],
+   "others": [
+    {
+     "title": "DevOps Engineer",
+     "url": "https://il.linkedin.com/jobs/view/devops-engineer-at-vectorious-medical-technologies-4478097565",
+     "location": "Tel Aviv District, Israel",
+     "date": "2026-10-11",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:Q Core Medical Ltd.": {
@@ -24097,6 +24471,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MST - Medical Surgery Technologies": {
@@ -24105,6 +24480,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Vensica Medical": {
@@ -24113,6 +24489,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:DALI Medical Devices": {
@@ -24121,6 +24498,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Tzamal Medical Group": {
@@ -24129,6 +24507,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Oxitone Medical": {
@@ -24137,6 +24516,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Healium Medical": {
@@ -24145,6 +24525,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Laminate Medical Technologies Ltd.": {
@@ -24153,6 +24534,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Perflow Medical": {
@@ -24161,6 +24543,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Estar Medical": {
@@ -24169,6 +24552,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:EyeYon Medical": {
@@ -24177,6 +24561,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Ornim Medical": {
@@ -24185,6 +24570,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Stratasys Medical": {
@@ -24193,6 +24579,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Sealantium Medical": {
@@ -24201,6 +24588,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Restore Medical": {
@@ -24209,6 +24597,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Sensible Medical Innovations Ltd.": {
@@ -24217,6 +24606,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Synchrony Medical": {
@@ -24225,6 +24615,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ClearCut Medical Ltd.": {
@@ -24233,6 +24624,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Append Medical": {
@@ -24241,6 +24633,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:IVT Medical Ltd.": {
@@ -24249,6 +24642,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:VVT Medical": {
@@ -24257,6 +24651,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Exero Medical": {
@@ -24265,6 +24660,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ART MEDICAL Ltd.": {
@@ -24273,6 +24669,22 @@ window.RADAR_DATA = {
    ],
    "open_total": 2,
    "jobs": [],
+   "others": [
+    {
+     "title": "Mechanical Engineer",
+     "url": "https://il.linkedin.com/jobs/view/mechanical-engineer-at-art-medical-ltd-4475411951",
+     "location": "Netanya, Center District, Israel",
+     "date": "2026-10-07",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "מרכיב/ה מכני/ת",
+     "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A8%D7%9B%D7%99%D7%91-%D7%94-%D7%9E%D7%9B%D7%A0%D7%99-%D7%AA-at-art-medical-ltd-4473758986",
+     "location": "Netanya, Center District, Israel",
+     "date": "2026-09-30",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:EndoGI Medical": {
@@ -24281,6 +24693,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:CAPS Medical": {
@@ -24289,6 +24702,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Sela Medical Ltd.": {
@@ -24297,6 +24711,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:EARWAYS Medical Ltd.": {
@@ -24305,6 +24720,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Valve Medical": {
@@ -24313,6 +24729,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Flight Medical Innovations Ltd.": {
@@ -24321,6 +24738,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:GTI Medical Ltd": {
@@ -24329,6 +24747,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:SMART Medical Systems LTD.": {
@@ -24337,6 +24756,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Aerotel Medical Systems": {
@@ -24345,6 +24765,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:NINA Medical": {
@@ -24353,6 +24774,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:NI Medical": {
@@ -24361,6 +24783,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Sinusafe Medical": {
@@ -24369,6 +24792,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Gad Medical": {
@@ -24377,6 +24801,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:PhotoPill Medical": {
@@ -24385,6 +24810,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Neopharm Medical Supplies": {
@@ -24393,6 +24819,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Snipe Medical": {
@@ -24401,6 +24828,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Eternium Medical": {
@@ -24409,6 +24837,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:R-Cure Medical Ltd.": {
@@ -24417,6 +24846,15 @@ window.RADAR_DATA = {
    ],
    "open_total": 1,
    "jobs": [],
+   "others": [
+    {
+     "title": "פיזיותרפיסט/ית",
+     "url": "https://il.linkedin.com/jobs/view/%D7%A4%D7%99%D7%96%D7%99%D7%95%D7%AA%D7%A8%D7%A4%D7%99%D7%A1%D7%98-%D7%99%D7%AA-at-r-cure-medical-ltd-4478972929",
+     "location": "Lod, Center District, Israel",
+     "date": "2026-10-21",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:IDEA Bio-Medical": {
@@ -24425,6 +24863,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MICA AI Medical": {
@@ -24433,6 +24872,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Gil Medical Group Ltd.": {
@@ -24441,6 +24881,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Pylon Medical": {
@@ -24449,6 +24890,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Paieon Medical": {
@@ -24457,6 +24899,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Eximo Medical": {
@@ -24465,6 +24908,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Matskin Medical Devices LTD": {
@@ -24473,6 +24917,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:E-Motion Medical Ltd": {
@@ -24481,6 +24926,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Reborn Medical": {
@@ -24489,6 +24935,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Focal Medical Technology LTD.": {
@@ -24497,6 +24944,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Biop Medical Ltd.": {
@@ -24505,6 +24953,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ALTHEA MEDICAL LTD": {
@@ -24513,6 +24962,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ClearMargin Medical LTD": {
@@ -24521,6 +24971,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:RMD - Rose Medical Device": {
@@ -24529,6 +24980,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Discover Medical Devices Ltd.": {
@@ -24537,6 +24989,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:BeWeld Medical": {
@@ -24545,6 +24998,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:in2 By Virility Medical": {
@@ -24553,6 +25007,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:TINGO MEDICAL LTD": {
@@ -24561,6 +25016,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Actics Medical": {
@@ -24569,6 +25025,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MDR&D 2021- Medical Device R&D Summit": {
@@ -24577,6 +25034,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:TRILIO - Medical": {
@@ -24585,6 +25043,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Kudu Medical Technologies": {
@@ -24593,6 +25052,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Voyager Medical Research": {
@@ -24601,6 +25061,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Lensy Medical": {
@@ -24609,6 +25070,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:AnaCure Medical": {
@@ -24617,6 +25079,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Galaxy Medical Tecnologies Ltd": {
@@ -24625,6 +25088,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Chemitec - Advanced Medical Solutions": {
@@ -24633,6 +25097,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Insuline Medical": {
@@ -24641,6 +25106,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:AL-RAD Medical": {
@@ -24649,6 +25115,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Triticum Medical": {
@@ -24657,6 +25124,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Avnet Medical Equipment Ltd.": {
@@ -24665,6 +25133,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:SetBone Medical": {
@@ -24673,6 +25142,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:BSP Medical": {
@@ -24681,6 +25151,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Dimedico Medical Technologies Ltd.": {
@@ -24689,6 +25160,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:HM Medical Solution": {
@@ -24697,6 +25169,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Maksons Medical": {
@@ -24705,6 +25178,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Yehonatan Medical": {
@@ -24713,6 +25187,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Dimoveo Medical": {
@@ -24721,6 +25196,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Beaty - By Medical Feedback Technologies Ltd": {
@@ -24729,6 +25205,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Renalyte Medical": {
@@ -24737,6 +25214,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:CORSENS Medical": {
@@ -24745,6 +25223,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Pythagoras Medical Ltd.": {
@@ -24753,6 +25232,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Under Pressure Medical ltd.": {
@@ -24761,6 +25241,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Peak Medical Ltd": {
@@ -24769,6 +25250,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:HumanTouch Surgical": {
@@ -24777,6 +25259,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:LapSpace Medical": {
@@ -24785,6 +25268,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Nanox Vision": {
@@ -24793,6 +25277,36 @@ window.RADAR_DATA = {
    ],
    "open_total": 4,
    "jobs": [],
+   "others": [
+    {
+     "title": "Assistant Controller",
+     "url": "https://il.linkedin.com/jobs/view/assistant-controller-at-nanox-vision-4481566543",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-20",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "DevOps Engineer",
+     "url": "https://il.linkedin.com/jobs/view/devops-engineer-at-nanox-vision-4470995085",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-09-23",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Senior Software Developer",
+     "url": "https://il.linkedin.com/jobs/view/senior-software-developer-at-nanox-vision-4462895035",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-09-03",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Junior Software Developer",
+     "url": "https://il.linkedin.com/jobs/view/junior-software-developer-at-nanox-vision-4462872969",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-09-03",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:Pi-Cardia": {
@@ -24801,6 +25315,29 @@ window.RADAR_DATA = {
    ],
    "open_total": 3,
    "jobs": [],
+   "others": [
+    {
+     "title": "Regulatory Affairs Specialist",
+     "url": "https://il.linkedin.com/jobs/view/regulatory-affairs-specialist-at-pi-cardia-4463814561",
+     "location": "Rehovot, Center District, Israel",
+     "date": "2026-10-15",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Controller",
+     "url": "https://il.linkedin.com/jobs/view/controller-at-pi-cardia-4482935546",
+     "location": "Rehovot, Center District, Israel",
+     "date": "2026-10-26",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "QC Technician",
+     "url": "https://il.linkedin.com/jobs/view/qc-technician-at-pi-cardia-4446739613",
+     "location": "Rehovot, Center District, Israel",
+     "date": "2026-10-15",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:Momentis Surgical™": {
@@ -24809,6 +25346,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Neurolief": {
@@ -24817,6 +25355,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:CorNeat Vision": {
@@ -24825,6 +25364,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Noraly Medical": {
@@ -24833,6 +25373,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Physio-Logic Ltd.": {
@@ -24841,6 +25382,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:EyeControl": {
@@ -24849,6 +25391,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Inovytec": {
@@ -24856,7 +25399,16 @@ window.RADAR_DATA = {
     "LinkedIn"
    ],
    "open_total": 1,
-   "jobs": [],
+   "jobs": [
+    {
+     "title": "Sales Operations Specialist",
+     "url": "https://il.linkedin.com/jobs/view/sales-operations-specialist-at-inovytec-4483082096",
+     "location": "Raanana, Center District, Israel",
+     "date": "2026-10-29",
+     "source": "LinkedIn"
+    }
+   ],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Anatomy Medical Technologies": {
@@ -24865,6 +25417,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ProIV Medical": {
@@ -24873,6 +25426,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Laserlux Medical ltd": {
@@ -24881,6 +25435,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Longan Medical Ltd.": {
@@ -24889,6 +25444,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Synergy3DMed": {
@@ -24897,6 +25453,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Quintra Medical": {
@@ -24905,6 +25462,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Bioxtreme Rehabilitation Robotics": {
@@ -24913,6 +25471,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Shell-Case Ltd": {
@@ -24921,6 +25480,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MEDX Xelerator LP": {
@@ -24929,6 +25489,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Radiaction Ltd.": {
@@ -24937,6 +25498,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Magna Mater Medical": {
@@ -24945,6 +25507,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Inspira Technologies": {
@@ -24954,6 +25517,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MENIMED Medical": {
@@ -24962,6 +25526,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Meir-Roz Medical": {
@@ -24970,6 +25535,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Sarel Medical Equipment and Medicine Services": {
@@ -24978,6 +25544,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:AH2I Medical Group": {
@@ -24986,6 +25553,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Techsomed": {
@@ -24994,6 +25562,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MobileODT": {
@@ -25002,6 +25571,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:R.S NESS Group - Solutions For Life Science Companies": {
@@ -25010,6 +25580,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:VeinWay Ltd.": {
@@ -25018,6 +25589,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Israel": {
@@ -25026,6 +25598,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:B. Medical Logistics B.M.L": {
@@ -25034,6 +25607,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:VITALERTER": {
@@ -25042,6 +25616,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Pollogen": {
@@ -25050,6 +25625,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Bendit Technologies": {
@@ -25058,6 +25634,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:PathKeeper": {
@@ -25066,6 +25643,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:New Phase": {
@@ -25074,6 +25652,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:INNOVENTRIC": {
@@ -25082,6 +25661,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:CartiHeal": {
@@ -25090,6 +25670,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MedHub-AI": {
@@ -25098,6 +25679,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:EZbra": {
@@ -25106,6 +25688,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:RevitalVision": {
@@ -25114,6 +25697,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:AMI Technologies": {
@@ -25122,6 +25706,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:CardioVia": {
@@ -25130,6 +25715,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:CRIL Tech": {
@@ -25138,6 +25724,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:P.Square Medical Ltd.": {
@@ -25146,6 +25733,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:BDR Group": {
@@ -25154,6 +25742,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Picodya": {
@@ -25162,6 +25751,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Gamida Ltd.": {
@@ -25170,6 +25760,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Trupharm Ltd.": {
@@ -25178,6 +25769,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Orimed GTD": {
@@ -25186,6 +25778,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Exalenz Bioscience Ltd.": {
@@ -25194,6 +25787,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Luminera LTD": {
@@ -25202,6 +25796,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:NeuroAudit": {
@@ -25210,6 +25805,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:OrSense": {
@@ -25218,6 +25814,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Sanoculis Ltd.": {
@@ -25226,6 +25823,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Nanopass Technologies Ltd.": {
@@ -25234,6 +25832,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Curespec": {
@@ -25242,6 +25841,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Dr. David Yakobi- Cardiac Surgeon / Medical Consultant": {
@@ -25250,6 +25850,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ATLASense Biomed": {
@@ -25258,6 +25859,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Levant": {
@@ -25266,6 +25868,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:CASTOMADE": {
@@ -25274,6 +25877,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:S.T International Ophthalmic Lenses": {
@@ -25282,6 +25886,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:LuminX": {
@@ -25290,6 +25895,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Medisim Ltd.": {
@@ -25298,6 +25904,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Tonson-Labs": {
@@ -25306,6 +25913,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Hospitech Respiration Ltd.": {
@@ -25314,6 +25922,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Medassist Private Medical Services": {
@@ -25322,6 +25931,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:HealthWatch Technologies": {
@@ -25330,6 +25940,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Core Scientific Creations Ltd.": {
@@ -25338,6 +25949,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Amos Gazit Ltd.": {
@@ -25346,6 +25958,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Body Space Medical": {
@@ -25354,6 +25967,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:SignaLife": {
@@ -25362,6 +25976,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:SILBERMANN": {
@@ -25370,6 +25985,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:CTS Dental Israel": {
@@ -25378,6 +25994,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:M.R.C Ltd-Laboratory Equipment": {
@@ -25386,6 +26003,15 @@ window.RADAR_DATA = {
    ],
    "open_total": 1,
    "jobs": [],
+   "others": [
+    {
+     "title": "איש/אשת מכירות שטח מתחיל/ה (Junior) – ציוד מדעי ומעבדתי",
+     "url": "https://il.linkedin.com/jobs/view/%D7%90%D7%99%D7%A9-%D7%90%D7%A9%D7%AA-%D7%9E%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%A9%D7%98%D7%97-%D7%9E%D7%AA%D7%97%D7%99%D7%9C-%D7%94-junior-%E2%80%93-%D7%A6%D7%99%D7%95%D7%93-%D7%9E%D7%93%D7%A2%D7%99-%D7%95%D7%9E%D7%A2%D7%91%D7%93%D7%AA%D7%99-at-m-r-c-ltd-laboratory-equipment-4481440288",
+     "location": "Holon, Tel Aviv District, Israel",
+     "date": "2026-10-26",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:TavTech, Ltd": {
@@ -25394,6 +26020,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Mediplast Sterilization Services by Novolog": {
@@ -25402,6 +26029,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Equanimity AI": {
@@ -25410,6 +26038,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Cellenis": {
@@ -25418,6 +26047,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:NeoraVision": {
@@ -25426,6 +26056,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Symbiosis": {
@@ -25434,6 +26065,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:BesTech Ltd.": {
@@ -25442,6 +26074,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Al Shaker Scientific u0026 Medical Supplies Co": {
@@ -25450,6 +26083,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Amitai": {
@@ -25458,6 +26092,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:NLT SPINE": {
@@ -25466,6 +26101,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Inspir Labs": {
@@ -25474,6 +26110,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:PhenoTA": {
@@ -25482,6 +26119,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:EndoWays": {
@@ -25490,6 +26128,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Headovations": {
@@ -25498,6 +26137,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Active Lasers": {
@@ -25506,6 +26146,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:CoreBone": {
@@ -25514,6 +26155,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:AdOM Advanced Optical Technologies Ltd.": {
@@ -25522,6 +26164,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:EndoPulse Ltd.": {
@@ -25530,6 +26173,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:I.C.S Integrity Consulting Services": {
@@ -25538,6 +26182,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:LensFree": {
@@ -25546,6 +26191,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:LINE-A Technologies": {
@@ -25554,6 +26200,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:VVT Med Ltd.": {
@@ -25562,6 +26209,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Step of Mind ltd": {
@@ -25570,6 +26218,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Bio ReFine Ltd.": {
@@ -25578,6 +26227,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Magnetics Ltd.": {
@@ -25586,6 +26236,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:TinnitX": {
@@ -25594,6 +26245,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Cassit": {
@@ -25602,6 +26254,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:JewelSplint": {
@@ -25610,6 +26263,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:3Dsil": {
@@ -25618,6 +26272,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:H.R.Z. Software Services LTD": {
@@ -25626,6 +26281,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Orcamed": {
@@ -25634,6 +26290,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:LDP Consulting": {
@@ -25642,6 +26299,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:emsight ltd": {
@@ -25650,6 +26308,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Nephronyx": {
@@ -25658,6 +26317,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:oggii.": {
@@ -25666,6 +26326,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:SinoMedIs Ltd": {
@@ -25674,6 +26335,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Medi-Rom": {
@@ -25682,6 +26344,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Rafimed Ltd.": {
@@ -25690,6 +26353,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:UNFO Med Ltd.": {
@@ -25698,6 +26362,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:NOHAYO Ltd": {
@@ -25706,6 +26371,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:SYBIONIX": {
@@ -25714,6 +26380,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Mediseb Ltd.": {
@@ -25722,6 +26389,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Blueyes": {
@@ -25730,6 +26398,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Yakar Engineering": {
@@ -25738,6 +26407,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Neurokeeper": {
@@ -25746,6 +26416,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MTRE Advanced Technologies Ltd.": {
@@ -25754,6 +26425,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:S.L.P. ltd.": {
@@ -25762,6 +26434,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Alviv Laser Solutions": {
@@ -25770,6 +26443,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Prime Medics LTD Israel": {
@@ -25778,6 +26452,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:qualityworks.": {
@@ -25786,6 +26461,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:eve medics": {
@@ -25794,6 +26470,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:T. Golan Technologies Ltd.": {
@@ -25802,6 +26479,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Accurate Studio": {
@@ -25810,6 +26488,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ASAP View": {
@@ -25818,6 +26497,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:TREMCO Rubber & Plastic Products": {
@@ -25826,6 +26506,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:QABOOST": {
@@ -25834,6 +26515,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:KeyMedic": {
@@ -25842,6 +26524,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Aerotel Ltd": {
@@ -25850,6 +26533,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Fotona Israel": {
@@ -25858,6 +26542,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ACS med - Advanced Customized Solutions": {
@@ -25866,6 +26551,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:I.M.S DISTRIBUTORS": {
@@ -25874,6 +26560,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:RegulogPlus (Medical Device)": {
@@ -25882,6 +26569,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Gamidor Diagnostics": {
@@ -25890,6 +26578,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:POCARED Diagnostics Ltd.": {
@@ -25898,6 +26587,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ENCO Scientific Services and Diagnostics": {
@@ -25906,6 +26596,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:SANA Diagnostics LTD": {
@@ -25914,6 +26605,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Stabilix AI": {
@@ -25922,6 +26614,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Morpheus.AI": {
@@ -25930,6 +26623,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:2Care - 24\\7 AI supervision for your elderly & caregivers": {
@@ -25938,6 +26632,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Serenus.AI": {
@@ -25946,6 +26641,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Maverick Medical AI": {
@@ -25954,6 +26650,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Bookit.ai": {
@@ -25962,6 +26659,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Haya AI": {
@@ -25970,6 +26668,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:SHL Telemedicine": {
@@ -25978,6 +26677,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Elfi-Tech": {
@@ -25986,6 +26686,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Vaica": {
@@ -25994,6 +26695,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Commwell Research & Development": {
@@ -26002,6 +26704,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Da-Ta Biotech Ltd": {
@@ -26010,6 +26713,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ImPact Biotech": {
@@ -26018,6 +26722,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:DenovAI Biotech": {
@@ -26026,6 +26731,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:BioLink - TAU Biotech Club": {
@@ -26034,6 +26740,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Restart Biotech Ltd": {
@@ -26042,6 +26749,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ADRES Int'l Biotech Consultation & Execution": {
@@ -26050,6 +26758,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Oligo Biotech Ltd.": {
@@ -26058,6 +26767,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Weizmann Biotech Club": {
@@ -26066,6 +26776,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:HBI BIOTECH SCIENCES": {
@@ -26074,6 +26785,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Teva Pharmaceuticals": {
@@ -26081,7 +26793,136 @@ window.RADAR_DATA = {
     "LinkedIn"
    ],
    "open_total": 18,
-   "jobs": [],
+   "jobs": [
+    {
+     "title": "ERP & Commercial Applications IT Team Lead",
+     "url": "https://il.linkedin.com/jobs/view/erp-commercial-applications-it-team-lead-at-teva-pharmaceuticals-4455198223",
+     "location": "Shoham, Center District, Israel",
+     "date": "2026-08-16",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Global Program Associate Director (GPAD), Innovative Medicines Global Program leadership",
+     "url": "https://il.linkedin.com/jobs/view/global-program-associate-director-gpad-innovative-medicines-global-program-leadership-at-teva-pharmaceuticals-4463198772",
+     "location": "Netanya, Center District, Israel",
+     "date": "2026-09-04",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Director, Budgets and Forecasting",
+     "url": "https://il.linkedin.com/jobs/view/director-budgets-and-forecasting-at-teva-pharmaceuticals-4479077269",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-13",
+     "source": "LinkedIn"
+    }
+   ],
+   "others": [
+    {
+     "title": "Test Req",
+     "url": "https://il.linkedin.com/jobs/view/test-req-at-teva-pharmaceuticals-4478307876",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-11",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Product Manager",
+     "url": "https://il.linkedin.com/jobs/view/product-manager-at-teva-pharmaceuticals-4472779784",
+     "location": "Shoham, Center District, Israel",
+     "date": "2026-09-28",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Senior Director, HR Business Partner  Global Corporate Functions",
+     "url": "https://il.linkedin.com/jobs/view/senior-director-hr-business-partner-global-corporate-functions-at-teva-pharmaceuticals-4484972610",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-29",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Senior Manager, DMPK Project Leader",
+     "url": "https://il.linkedin.com/jobs/view/senior-manager-dmpk-project-leader-at-teva-pharmaceuticals-4484485432",
+     "location": "Netanya, Center District, Israel",
+     "date": "2026-10-28",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "אנליטיקאי/ת מעבדת חומרים",
+     "url": "https://il.linkedin.com/jobs/view/%D7%90%D7%A0%D7%9C%D7%99%D7%98%D7%99%D7%A7%D7%90%D7%99-%D7%AA-%D7%9E%D7%A2%D7%91%D7%93%D7%AA-%D7%97%D7%95%D7%9E%D7%A8%D7%99%D7%9D-at-teva-pharmaceuticals-4475534657",
+     "location": "Kfar Saba, Center District, Israel",
+     "date": "2026-10-05",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "AI Technical Lead",
+     "url": "https://il.linkedin.com/jobs/view/ai-technical-lead-at-teva-pharmaceuticals-4474563297",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-28",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Senior Manager, Medical Writing",
+     "url": "https://il.linkedin.com/jobs/view/senior-manager-medical-writing-at-teva-pharmaceuticals-4474799691",
+     "location": "Netanya, Center District, Israel",
+     "date": "2026-10-02",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "מחסנאי/ת לסל\"א",
+     "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%97%D7%A1%D7%A0%D7%90%D7%99-%D7%AA-%D7%9C%D7%A1%D7%9C-%D7%90-at-teva-pharmaceuticals-4445930424",
+     "location": "Shoham, Center District, Israel",
+     "date": "2026-07-27",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "מפעיל",
+     "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A4%D7%A2%D7%99%D7%9C-at-teva-pharmaceuticals-4464377655",
+     "location": "Kfar Saba, Center District, Israel",
+     "date": "2026-09-07",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "מפעיל.ה",
+     "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A4%D7%A2%D7%99%D7%9C-%D7%94-at-teva-pharmaceuticals-4480983189",
+     "location": "Kfar Saba, Center District, Israel",
+     "date": "2026-10-19",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "טכנאי/ת אוטומציה",
+     "url": "https://il.linkedin.com/jobs/view/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%AA-%D7%90%D7%95%D7%98%D7%95%D7%9E%D7%A6%D7%99%D7%94-at-teva-pharmaceuticals-4461037057",
+     "location": "Shoham, Center District, Israel",
+     "date": "2026-10-23",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "נציג/ה רפואית | אזור מרכז\\שרון",
+     "url": "https://il.linkedin.com/jobs/view/%D7%A0%D7%A6%D7%99%D7%92-%D7%94-%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%AA-%D7%90%D7%96%D7%95%D7%A8-%D7%9E%D7%A8%D7%9B%D7%96-%D7%A9%D7%A8%D7%95%D7%9F-at-teva-pharmaceuticals-4450246317",
+     "location": "Shoham, Center District, Israel",
+     "date": "2026-08-06",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "נציג/ה רפואית | החלפה לחל\"ד - אזור מרכז\\צפון",
+     "url": "https://il.linkedin.com/jobs/view/%D7%A0%D7%A6%D7%99%D7%92-%D7%94-%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%AA-%D7%94%D7%97%D7%9C%D7%A4%D7%94-%D7%9C%D7%97%D7%9C-%D7%93-%D7%90%D7%96%D7%95%D7%A8-%D7%9E%D7%A8%D7%9B%D7%96-%D7%A6%D7%A4%D7%95%D7%9F-at-teva-pharmaceuticals-4450260007",
+     "location": "Shoham, Center District, Israel",
+     "date": "2026-10-21",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Supply Service Associate",
+     "url": "https://il.linkedin.com/jobs/view/supply-service-associate-at-teva-pharmaceuticals-4434280856",
+     "location": "Kfar Saba, Center District, Israel",
+     "date": "2026-06-28",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "סטודנט\\ית תכנון ובקרה",
+     "url": "https://il.linkedin.com/jobs/view/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%99%D7%AA-%D7%AA%D7%9B%D7%A0%D7%95%D7%9F-%D7%95%D7%91%D7%A7%D7%A8%D7%94-at-teva-pharmaceuticals-4479826499",
+     "location": "Shoham, Center District, Israel",
+     "date": "2026-10-15",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:Tzamal Bio Pharma": {
@@ -26090,6 +26931,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Reinvent Pharma": {
@@ -26098,6 +26940,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MSICS Pharma": {
@@ -26106,6 +26949,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:InnoCan Pharma": {
@@ -26114,6 +26958,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Ravona Pharma": {
@@ -26122,6 +26967,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Dr. Samuelov Better Pharma": {
@@ -26130,6 +26976,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Nasus Pharma": {
@@ -26138,6 +26985,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Kamari Pharma": {
@@ -26146,6 +26994,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Levation Pharma, Ltd.": {
@@ -26154,6 +27003,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Pharma Israel": {
@@ -26162,6 +27012,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Pharma Tamar": {
@@ -26170,6 +27021,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:3R Pharma LTD": {
@@ -26178,6 +27030,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Medison Pharma": {
@@ -26185,7 +27038,80 @@ window.RADAR_DATA = {
     "LinkedIn"
    ],
    "open_total": 10,
-   "jobs": [],
+   "jobs": [
+    {
+     "title": "Director, Indirect Procurement & Facilities, Finance",
+     "url": "https://il.linkedin.com/jobs/view/director-indirect-procurement-facilities-finance-at-medison-pharma-4288811288",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-28",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Global Planning Director",
+     "url": "https://il.linkedin.com/jobs/view/global-planning-director-at-medison-pharma-4478899716",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-15",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Senior Director, Global Accounting, Finance",
+     "url": "https://il.linkedin.com/jobs/view/senior-director-global-accounting-finance-at-medison-pharma-4418856886",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-29",
+     "source": "LinkedIn"
+    }
+   ],
+   "others": [
+    {
+     "title": "Regulatory Affairs Specialist, Israel",
+     "url": "https://il.linkedin.com/jobs/view/regulatory-affairs-specialist-israel-at-medison-pharma-4478441569",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-14",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Senior Applications Specialist",
+     "url": "https://il.linkedin.com/jobs/view/senior-applications-specialist-at-medison-pharma-4477270088",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-11",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Quality Assurance Specialist | Pharma (Temporary Role)",
+     "url": "https://il.linkedin.com/jobs/view/quality-assurance-specialist-pharma-temporary-role-at-medison-pharma-4471095507",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-19",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Product Manager, Specialty, Israel",
+     "url": "https://il.linkedin.com/jobs/view/product-manager-specialty-israel-at-medison-pharma-4461315665",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-15",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Senior AI Enablement",
+     "url": "https://il.linkedin.com/jobs/view/senior-ai-enablement-at-medison-pharma-4466500695",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-28",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Senior Product Designer, Business Technology",
+     "url": "https://il.linkedin.com/jobs/view/senior-product-designer-business-technology-at-medison-pharma-4466105592",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-27",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Assistant Controller",
+     "url": "https://il.linkedin.com/jobs/view/assistant-controller-at-medison-pharma-4469620426",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-15",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:Mapi Pharma": {
@@ -26194,6 +27120,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:PHARMA C": {
@@ -26202,6 +27129,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:TRIAL•IN Pharma Ltd": {
@@ -26210,6 +27138,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Mybiotics Pharma LTD": {
@@ -26218,6 +27147,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:OWC Pharma": {
@@ -26226,6 +27156,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Pharma Clinical S.A.G (2003) Ltd.": {
@@ -26234,6 +27165,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Peritech Pharma": {
@@ -26242,6 +27174,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Calathea Pharma": {
@@ -26250,6 +27183,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Trigone Pharma": {
@@ -26258,6 +27192,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:CTG Pharma": {
@@ -26266,6 +27201,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Bionic Pharma": {
@@ -26274,6 +27210,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Biobis Pharma": {
@@ -26282,6 +27219,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Cornes Pharma": {
@@ -26290,6 +27228,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Wize Pharma": {
@@ -26298,6 +27237,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:BAIBYS™ Fertility": {
@@ -26306,6 +27246,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:FertilAI": {
@@ -26314,6 +27255,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Zotal": {
@@ -26322,6 +27264,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ORM Fertility Israel | פונדקאות בארה": {
@@ -26330,6 +27273,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:AIVF": {
@@ -26338,6 +27282,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Cocoa Cure Center, Israel": {
@@ -26346,6 +27291,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MFC Male Fertility Center": {
@@ -26354,6 +27300,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Alternative Pain Clinic in Memory of Dr. Rosa Kotlyar": {
@@ -26362,6 +27309,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Axiovale Life Sciences": {
@@ -26370,6 +27318,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:FertileSAFE Ltd": {
@@ -26378,6 +27327,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Eilei-Thyia": {
@@ -26386,6 +27336,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MFC Global": {
@@ -26394,6 +27345,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Lotus Femtech AI": {
@@ -26402,6 +27354,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Olympus BioProtect": {
@@ -26410,6 +27363,36 @@ window.RADAR_DATA = {
    ],
    "open_total": 4,
    "jobs": [],
+   "others": [
+    {
+     "title": "Research And Development Engineer",
+     "url": "https://il.linkedin.com/jobs/view/research-and-development-engineer-at-olympus-bioprotect-4458843358",
+     "location": "Netanya, Center District, Israel",
+     "date": "2026-10-25",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Production Engineer",
+     "url": "https://il.linkedin.com/jobs/view/production-engineer-at-olympus-bioprotect-4452236554",
+     "location": "Netanya, Center District, Israel",
+     "date": "2026-10-11",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Senior Device Quality Assurance Engineer",
+     "url": "https://il.linkedin.com/jobs/view/senior-device-quality-assurance-engineer-at-olympus-bioprotect-4465533754",
+     "location": "Netanya, Center District, Israel",
+     "date": "2026-10-11",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Production Planner",
+     "url": "https://il.linkedin.com/jobs/view/production-planner-at-olympus-bioprotect-4458843407",
+     "location": "Netanya, Center District, Israel",
+     "date": "2026-10-25",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:Compugen": {
@@ -26418,6 +27401,15 @@ window.RADAR_DATA = {
    ],
    "open_total": 1,
    "jobs": [],
+   "others": [
+    {
+     "title": "Computational Biologist",
+     "url": "https://il.linkedin.com/jobs/view/computational-biologist-at-compugen-4475645835",
+     "location": "Holon, Tel Aviv District, Israel",
+     "date": "2026-10-11",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:Isotopia Molecular Imaging ltd": {
@@ -26426,6 +27418,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Novartis Israel": {
@@ -26434,6 +27427,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Sight": {
@@ -26442,6 +27436,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Neopharm Group": {
@@ -26450,6 +27445,36 @@ window.RADAR_DATA = {
    ],
    "open_total": 4,
    "jobs": [],
+   "others": [
+    {
+     "title": "Product Manager",
+     "url": "https://il.linkedin.com/jobs/view/product-manager-at-neopharm-group-4482452658",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-22",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Procurement Manager",
+     "url": "https://il.linkedin.com/jobs/view/procurement-manager-at-neopharm-group-4482460059",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-22",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Safety Officer",
+     "url": "https://il.linkedin.com/jobs/view/safety-officer-at-neopharm-group-4482453581",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-22",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Chemical Sales Representative",
+     "url": "https://il.linkedin.com/jobs/view/chemical-sales-representative-at-neopharm-group-4482437968",
+     "location": "Israel",
+     "date": "2026-10-22",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:Neopharm Israel": {
@@ -26458,6 +27483,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Pangea Biomed": {
@@ -26466,6 +27492,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:1E Therapeutics": {
@@ -26474,6 +27501,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Schneider Children's Medical Center of Israel": {
@@ -26482,6 +27510,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:NeoTX Therapeutics LTD": {
@@ -26490,6 +27519,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:KinBio": {
@@ -26498,6 +27528,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:TargetGene Biotechnologies LTD": {
@@ -26506,6 +27537,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Nexentis Technologies": {
@@ -26514,6 +27546,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Biopharma Investment and Management": {
@@ -26522,6 +27555,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:RGL Research": {
@@ -26530,6 +27564,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Vidac Pharma": {
@@ -26538,6 +27573,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:NanoGhost": {
@@ -26546,6 +27582,15 @@ window.RADAR_DATA = {
    ],
    "open_total": 1,
    "jobs": [],
+   "others": [
+    {
+     "title": "Process Development Research Associate",
+     "url": "https://il.linkedin.com/jobs/view/process-development-research-associate-at-nanoghost-4435950370",
+     "location": "Netanya, Center District, Israel",
+     "date": "2026-07-10",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:Metabomed Ltd.": {
@@ -26554,6 +27599,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Vaxil Bio Ltd.": {
@@ -26562,6 +27608,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Infiniplex": {
@@ -26570,6 +27617,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ViruCure Therapeutics": {
@@ -26578,6 +27626,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:DeepOncology AI": {
@@ -26586,6 +27635,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Nanorobotics": {
@@ -26594,6 +27644,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Sheba International Division": {
@@ -26602,6 +27653,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Cancer Hope": {
@@ -26610,6 +27662,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Urology Department, Sheba Medical Center": {
@@ -26618,6 +27671,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Medinex": {
@@ -26626,6 +27680,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:AIEMD.ai": {
@@ -26634,6 +27689,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:NetwoRx Bio": {
@@ -26642,6 +27698,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Hiveomics": {
@@ -26650,6 +27707,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:medisracenter medical tourism": {
@@ -26658,6 +27716,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ThinkingBio": {
@@ -26666,6 +27725,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Metabomed": {
@@ -26674,6 +27734,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Smartomica Clinic": {
@@ -26682,6 +27743,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Medilis Systems ltd.": {
@@ -26690,6 +27752,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MetaBrain-BioSystesms": {
@@ -26698,6 +27761,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Future MD Solutions": {
@@ -26706,6 +27770,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:eSelf AI (acquired by Kaltura)": {
@@ -26714,6 +27779,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:NeuroKaire": {
@@ -26722,6 +27788,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Mind Guard": {
@@ -26730,6 +27797,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Dive Health": {
@@ -26738,6 +27806,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MoodKnight by 4Girls, Ltd.": {
@@ -26746,6 +27815,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:SmartClinic קליניקה חכמה": {
@@ -26754,6 +27824,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Day21": {
@@ -26762,6 +27833,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:The Red Swan - Universal natural medicine": {
@@ -26770,6 +27842,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:בואו Come Together": {
@@ -26778,6 +27851,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Vision Elements": {
@@ -26786,6 +27860,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Algotec": {
@@ -26794,6 +27869,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:QART Medical": {
@@ -26802,6 +27878,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:RTC-Vision Ltd.": {
@@ -26810,6 +27887,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Virusight Diagnostic": {
@@ -26818,6 +27896,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Spectralics": {
@@ -26826,6 +27905,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Knell Family Institute for Artificial Intelligence": {
@@ -26834,6 +27914,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Sagol Brain Institute": {
@@ -26842,6 +27923,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Getter Bio Med": {
@@ -26850,6 +27932,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Deep Vision Systems": {
@@ -26858,6 +27941,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Ardon Medical Equipment Ltd": {
@@ -26866,6 +27950,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:RF With Care": {
@@ -26874,6 +27959,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:SAMPL Lab": {
@@ -26882,6 +27968,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Zebrafish community IDEA Bio-Medical": {
@@ -26890,6 +27977,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Niev Pacific Connections": {
@@ -26898,6 +27986,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:PacsSee Imaging Platforms Ltd.": {
@@ -26906,6 +27995,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MedSof-Imaging": {
@@ -26914,6 +28004,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:BOARDTECH-LTD": {
@@ -26922,6 +28013,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Medgate Global": {
@@ -26930,6 +28022,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Offner Technologies": {
@@ -26938,6 +28031,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Dentstorm Ltd.": {
@@ -26946,6 +28040,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:3D Surgical Center": {
@@ -26954,6 +28049,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:OCON Therapeutics": {
@@ -26962,6 +28058,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MediWound": {
@@ -26970,6 +28067,29 @@ window.RADAR_DATA = {
    ],
    "open_total": 3,
    "jobs": [],
+   "others": [
+    {
+     "title": "QC Team Leader",
+     "url": "https://il.linkedin.com/jobs/view/qc-team-leader-at-mediwound-4477564882",
+     "location": "Yavne, Center District, Israel",
+     "date": "2026-10-21",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Pharmaceutical R&D Scientist",
+     "url": "https://il.linkedin.com/jobs/view/pharmaceutical-r-d-scientist-at-mediwound-4479930519",
+     "location": "Yavne, Center District, Israel",
+     "date": "2026-10-18",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "QC Microbiologist (Maternity Cover)",
+     "url": "https://il.linkedin.com/jobs/view/qc-microbiologist-maternity-cover-at-mediwound-4480783317",
+     "location": "Yavne, Center District, Israel",
+     "date": "2026-10-22",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:Valtech Cardio": {
@@ -26978,6 +28098,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Phantom GI": {
@@ -26986,6 +28107,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:WoundClot": {
@@ -26994,6 +28116,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:XPlan": {
@@ -27002,6 +28125,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:PolyPid Ltd.": {
@@ -27010,6 +28134,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Med-Pro Co'​": {
@@ -27018,6 +28143,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Vvital Biomed Ltd.": {
@@ -27026,6 +28152,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Implay Technologies Ltd - Dental Implants and Accessories Manufacturer": {
@@ -27034,6 +28161,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:ClickDent": {
@@ -27042,6 +28170,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Dr Zubery - dental clinic": {
@@ -27050,6 +28179,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Magnolia Aesthetics": {
@@ -27058,6 +28188,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Melav": {
@@ -27066,6 +28197,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Dr. Eidelman's Tel Aviv Dental Clinic": {
@@ -27074,6 +28206,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MediSale": {
@@ -27082,6 +28215,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:Mediclase": {
@@ -27090,6 +28224,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "c:MediGlow IL": {
@@ -27098,6 +28233,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Peregrine Ventures": {
@@ -27106,6 +28242,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Triventures": {
@@ -27114,6 +28251,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:eHealth Ventures (eHV)": {
@@ -27122,6 +28260,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Vertex Ventures Israel": {
@@ -27130,6 +28269,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Shoni Health Ventures": {
@@ -27138,6 +28278,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Maverick Ventures Israel": {
@@ -27146,6 +28287,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Venture Capital": {
@@ -27154,6 +28296,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Giza Venture Capital": {
@@ -27162,6 +28305,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:MASTERKEY Venture Capital": {
@@ -27170,6 +28314,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:XT Venture Capital": {
@@ -27178,6 +28323,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Pushttie Venture Capital": {
@@ -27186,6 +28332,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Elements Venture Capital": {
@@ -27194,6 +28341,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:F2 Venture Capital": {
@@ -27202,6 +28350,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Capital Nature": {
@@ -27210,6 +28359,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Venture Capital Experts": {
@@ -27218,6 +28368,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:One Line Venture Capital": {
@@ -27226,6 +28377,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Private Equity & Venture Capital Club": {
@@ -27234,6 +28386,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:ITI Venture Capital Partners": {
@@ -27242,6 +28395,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Disruptive AI  Venture Capital": {
@@ -27250,6 +28404,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Aristagora Venture Capital": {
@@ -27258,6 +28413,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Entrée Capital": {
@@ -27266,6 +28422,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:TLV Partners": {
@@ -27274,6 +28431,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Qumra Capital": {
@@ -27282,6 +28440,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Aleph": {
@@ -27291,6 +28450,113 @@ window.RADAR_DATA = {
    ],
    "open_total": 112,
    "jobs": [],
+   "others": [
+    {
+     "title": "🎧 Account Manager - Spotify Ads",
+     "url": "https://jobs.lever.co/aleph/cc444fae-4b21-4983-8485-2a6a56f92181",
+     "location": "Bangkok, Thailand",
+     "date": "2026-10-20",
+     "source": "Lever"
+    },
+    {
+     "title": "🎧 China Export Agency Lead - Spotify Ads",
+     "url": "https://jobs.lever.co/aleph/38118f14-a3fe-4098-9700-e8e99830ab94",
+     "location": "Hong Kong",
+     "date": "2026-08-26",
+     "source": "Lever"
+    },
+    {
+     "title": "🎧 Senior Client Partner - Spotify Ads Sales",
+     "url": "https://jobs.lever.co/aleph/1f8862cd-ee4a-4937-bbff-de6dc67faf81",
+     "location": "Taguig, Philippines",
+     "date": "2026-06-02",
+     "source": "Lever"
+    },
+    {
+     "title": "🎧 Senior Client Partner - Spotify Advertising",
+     "url": "https://jobs.lever.co/aleph/0e97be39-b294-4fb8-b060-9b659402da23",
+     "location": "Bangkok, Thailand",
+     "date": "2026-10-20",
+     "source": "Lever"
+    },
+    {
+     "title": "🎧 Senior Client Partner - Spotify Advertising",
+     "url": "https://jobs.lever.co/aleph/1c93c4b7-dbab-4c0a-9012-dc71a43477f5",
+     "location": "Singapore",
+     "date": "2026-10-07",
+     "source": "Lever"
+    },
+    {
+     "title": "📌 Business Head, Pinterest Partnership (India)",
+     "url": "https://jobs.lever.co/aleph/75c9e74f-48f2-4bda-ac21-8b5e84e05ca0",
+     "location": "Mumbai, India",
+     "date": "2026-10-20",
+     "source": "Lever"
+    },
+    {
+     "title": "Account Manager - Microsoft Ads",
+     "url": "https://jobs.lever.co/aleph/88ab16c4-c831-439d-a198-14095e84ae69",
+     "location": "Warsaw, Poland",
+     "date": "2026-09-29",
+     "source": "Lever"
+    },
+    {
+     "title": "AI Tech and Data Privacy Associate Manager",
+     "url": "https://jobs.lever.co/aleph/55f5ff42-615a-42a4-a1f4-6e84ea8ff7d9",
+     "location": "Prague, Czech Republic",
+     "date": "2026-09-14",
+     "source": "Lever"
+    },
+    {
+     "title": "AI Tech and Data Privacy Associate Manager",
+     "url": "https://jobs.lever.co/aleph/7dfa6b0f-2810-48b3-aff1-82d29fea6ea7",
+     "location": "Athens, Greece",
+     "date": "2026-09-14",
+     "source": "Lever"
+    },
+    {
+     "title": "AI Tech and Data Privacy Associate Manager",
+     "url": "https://jobs.lever.co/aleph/896f6688-2eae-45fc-9aef-85e44eda39c8",
+     "location": "Ljubljana, Slovenia",
+     "date": "2026-09-30",
+     "source": "Lever"
+    },
+    {
+     "title": "AI Tech and Data Privacy Associate Manager",
+     "url": "https://jobs.lever.co/aleph/a8f87935-8dfa-4004-ab98-b4ec304c380e",
+     "location": "Bucharest, Romania",
+     "date": "2026-09-14",
+     "source": "Lever"
+    },
+    {
+     "title": "AI Tech and Data Privacy Associate Manager",
+     "url": "https://jobs.lever.co/aleph/ba84de0b-8f4d-454f-b9e4-af1c8d831b9a",
+     "location": "Warsaw, Poland",
+     "date": "2026-09-14",
+     "source": "Lever"
+    },
+    {
+     "title": "AI Tech and Data Privacy Associate Manager",
+     "url": "https://jobs.lever.co/aleph/c67f86f0-9d22-4e66-b34d-9813113b0cfc",
+     "location": "Budapest, Hungary",
+     "date": "2026-09-15",
+     "source": "Lever"
+    },
+    {
+     "title": "AI Tech and Data Privacy Associate Manager",
+     "url": "https://jobs.lever.co/aleph/e5a3551b-45c2-42cb-a5e4-11fd4ffdeeff",
+     "location": "Sofia, Bulgaria",
+     "date": "2026-09-15",
+     "source": "Lever"
+    },
+    {
+     "title": "Associate Campaign Manager",
+     "url": "https://jobs.lever.co/aleph/edaaf596-ff08-48b0-b8ed-a223fd9af913",
+     "location": "Mumbai, India",
+     "date": "2026-07-29",
+     "source": "Lever"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "v:iAngels": {
@@ -27299,6 +28565,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:aMoon Fund": {
@@ -27307,6 +28574,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Maniv": {
@@ -27315,6 +28583,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Red Dot Capital Partners": {
@@ -27323,6 +28592,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Pitango": {
@@ -27331,6 +28601,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Viola Ventures": {
@@ -27339,6 +28610,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Magma Venture Partners": {
@@ -27347,6 +28619,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Mensch Capital Partners": {
@@ -27355,6 +28628,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:PICO Venture Partners": {
@@ -27363,6 +28637,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Remagine Ventures": {
@@ -27371,6 +28646,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Fresh Fund": {
@@ -27379,6 +28655,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Hanaco Ventures": {
@@ -27387,6 +28664,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:RUNI Ventures": {
@@ -27395,6 +28673,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:ALIVE HealthTech Fund": {
@@ -27403,6 +28682,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:TPY Capital": {
@@ -27411,6 +28691,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Collider": {
@@ -27419,6 +28700,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:lool ventures": {
@@ -27427,6 +28709,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:VC Club": {
@@ -27435,6 +28718,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Amiti": {
@@ -27443,6 +28727,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:State of Mind Ventures (SOMV)": {
@@ -27451,6 +28736,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Infinity Equity Group": {
@@ -27459,6 +28745,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Horizon Capital": {
@@ -27467,6 +28754,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Mobilion Ventures": {
@@ -27475,6 +28763,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Millennium Food-Tech": {
@@ -27483,6 +28772,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:ISF Israel Secondary Fund": {
@@ -27491,6 +28781,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:2B.VC": {
@@ -27499,6 +28790,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:BuiltUp Ventures": {
@@ -27507,6 +28799,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:FinTLV Ventures": {
@@ -27515,6 +28808,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:TechAviv": {
@@ -27523,6 +28817,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Blockchain Capital Market Pulse": {
@@ -27531,6 +28826,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:New Era Capital Partners": {
@@ -27539,6 +28835,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Cockpit Innovation": {
@@ -27547,6 +28844,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Crescendo Venture Partners": {
@@ -27555,6 +28853,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Tal Ventures": {
@@ -27563,6 +28862,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:ZORA Ventures": {
@@ -27571,6 +28871,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:REACH Israel": {
@@ -27579,6 +28880,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Stratos Ventures": {
@@ -27587,6 +28889,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Genesis Partners": {
@@ -27595,6 +28898,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Kaedan Capital": {
@@ -27603,6 +28907,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Precede Technologies": {
@@ -27611,6 +28916,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:JAL Ventures Fund": {
@@ -27619,6 +28925,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:TAU VC Club": {
@@ -27627,6 +28934,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Sulis": {
@@ -27635,6 +28943,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Milk & Honey Ventures": {
@@ -27643,6 +28952,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Israel Startup Network": {
@@ -27651,6 +28961,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Saban Ventures": {
@@ -27659,6 +28970,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Peak Ventures": {
@@ -27667,6 +28979,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:i3 Equity Partners": {
@@ -27675,6 +28988,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:ADIR Capital": {
@@ -27683,6 +28997,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:DB Group Investments": {
@@ -27691,6 +29006,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Stardom Ventures": {
@@ -27699,6 +29015,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Kidron Capital Assets LP": {
@@ -27707,6 +29024,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Israel VC": {
@@ -27715,6 +29033,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Magenta Venture Partners": {
@@ -27723,6 +29042,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Menomadin Investments": {
@@ -27731,6 +29051,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Beyond ventures": {
@@ -27739,6 +29060,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:COLMAN VC Club": {
@@ -27747,6 +29069,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:TLVC - Tel Aviv Capital": {
@@ -27755,6 +29078,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Skywell Capital Partners": {
@@ -27763,6 +29087,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:HCS": {
@@ -27771,6 +29096,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Elevator Fund": {
@@ -27779,6 +29105,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Selah Ventures": {
@@ -27787,6 +29114,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Supersonic Capital": {
@@ -27795,6 +29123,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Malbec Ventures": {
@@ -27803,6 +29132,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:TARGET VENTURE": {
@@ -27811,6 +29141,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:NuVC": {
@@ -27819,6 +29150,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:ATOORO FUND": {
@@ -27827,6 +29159,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Samurai Incubate Inc (IL Branch)": {
@@ -27835,6 +29168,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Other Sources Energy Group (OSEG)": {
@@ -27843,6 +29177,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Aquagro Fund LP": {
@@ -27851,6 +29186,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Seyata Innovations": {
@@ -27859,6 +29195,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:SureTech Investments (TLV: STEC)": {
@@ -27867,6 +29204,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Unicorn Technologies - LP": {
@@ -27875,6 +29213,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Rimonim Agro Fund": {
@@ -27883,6 +29222,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Flag Capital": {
@@ -27891,6 +29231,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:FEAT Investments": {
@@ -27899,6 +29240,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Primavera Ventures": {
@@ -27907,6 +29249,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:4Tech Capital Ventures": {
@@ -27915,6 +29258,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Sabra Capital": {
@@ -27923,6 +29267,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Sarona Space": {
@@ -27931,6 +29276,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Almog Venture": {
@@ -27939,6 +29285,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Clear Future - Arabov Family Office": {
@@ -27947,6 +29294,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Sadot Innovation": {
@@ -27955,6 +29303,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Craft Capital": {
@@ -27963,6 +29312,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Agate Medical Investments Group": {
@@ -27971,6 +29321,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:AI10 Ventures": {
@@ -27979,6 +29330,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Rose Innovation": {
@@ -27987,6 +29339,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Final Ventures": {
@@ -27995,6 +29348,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:GN-Z11 Ventures": {
@@ -28003,6 +29357,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Israel Japan Fund": {
@@ -28011,6 +29366,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:HDI (Hawk Digital Innovation)": {
@@ -28019,6 +29375,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:RI.Group": {
@@ -28027,6 +29384,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Asor Capital": {
@@ -28035,6 +29393,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:RePlate Ventures": {
@@ -28043,6 +29402,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Europe-Israel Private Client Initiative": {
@@ -28051,6 +29411,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Medrica Ventures": {
@@ -28059,6 +29420,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:InovGate": {
@@ -28067,6 +29429,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Saragus Partners": {
@@ -28075,6 +29438,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Exponential Growth Partners": {
@@ -28083,6 +29447,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:SeedingSocial": {
@@ -28091,6 +29456,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:10/10": {
@@ -28099,6 +29465,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Bamboo Venture Partners": {
@@ -28107,6 +29474,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Motion Venture Partners": {
@@ -28115,6 +29483,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Elrom Ventures": {
@@ -28123,6 +29492,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Tatum Goodman & Associates": {
@@ -28131,6 +29501,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Meta3Ventures": {
@@ -28139,6 +29510,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:IVF Capital": {
@@ -28147,6 +29519,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Pecan Ventures": {
@@ -28155,6 +29528,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:TeamDiligent": {
@@ -28163,6 +29537,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Om Maya": {
@@ -28171,6 +29546,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Incede Ventures": {
@@ -28179,6 +29555,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Chess Capital & Consulting": {
@@ -28187,6 +29564,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Epic Endeavor": {
@@ -28195,6 +29573,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:------": {
@@ -28203,6 +29582,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Infundity": {
@@ -28211,6 +29591,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Light Saber Ventures": {
@@ -28219,6 +29600,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:MTD Ventures": {
@@ -28227,6 +29609,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Reassembly Point": {
@@ -28235,6 +29618,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:The Challenge Fund - Edgar II LP": {
@@ -28243,6 +29627,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Shefa Connect": {
@@ -28251,6 +29636,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:RBH Pioneers": {
@@ -28259,6 +29645,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:EitanCapital": {
@@ -28267,6 +29654,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Eigercom": {
@@ -28275,6 +29663,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Orot Luces": {
@@ -28283,6 +29672,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Toffee - Online Media Venture Studio": {
@@ -28291,6 +29681,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:ByondNetwork": {
@@ -28299,6 +29690,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:IN Venture": {
@@ -28307,6 +29699,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Israel Venture Network (IVN)": {
@@ -28315,6 +29708,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:UNIC Venture Studio": {
@@ -28323,6 +29717,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Venture On": {
@@ -28331,6 +29726,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Tmura - The Israeli Public Service Venture Fund": {
@@ -28339,6 +29735,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Coller Institute of Venture at Tel Aviv University": {
@@ -28347,6 +29744,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Retail Add-Venture": {
@@ -28355,6 +29753,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:KKN Venture Capital": {
@@ -28363,6 +29762,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Sinteza Venture Studio": {
@@ -28371,6 +29771,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Kātao Venture Partners": {
@@ -28379,6 +29780,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Zed Venture Partners": {
@@ -28387,6 +29789,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:GMT Venture": {
@@ -28395,6 +29798,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Lynx Venture Studio": {
@@ -28403,6 +29807,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Limitless Joint Venture": {
@@ -28411,6 +29816,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Startup Mastery Venture Studio": {
@@ -28419,6 +29825,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Cyrus Venture Partners": {
@@ -28427,6 +29834,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Team8": {
@@ -28434,12 +29842,111 @@ window.RADAR_DATA = {
     "LinkedIn"
    ],
    "open_total": 20,
-   "jobs": [
+   "jobs": [],
+   "others": [
+    {
+     "title": "Team8 Cyber Stealth Startup- Business Development Representative (BDR)",
+     "url": "https://il.linkedin.com/jobs/view/team8-cyber-stealth-startup-business-development-representative-bdr-at-team8-4436207648",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-07-06",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Team8-Cyber Startup, Senior Software Engineer",
+     "url": "https://il.linkedin.com/jobs/view/team8-cyber-startup-senior-software-engineer-at-team8-4370080963",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-02-08",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Team8 Stealth Cyber Startup - Founding Vulnerability Researcher",
+     "url": "https://il.linkedin.com/jobs/view/team8-stealth-cyber-startup-founding-vulnerability-researcher-at-team8-4472552585",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-01",
+     "source": "LinkedIn"
+    },
     {
      "title": "Team8 - Cybersecurity Business Development Manager",
      "url": "https://il.linkedin.com/jobs/view/team8-cybersecurity-business-development-manager-at-team8-4459753049",
      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
      "date": "2026-08-05",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Lumia Security- Senior Software Engineer",
+     "url": "https://il.linkedin.com/jobs/view/lumia-security-senior-software-engineer-at-team8-4472304442",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-09-30",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Solid- Senior Product Manager",
+     "url": "https://il.linkedin.com/jobs/view/solid-senior-product-manager-at-team8-4456689950",
+     "location": "Kfar Saba, Center District, Israel",
+     "date": "2026-08-23",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Solid- Applied AI Solutions Engineer",
+     "url": "https://il.linkedin.com/jobs/view/solid-applied-ai-solutions-engineer-at-team8-4465734291",
+     "location": "Kfar Saba, Center District, Israel",
+     "date": "2026-09-14",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Monogoto-Full Stack Developer",
+     "url": "https://il.linkedin.com/jobs/view/monogoto-full-stack-developer-at-team8-4327635116",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2025-11-20",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "FlowRx-  Product Lead",
+     "url": "https://il.linkedin.com/jobs/view/flowrx-product-lead-at-team8-4459753131",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-08-30",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Team8 Cyber Stealth Startup- Product Manager, SASE Infrastructure",
+     "url": "https://il.linkedin.com/jobs/view/team8-cyber-stealth-startup-product-manager-sase-infrastructure-at-team8-4451659907",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-08-11",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Team8- Financial Controller:  Maternity Leave Cover",
+     "url": "https://il.linkedin.com/jobs/view/team8-financial-controller-maternity-leave-cover-at-team8-4460959100",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-09-02",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Popai Health- Senior Product Manager",
+     "url": "https://il.linkedin.com/jobs/view/popai-health-senior-product-manager-at-team8-4463262257",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-09-08",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Team8 Stealth Mode Startup-Marketing Lead",
+     "url": "https://il.linkedin.com/jobs/view/team8-stealth-mode-startup-marketing-lead-at-team8-4437038775",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-07-08",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Reindeer- Software Engineer (Backend)",
+     "url": "https://il.linkedin.com/jobs/view/reindeer-software-engineer-backend-at-team8-4329951737",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-01-01",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Charm Security- Senior Backend Engineer – Platform",
+     "url": "https://il.linkedin.com/jobs/view/charm-security-senior-backend-engineer-%E2%80%93-platform-at-team8-4480791259",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-21",
      "source": "LinkedIn"
     }
    ],
@@ -28451,6 +29958,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:ICI Meeting December 6-8, 2026": {
@@ -28459,6 +29967,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Cukierman & Co. Life Sciences": {
@@ -28467,6 +29976,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Nevita Ltd.": {
@@ -28475,6 +29985,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:MESH Executive Solutions": {
@@ -28483,6 +29994,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:embARC Ventures": {
@@ -28491,6 +30003,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Gate Israel - China Business Center LTD": {
@@ -28499,6 +30012,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Rational Economic & Strategic Projects": {
@@ -28507,6 +30021,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Asfiro": {
@@ -28515,6 +30030,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:PreSense": {
@@ -28523,6 +30039,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Eisenberg Ventures": {
@@ -28531,6 +30048,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:The Net Profit Group": {
@@ -28539,6 +30057,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Mayeroff Menda": {
@@ -28547,6 +30066,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Spinach Angel Fund": {
@@ -28555,6 +30075,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:q Fund": {
@@ -28563,6 +30084,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:40RTY Fund": {
@@ -28571,6 +30093,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Gravity Climate Fund": {
@@ -28579,6 +30102,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Sky Fund": {
@@ -28587,6 +30111,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Iron Nation Fund": {
@@ -28595,6 +30120,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Greenlight Renewable Fund": {
@@ -28603,6 +30129,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:KDC Media Fund": {
@@ -28611,6 +30138,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Bricks Proptech Fund": {
@@ -28619,6 +30147,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:UIRD Fund": {
@@ -28627,6 +30156,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Finance3 Yield (DeFi) Fund": {
@@ -28635,6 +30165,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Ventures Fund": {
@@ -28643,6 +30174,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Incentive, Peregrine Ventures Incubator": {
@@ -28651,6 +30183,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Technological innovation incubator - The new approach": {
@@ -28659,6 +30192,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:ICO-Incubator": {
@@ -28667,6 +30201,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:REMODEL - Accelerator for SMEs": {
@@ -28675,6 +30210,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:EXODUS Accelerator HUB": {
@@ -28683,6 +30219,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:CannavateX Accelerator": {
@@ -28691,6 +30228,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:IDCX Studio Accelerator": {
@@ -28699,6 +30237,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Women of Startup Nation Accelerator": {
@@ -28707,6 +30246,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:ST-Up Accelerator": {
@@ -28715,6 +30255,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Ti-Space Career Accelerator": {
@@ -28723,6 +30264,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:HAC - Herzliya Accelerator Center": {
@@ -28731,6 +30273,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Synthesizer - The Accelerator Program for Musicians": {
@@ -28739,6 +30282,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:The Israeli Insurtech Accelerator": {
@@ -28747,6 +30291,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:EdStart Accelerator": {
@@ -28755,6 +30300,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Hailo": {
@@ -28763,6 +30309,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Intel Ignite": {
@@ -28771,6 +30318,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:8200 Impact": {
@@ -28779,6 +30327,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Sarona Ventures": {
@@ -28787,6 +30336,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Tech It Forward": {
@@ -28795,6 +30345,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Wisdom To Lead": {
@@ -28803,6 +30354,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:8200EISP": {
@@ -28811,6 +30363,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Kiloma Advanced Solutions": {
@@ -28819,6 +30372,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:InsurTech Israel": {
@@ -28827,6 +30381,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Dan Launchpad (TAU Startup Program)": {
@@ -28835,6 +30390,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Modern Agriculture Foundation (MAF)": {
@@ -28843,6 +30399,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:The Scale Up Accelerator": {
@@ -28851,6 +30408,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Proptech Zone": {
@@ -28859,6 +30417,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Engineers Without Borders Israel": {
@@ -28867,6 +30426,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:IMed TLV": {
@@ -28875,6 +30435,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Twinno": {
@@ -28883,6 +30444,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Techstars Tel Aviv": {
@@ -28891,6 +30453,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:iHLS Israel Homeland Security": {
@@ -28899,6 +30462,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:French Tech Tel Aviv": {
@@ -28907,6 +30471,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Dagola || Product & UX/UI Career Accelerator": {
@@ -28915,6 +30480,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:RealTech": {
@@ -28923,6 +30489,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Xelerate": {
@@ -28931,6 +30498,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:AIONZ Ltd (formerly ALGOLiON LTD)": {
@@ -28939,6 +30507,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Tal Catran": {
@@ -28947,6 +30516,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Itur AI": {
@@ -28955,6 +30525,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Noble": {
@@ -28963,6 +30534,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Insurtech Israel 2023 Global Summit": {
@@ -28971,6 +30543,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:NERA - Orthodox Women Entrepreneurs": {
@@ -28979,6 +30552,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Automation Test Accelerator": {
@@ -28987,6 +30561,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:FUTURE- innovation and entrepreneurship center by HIT": {
@@ -28995,6 +30570,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:WePower a non-profit organization": {
@@ -29003,6 +30579,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Investable Solutions": {
@@ -29011,6 +30588,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:CS AI Accelerator": {
@@ -29019,6 +30597,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:RGB total Strategy": {
@@ -29027,6 +30606,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Shizim Group": {
@@ -29035,6 +30615,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Leumit Weccelerate": {
@@ -29043,6 +30624,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Women of Startup Nation": {
@@ -29051,6 +30633,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Awz X-Seed Careers": {
@@ -29059,6 +30642,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:PantheraPro": {
@@ -29067,6 +30651,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:IturanTech": {
@@ -29075,6 +30660,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Axell": {
@@ -29083,6 +30669,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Techcode Israel": {
@@ -29091,6 +30678,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Biz Aid - Microsoft Certified Partner": {
@@ -29099,6 +30687,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:MLAIA Data Science": {
@@ -29107,6 +30696,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:eBeam4Therapy": {
@@ -29115,6 +30705,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Target Ops": {
@@ -29123,6 +30714,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Under Construction": {
@@ -29131,6 +30723,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Assaf Luxembourg": {
@@ -29139,6 +30732,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:CVN-Tools": {
@@ -29147,6 +30741,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Unison": {
@@ -29155,6 +30750,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Fifty-Fifty-Five": {
@@ -29163,6 +30759,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Oz Labs": {
@@ -29171,6 +30768,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:ARGAMON-MED": {
@@ -29179,6 +30777,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Gossip Media |  Creative Growth Marketing": {
@@ -29187,6 +30786,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Cannabis Innovation Center": {
@@ -29195,6 +30795,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Escala Ventures": {
@@ -29203,6 +30804,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:INNORETAIL.VC": {
@@ -29211,6 +30813,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Founder Institute Tel Aviv": {
@@ -29219,6 +30822,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Capsula TAU": {
@@ -29227,6 +30831,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:McFly": {
@@ -29235,6 +30840,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Upneti": {
@@ -29243,6 +30849,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:turba tech-storytelling": {
@@ -29251,6 +30858,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Startup Nation Academy": {
@@ -29259,6 +30867,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:FungO3": {
@@ -29267,6 +30876,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:G-Factor": {
@@ -29275,6 +30885,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:ShizimXL": {
@@ -29283,6 +30894,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:HCAT - Harris Consulting and Tax": {
@@ -29291,6 +30903,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:O'Daddy": {
@@ -29299,6 +30912,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:PropTech TLV": {
@@ -29307,6 +30921,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Moris Hasky Innovation": {
@@ -29315,6 +30930,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:PEAK.IP": {
@@ -29323,6 +30939,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Selentiq Technologies Ltd.": {
@@ -29331,6 +30948,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Airstrument": {
@@ -29339,6 +30957,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:StartupIL": {
@@ -29347,6 +30966,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Highdele Holdings LTD": {
@@ -29355,6 +30975,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:POC - Prove It": {
@@ -29363,6 +30984,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:B. I. Group (OD)": {
@@ -29371,6 +30993,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Kesher Ben Dori  קשר בין דורי": {
@@ -29379,6 +31002,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Livewell Health and Wellness": {
@@ -29387,6 +31011,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:ValueCreation®": {
@@ -29395,6 +31020,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:LinkUP": {
@@ -29403,6 +31029,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Mazu- Saving Lives": {
@@ -29411,6 +31038,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Blipsy": {
@@ -29419,6 +31047,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Playgroundsgg": {
@@ -29427,6 +31056,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:jAy-I": {
@@ -29435,6 +31065,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:FIT Makers Labs": {
@@ -29443,6 +31074,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Hemo AI": {
@@ -29451,6 +31083,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Meet.Alice": {
@@ -29459,6 +31092,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Arion.io": {
@@ -29467,6 +31101,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Touchgroup Ltd": {
@@ -29475,6 +31110,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Raz Law Firm": {
@@ -29483,6 +31119,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:AvailabilitySciences": {
@@ -29491,6 +31128,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:MyDresser": {
@@ -29499,6 +31137,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Adam LeAdam Ze Lev": {
@@ -29507,6 +31146,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Yazam Ole": {
@@ -29515,6 +31155,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Tailoz": {
@@ -29523,6 +31164,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   },
   "v:Level Up Pro": {
@@ -29531,6 +31173,7 @@ window.RADAR_DATA = {
    ],
    "open_total": 0,
    "jobs": [],
+   "others": [],
    "updated": "2026-10-31"
   }
  }

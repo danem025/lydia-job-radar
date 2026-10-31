@@ -8,4 +8,4 @@
   linkedin batches 61/87: {'li_requests': 78, 'li_fail': 0, 'li_jobs': 76, 'ats_found': 0}
   linkedin batches 71/87: {'li_requests': 88, 'li_fail': 0, 'li_jobs': 76, 'ats_found': 0}
   linkedin batches 81/87: {'li_requests': 100, 'li_fail': 0, 'li_jobs': 96, 'ats_found': 0}
-DONE {'li_requests': 106, 'li_fail': 0, 'li_jobs': 96, 'ats_found': 6} | companies hiring for her: 0 | VCs hiring: 1 | checked rows: 867/901 | radar +1
+DONE {'li_requests': 106, 'li_fail': 0, 'li_jobs': 96, 'ats_found': 7} | companies hiring for her: 3 | VCs hiring: 0 | checked rows: 867/901 | radar +0
