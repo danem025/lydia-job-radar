@@ -19,10 +19,14 @@ URLS = {
     "greenhouse_api": "https://boards-api.greenhouse.io/v1/boards/lemonade/jobs",
     "lever_api": "https://api.lever.co/v0/postings/palantir?mode=json&limit=1",
 }
+import os
+os.makedirs("data/raw/samples", exist_ok=True)
 for name, url in URLS.items():
     try:
         r = requests.get(url, headers=UA, timeout=20)
         body = r.text[:100000]
+        if name in ("alljobs", "drushim", "jobmaster", "wellfound", "remoteok", "comeet_home"):
+            open(f"data/raw/samples/{name}.html", "w", encoding="utf-8").write(r.text[:220000])
         flags = [k for k in ("captcha", "cloudflare", "just a moment", "access denied", "robot", "px-captcha", "enable javascript") if k in body.lower()]
         n_jobs = len(re.findall(r"job", body, re.I))
         print(f"{name}: status={r.status_code} bytes={len(r.content)} job-mentions={n_jobs} flags={flags}")

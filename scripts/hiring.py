@@ -31,6 +31,18 @@ UA = C.UA
 NOW = datetime.now(timezone.utc)
 STATS = {"li_requests": 0, "li_fail": 0, "li_jobs": 0, "ats_found": 0}
 ISRAEL = re.compile(r"israel|tel[ -]aviv|herzliya|ra'?anana|petah|petach|kfar|hod ha|rosh ha|ramat|givatayim|bnei brak|or yehuda|netanya|rehovot|rishon|holon|haifa|jerusalem|yokneam|modi'?in|remote|hybrid", re.I)
+FIT_ROLE = re.compile(r"chief|\bcoo\b|\bcbo\b|\bvp\b|vice president|head of|director|general manager|managing|strateg|business operations|biz ?ops|operations|business development|\bbd\b|"
+                      r"partnership|alliance|commercial|market access|program|project manager|portfolio|innovation|transformation|business (manager|analyst|lead|unit)|consult|growth|venture|"
+                      r"investment|platform|country manager|market(ing)? strategy|pricing|reimbursement|go[- ]to[- ]market", re.I)
+FIT_EXCLUDE = re.compile(r"\br&d\b|software|developer|\bqa\b|quality|regulatory|clinical (research|affairs|specialist)|scientist|biolog|chemist|nurse|physician|technician|"
+                         r"production|manufactur|supply|mechanical|electrical|algorithm|data scien|cyber|devops|engineer|sales (rep|manager)|account exec|hr |human resources|"
+                         r"recruit|talent|accountant|bookkeep|legal|counsel|customer (service|support)|receptionist|secretary|driver|warehouse|lab ", re.I)
+
+
+def fits(title):
+    return bool(FIT_ROLE.search(title)) and not FIT_EXCLUDE.search(title)
+
+
 VC_ROLE = re.compile(r"platform|investment|venture|principal|partner|\beir\b|entrepreneur|portfolio|head of|director", re.I)
 
 
@@ -182,7 +194,7 @@ def main():
     todo = [(sl, ids[sl]) for sl in by_slug if sl in ids]
     log(f"{len(rows)} rows, {len(todo)} with a LinkedIn company id")
 
-    found = {f"{k}:{r['name']}": {"checked": [], "open_total": 0, "jobs": []} for k, r in rows}
+    found = {f"{k}:{r['name']}": {"checked": [], "open_total": 0, "jobs": [], "others": []} for k, r in rows}
     seen_urls = set()
 
     def add(k, r, job):
@@ -192,10 +204,13 @@ def main():
             return
         seen_urls.add(job["url"])
         e["open_total"] += 1
-        probe = {"kind": "job", "title": job["title"]}
-        ok = C.title_match(probe) if k == "c" else (C.title_match(probe) or (VC_ROLE.search(job["title"]) and not C.TITLE_EXCLUDE.search(job["title"])))
-        if ok and ISRAEL.search(job.get("location", "") or "israel"):
-            e["jobs"].append({k2: job.get(k2, "") for k2 in ("title", "url", "location", "date", "source")})
+        rec = {k2: job.get(k2, "") for k2 in ("title", "url", "location", "date", "source")}
+        ok = fits(job["title"]) or (k == "v" and bool(VC_ROLE.search(job["title"])) and not FIT_EXCLUDE.search(job["title"]))
+        in_israel = bool(ISRAEL.search(job.get("location", "") or "israel"))
+        if ok and in_israel:
+            e["jobs"].append(rec)
+        elif len(e["others"]) < 15:
+            e["others"].append(rec)
 
     # 1) LinkedIn, 10 companies per request
     for i in range(0, len(todo), 10):

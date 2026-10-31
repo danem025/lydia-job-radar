@@ -336,7 +336,8 @@ function openItem(kind, i){
     </dl>
     ${(()=>{ const h=(D.hiring||{})[(kind==="vcs"?"v":"c")+":"+r.name]; if(!h||!h.checked||!h.checked.length) return ""; 
       const list=(h.jobs||[]).map(j=>`<li><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a> <span class="sub">${esc(j.location||"")} ${esc(j.date||"")} · ${esc(j.source)}</span></li>`).join("");
-      return `<div class="track" style="margin-bottom:12px"><b>Open roles that fit Lydia</b>${list?`<ul style="margin:8px 0 0;padding-left:18px">${list}</ul>`:`<div class="sub" style="margin-top:6px">None right now.</div>`}<div class="note">${esc(h.open_total)} open roles in total · checked on ${esc(h.updated||"")} via ${esc(h.checked.join(", "))}</div></div>`; })()}
+      const oth=(h.others||[]).map(j=>`<li><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a> <span class="sub">${esc(j.location||"")} · ${esc(j.source)}</span></li>`).join("");
+      return `<div class="track" style="margin-bottom:12px"><b>Open roles that fit Lydia</b>${list?`<ul style="margin:8px 0 0;padding-left:18px">${list}</ul>`:`<div class="sub" style="margin-top:6px">None right now.</div>`}${oth?`<details style="margin-top:10px"><summary class="sub" style="cursor:pointer">Other open roles (${(h.others||[]).length})</summary><ul style="margin:6px 0 0;padding-left:18px">${oth}</ul></details>`:""}<div class="note">${esc(h.open_total)} open roles in total · checked on ${esc(h.updated||"")} via ${esc(h.checked.join(", "))}</div></div>`; })()}
     <div class="track">
       <label>Status</label><select id="st">${STATUSES.map(s=>`<option ${s===status(kind,r)?"selected":""}>${s}</option>`).join("")}</select>
       <label>Follow up on</label><input type="date" id="fu" value="${esc(t.followup||"")}">
