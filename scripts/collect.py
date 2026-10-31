@@ -20,7 +20,7 @@ import sys
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import quote_plus
+from urllib.parse import quote, quote_plus
 
 import requests
 import feedparser
@@ -76,12 +76,12 @@ STATS = {"detail_ok": 0, "detail_status": {}, "kept_candidates": 0}
 NEWS_JUNK_EXTRA = re.compile(r"stock price|, news, quote|estimates|tradingview|trading|nasdaq:|nyse:|\(drts|\bdrtsw\b|ticker|chart|forecast|dividend", re.I)
 
 
-TITLE_ROLE = re.compile(r"chief of staff|chief operating|\bcoo\b|chief business|\bcbo\b|business operations|biz ?ops|strateg|operations|business development|"
+TITLE_ROLE = re.compile(r"ראש מטה|סמנכ.?ל|מנכ.?ל|תפעול|אסטרטגי|פיתוח עסקי|שותפויות|מנהל(ת)? תוכניות|מנהל(ת)? פרויקטים|חדשנות|chief of staff|chief operating|\bcoo\b|chief business|\bcbo\b|business operations|biz ?ops|strateg|operations|business development|"
                         r"general manager|managing director|program director|portfolio|transformation|venture|partner|entrepreneur in residence|\bgrowth\b|\bbd\b")
-TITLE_LEVEL = re.compile(r"chief|\bvp\b|vice president|head|director|\blead\b|senior|manager|principal|partner|general|\bevp\b|\bsvp\b|president")
+TITLE_LEVEL = re.compile(r"סמנכ|מנכ|מנהל|ראש|בכיר|chief|\bvp\b|vice president|head|director|\blead\b|senior|manager|principal|partner|general|\bevp\b|\bsvp\b|president")
 
 
-TITLE_EXCLUDE = re.compile(r"hr business|human resources|\bhr\b|talent|recruit|marketing|customer service|customer success|support|legal|counsel|payroll|"
+TITLE_EXCLUDE = re.compile(r"מכירות|שיווק|משאבי אנוש|לוגיסטיקה|מחסן|נהג|רכש|הנהלת חשבונות|מהנדס|אחות|רופא|טכנאי|קבלה|hr business|human resources|\bhr\b|talent|recruit|marketing|customer service|customer success|support|legal|counsel|payroll|"
                            r"finance manager|financial|sales|\bit\b|devops|engineer|supply chain|logistics|procurement|merchandis|store|branch|nurse|teacher", re.I)
 
 
@@ -93,7 +93,7 @@ def title_match(item):
     return m.group(0) if (m and TITLE_LEVEL.search(t)) else None
 
 
-STRONG_DOMAIN = re.compile(r"\bpatients?\b|clinical|medtech|medical device|biotech|pharma\w*|healthtech|insurtech|\bFDA\b|diagnostic\w*|hospitals?|life sciences?|underwriting", re.I)
+STRONG_DOMAIN = re.compile(r"מטופל|קליני|פארמה|ביוטק|מכשור רפואי|ביטוח|\bpatients?\b|clinical|medtech|medical device|biotech|pharma\w*|healthtech|insurtech|\bFDA\b|diagnostic\w*|hospitals?|life sciences?|underwriting", re.I)
 
 
 def job_details(item):
@@ -230,6 +230,42 @@ def linkedin_jobs():
     return items
 
 
+def drushim_jobs():
+    """Drushim is in Hebrew; its search page carries the job list in __NEXT_DATA__."""
+    items = []
+    hdr = {**UA, "Accept-Language": "he-IL,he;q=0.9"}
+    for kw in CONFIG.get("drushim_queries", []):
+        for page in (1, 2):
+            url = "https://www.drushim.co.il/jobs/search/" + quote(kw) + "/" + ("" if page == 1 else f"?page={page}")
+            try:
+                r = requests.get(url, headers=hdr, timeout=25)
+                if r.status_code != 200:
+                    log("drushim", kw, r.status_code)
+                    break
+                m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', r.text, re.S)
+                if not m:
+                    break
+                qs = json.loads(m.group(1))["props"]["pageProps"]["dehydratedState"]["queries"]
+            except Exception as e:
+                log("drushim error", kw, e)
+                break
+            jobs = []
+            for q in qs:
+                data = (q.get("state") or {}).get("data")
+                if isinstance(data, dict) and "pages" in data:
+                    for pg in data["pages"]:
+                        jobs += pg.get("jobs", [])
+            if not jobs:
+                break
+            for j in jobs:
+                items.append({"id": item_id("dr", str(j.get("id"))), "kind": "job", "source": "Drushim", "title": j.get("title", ""),
+                              "company": j.get("companyName", ""), "location": j.get("city", "") or "Israel",
+                              "summary": (j.get("description") or "")[:700], "industry": "", "detail": True,
+                              "date": NOW.date().isoformat(), "url": f"https://www.drushim.co.il/job/{j.get('id')}/", "query": kw})
+            time.sleep(1.5)
+    return items
+
+
 def google_news():
     items = []
     queries = list(CONFIG["news_queries"])
@@ -318,7 +354,7 @@ def main():
     seen = {i["id"] for i in old}
     new = []
     fetched = 0
-    for fn in (linkedin_jobs, google_news, ats_boards, apify_posts):
+    for fn in (linkedin_jobs, drushim_jobs, google_news, ats_boards, apify_posts):
         got = fn()
         log(f"{fn.__name__}: {len(got)} items")
         for it in got:
