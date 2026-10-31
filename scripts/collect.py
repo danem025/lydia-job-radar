@@ -45,8 +45,21 @@ def load_map():
 
 
 COMPANIES, VCS = load_map()
-MAPPED = {c["name"].lower(): c for c in COMPANIES}
-MAPPED.update({v["name"].split("(")[0].strip().lower(): v for v in VCS})
+GENERIC = re.compile(r"\b(israel|health|medical|digital|innovation|technolog\w*|venture\w*|capital|fund|group|systems|solutions|medicine|bio|pharma)\b", re.I)
+
+
+def usable_name(r):
+    """Only names that cannot be mistaken for a common word: curated rows, or top-ranked auto rows with a specific name."""
+    n = r["name"].split("(")[0].strip()
+    if len(n) < 6:
+        return False
+    if r.get("source") != "linkedin-search":
+        return True
+    return int(r.get("fit") or 0) >= 100 and not GENERIC.search(n)
+
+
+MAPPED = {c["name"].split("(")[0].strip().lower(): c for c in COMPANIES if usable_name(c)}
+MAPPED.update({v["name"].split("(")[0].strip().lower(): v for v in VCS if v.get("source") != "linkedin-search" and usable_name(v)})
 
 
 def item_id(*parts):
@@ -54,9 +67,34 @@ def item_id(*parts):
 
 
 # ---------------- scoring ----------------
+DOMAIN = re.compile("|".join(CONFIG["domain_keywords"]), re.I)
+NEWS_JUNK = re.compile(r"simply wall|stock ?titan|yahoo finance|marketscreener|tipranks|seeking alpha|investing\.com|benzinga|zacks|motley fool|"
+                       r"stocktwits|nasdaq\.com|stockhouse|financial content|seasonal returns|price target|overvalued|undervalued|shares? (rise|fall|jump|drop)", re.I)
+
+
+def job_details(item):
+    """Open the public LinkedIn posting to read its industry and description (no login)."""
+    m = re.search(r"(\d{8,})", item.get("url", ""))
+    if not m:
+        return
+    try:
+        r = requests.get(f"https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{m.group(1)}", headers=UA, timeout=20)
+        if r.status_code != 200:
+            return
+        soup = BeautifulSoup(r.text, "html.parser")
+        desc = soup.select_one(".show-more-less-html__markup")
+        crit = [c.get_text(" ", strip=True) for c in soup.select(".description__job-criteria-item")]
+        ind = next((c for c in crit if c.lower().startswith("industries")), "")
+        item["industry"] = ind.replace("Industries", "", 1).strip()
+        item["summary"] = (desc.get_text(" ", strip=True) if desc else "")[:700]
+        item["detail"] = True
+    except Exception as e:
+        log("detail error", e)
+
+
 def score(item):
     """Simple, explainable score (0-100) plus a short 'why' line."""
-    text = f"{item.get('title','')} {item.get('company','')} {item.get('location','')} {item.get('summary','')}".lower()
+    text = f"{item.get('title','')} {item.get('company','')} {item.get('location','')} {item.get('summary','')} {item.get('industry','')}".lower()
     pts, why = 0, []
 
     weak = {"platform", "principal", "general manager"}
@@ -96,6 +134,16 @@ def score(item):
     if any(re.search(r"\b" + re.escape(k.lower()) + r"\b", text) for k in CONFIG["exclude_keywords"]):
         pts -= 40
         why.append("seniority/role mismatch")
+    # Only her sectors: healthtech, medtech, insurtech, biotech / life sciences / science
+    in_domain = bool(DOMAIN.search(text)) or bool(mapped)
+    if item["kind"] in ("job", "news") and not in_domain:
+        pts -= 25 if (item["kind"] == "job" and not item.get("detail")) else 80
+        why.append("outside her sectors" if item.get("detail") or item["kind"] == "news" else "sector unknown")
+    elif in_domain and item["kind"] == "job":
+        why.append("sector ok")
+    if item["kind"] == "news" and NEWS_JUNK.search(f"{item.get('source','')} {item.get('title','')}"):
+        pts -= 80
+        why.append("stock-market noise")
     item["score"] = max(0, min(100, pts))
     item["why"] = "; ".join(why)
     return item
@@ -229,6 +277,7 @@ def main():
     old = json.loads(OUT.read_text()) if OUT.exists() else []
     seen = {i["id"] for i in old}
     new = []
+    fetched = 0
     for fn in (linkedin_jobs, google_news, ats_boards, apify_posts):
         got = fn()
         log(f"{fn.__name__}: {len(got)} items")
@@ -237,6 +286,10 @@ def main():
                 continue
             seen.add(it["id"])
             it["found"] = NOW.date().isoformat()
+            if it["kind"] == "job" and fetched < 70 and any(re.search(r"\b" + re.escape(t.lower()) + r"\b", it["title"].lower()) for t in CONFIG["target_titles"]):
+                job_details(it)
+                fetched += 1
+                time.sleep(1.2)
             new.append(score(it))
     keep_after = (NOW - timedelta(days=60)).date().isoformat()
     mins = CONFIG.get("min_score", {})
