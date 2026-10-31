@@ -20582,23 +20582,6 @@ window.RADAR_DATA = {
    "why": "target role: operations; health: health, healthcare; near home: Tel Aviv; sector ok"
   },
   {
-   "id": "71b397c2a5e71681",
-   "kind": "job",
-   "source": "LinkedIn",
-   "title": "Director of Enterprise Portfolio Marketing",
-   "company": "Aidoc",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "date": "2026-10-28",
-   "url": "https://il.linkedin.com/jobs/view/director-of-enterprise-portfolio-marketing-at-aidoc-4484466611",
-   "query": "Head of Strategy healthtech",
-   "found": "2026-10-31",
-   "industry": "Hospitals and Health Care",
-   "summary": "About Aidoc Aidoc is the market leader in healthcare AI and has developed the world's largest clinical frontier model, supporting nearly 50 million patients each year. Aidoc is deployed in more than 2,000 medical centers worldwide. Since our founding in 2016, Aidoc has raised over $500 million and achieved a record number of FDA-cleared solutions. Medical diagnosis is hitting a breaking point, where the number of physicians hasn't kept up with the rapidly growing patient load. This leads to misdiagnosis and treatment delays that result in hundreds of thousands of deaths every year. Aidoc assists clinicians by precisely highlighting diseases directly on medical images, preventing misdiagnosis",
-   "detail": true,
-   "score": 70,
-   "why": "target role: portfolio; health: health, healthcare; near home: Tel Aviv; sector ok"
-  },
-  {
    "id": "bce702516219079f",
    "kind": "job",
    "source": "LinkedIn",
@@ -20614,40 +20597,6 @@ window.RADAR_DATA = {
    "detail": true,
    "score": 70,
    "why": "target role: business development; health: health, pharma; near home: Tel Aviv; sector ok"
-  },
-  {
-   "id": "4a759da812ebf91e",
-   "kind": "job",
-   "source": "LinkedIn",
-   "title": "Senior Director, HR Business Partner  Global Corporate Functions",
-   "company": "Teva Pharmaceuticals",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "date": "2026-10-29",
-   "url": "https://il.linkedin.com/jobs/view/senior-director-hr-business-partner-global-corporate-functions-at-teva-pharmaceuticals-4484972610",
-   "query": "Chief of Staff biotech",
-   "found": "2026-10-31",
-   "industry": "Pharmaceutical Manufacturing",
-   "summary": "We Are Teva We’re Teva, a leading innovative biopharmaceutical company, enabled by a world-class generics business. Whether it’s innovating in the fields of neuroscience and immunology or delivering high-quality medicine worldwide, we’re dedicated to addressing patients’ needs now and in the future. Here, you will be part of a high-performing, inclusive culture that values fresh thinking and collaboration. You'll have the room to grow, the flexibility to balance life with work, and the opportunity to better health worldwide, together. Our Team, Your Impact The Senior Director, HR Business Partner serves as the strategic people partner to the executive leaders of Global Finance, Global Legal,",
-   "detail": true,
-   "score": 70,
-   "why": "target role: partner; health: health, pharma; near home: Tel Aviv; sector ok"
-  },
-  {
-   "id": "d43d911bc3648924",
-   "kind": "job",
-   "source": "LinkedIn",
-   "title": "Talent Acquisition Partner",
-   "company": "Helfy",
-   "location": "Herzliya, Tel Aviv District, Israel",
-   "date": "2026-10-21",
-   "url": "https://il.linkedin.com/jobs/view/talent-acquisition-partner-at-helfy-4482133419",
-   "query": "Venture Partner health",
-   "found": "2026-10-31",
-   "industry": "Health and Human Services",
-   "summary": "Description Helfy is a technology-driven group building the next generation of digital healthcare infrastructure. At the core of the group is DoktorABC, a leading telehealth marketplace operating across multiple international markets. DoktorABC Is An End-to-end Telehealth Marketplace That Connects Patients seeking fast, convenient access to care Licensed doctors providing online consultations and prescriptions Pharmacies fulfilling prescriptions and OTC products Medication and OTC products, including regulated treatments Delivery partners ensuring fast, reliable home delivery The platform combines medical consultation, prescription handling, pharmacy fulfillment and last-mile delivery into a",
-   "detail": true,
-   "score": 70,
-   "why": "target role: partner; health: health, healthcare; near home: Tel Aviv; sector ok"
   },
   {
    "id": "2e3f1fcda6f7feee",
@@ -20750,23 +20699,6 @@ window.RADAR_DATA = {
    "detail": true,
    "score": 45,
    "why": "target role: strateg; near home: Tel Aviv; sector ok"
-  },
-  {
-   "id": "86db63aa75a484e2",
-   "kind": "job",
-   "source": "LinkedIn",
-   "title": "Operations & Customer Service Team Manager Four Seasons – Pension & Financial Insurance Agency  - Position No. 1758",
-   "company": "IBI Investment House",
-   "location": "Tel Aviv District, Israel",
-   "date": "2026-10-22",
-   "url": "https://il.linkedin.com/jobs/view/operations-customer-service-team-manager-four-seasons-%E2%80%93-pension-financial-insurance-agency-position-no-1758-at-ibi-investment-house-4480076082",
-   "query": "VP Operations insurance",
-   "found": "2026-10-31",
-   "industry": "Financial Services and Pension Funds",
-   "summary": "What Will Your Day-to-Day Look Like? Managing and leading an Operations & Customer Service team, with responsibility for daily operations, service quality, achievement of targets, stakeholder management, and process improvement across the financial, pension, and insurance sectors. Responsibilities: Manage, lead, coach, and develop the Operations & Customer Service team. Oversee the operational processing of financial, pension, and insurance products in collaboration with insurance companies, investment houses, and product providers. Manage tasks, workloads, priorities, and operational controls. Ensure high service quality, timely processing, and effective support for insurance agents and cli",
-   "detail": true,
-   "score": 45,
-   "why": "target role: operations; near home: Tel Aviv; sector ok"
   },
   {
    "id": "09b2edf6e7156469",
