@@ -503,44 +503,78 @@ def enrich(mode):
         log("employee sample:", flat(emp[0])[:700])
 
 
+CHECKED = RAW / "emp_checked.json"
+
+
+def load_checked(rows):
+    if CHECKED.exists():
+        return set(json.load(open(CHECKED)))
+    # first time: whatever already carries a verdict was searched
+    return {slug(r["linkedin"]) for r in rows if r.get("linkedin") and (r.get("business_leader_in_place") or "").startswith(("Yes", "None found"))}
+
+
+def save_checked(c):
+    json.dump(sorted(c), open(CHECKED, "w"))
+
+
 def enrich_emp(mode):
-    """Look for COO / Chief of Staff / ops leaders at the best-fit companies. Free Apify plan: 20 companies and 25 profiles per run."""
+    """Look for ops leaders (COO, or Director / VP level in operations, strategy, general management). Free Apify plan: 20 companies and 25 profiles per run."""
     cp = ROOT / "data" / "companies.csv"
     rows = read_csv(cp)
     for r in rows:  # undo the wrong "None found" labels from the first attempt
-        if (r.get("business_leader_in_place") or "").startswith("None found") and r.get("source") == "linkedin-search":
-            r["business_leader_in_place"] = "To check"
-    cand = [r for r in rows if r.get("source") == "linkedin-search" and r.get("linkedin") and r.get("headcount") and r.get("commute_zone") in ("Yes", "Borderline")]
+        if (r.get("business_leader_in_place") or "").startswith("None found") and r.get("source") == "linkedin-search" and not CHECKED.exists():
+            pass
+    checked = load_checked(rows)
+    cand = [r for r in rows if r.get("source") == "linkedin-search" and r.get("linkedin") and r.get("headcount") and r.get("commute_zone") in ("Yes", "Borderline") and not r.get("hq")]
     cand.sort(key=lambda r: -int(r.get("fit") or 0))
     top = cand[:40]
     seeds_ = [r for r in rows if "seed list" in (r.get("notes") or "") and r.get("linkedin") and r not in top]
-    top = top + seeds_
-    chunks = [top[i:i + 20] for i in range(0, len(top), 20)]
+    abroad = [r for r in rows if r.get("hq") and r.get("linkedin") and r not in top and r not in seeds_]
+    top = top + seeds_ + abroad
     if mode == "enrich_emp":
         emp = []
-        for ch in chunks:
-            st, items = apify(ACTOR_EMPLOYEES, {"profileScraperMode": "Short ($4 per 1k)", "companies": [r["linkedin"] for r in ch],
-                                                "jobTitles": EMP_TITLES, "maxItems": 25})
+        todo = [r for r in top[:40] if slug(r["linkedin"]) not in checked]
+        for i in range(0, len(todo), 20):
+            ch = todo[i:i + 20]
+            st, items = apify(ACTOR_EMPLOYEES, {"profileScraperMode": "Short ($4 per 1k)", "companies": [r["linkedin"] for r in ch], "jobTitles": EMP_TITLES, "maxItems": 25})
             emp += items
             if items:
-                for r in ch:
-                    EMP_DONE.add(slug(r["linkedin"]))
+                checked |= {slug(r["linkedin"]) for r in ch}
         json.dump(emp, open(RAW / "employees_raw.json", "w"), ensure_ascii=False, indent=1)
-    else:
-        emp = json.load(open(RAW / "employees_raw.json"))
-        extra = RAW / "employees_seed.json"
+        save_checked(checked)
+    emp = json.load(open(RAW / "employees_raw.json"))
+    seen_ids = {e.get("id") for e in emp}
+    for name in ("employees_seed.json", "employees_abroad.json"):
+        extra = RAW / name
         if extra.exists():
-            seen_ids = {e.get("id") for e in emp}
             emp += [e for e in json.load(open(extra)) if e.get("id") not in seen_ids]
-        if emp:
-            for r in top:
-                EMP_DONE.add(slug(r["linkedin"]))
+            seen_ids |= {e.get("id") for e in emp}
+    EMP_DONE.clear()
+    EMP_DONE.update(checked)
     n = apply_enrichment(rows, top, [], emp)
     write_csv(cp, rows, list(rows[0].keys()))
-    log(f"enrich_emp: {len(emp)} profiles, {n} companies with a business leader; spent {spent:.3f} USD")
-    if emp:
-        log("employee keys:", sorted(emp[0].keys()))
-        log("employee sample:", flat(emp[0])[:900])
+    log(f"enrich_emp: {len(emp)} profiles, {n} companies with an ops leader; searched companies: {len(checked)}; spent {spent:.3f} USD")
+
+
+def emp_abroad():
+    """Ops-leader search for the companies headquartered abroad that have the most staff in Israel."""
+    cp = ROOT / "data" / "companies.csv"
+    rows = read_csv(cp)
+    checked = load_checked(rows)
+    def il_n(r):
+        m = re.search(r"about (\d+) employees", r.get("israel_presence") or "")
+        return int(m.group(1)) if m else 0
+    cand = [r for r in rows if r.get("hq") and r.get("linkedin") and slug(r["linkedin"]) not in checked and il_n(r) >= 8]
+    cand.sort(key=lambda r: -il_n(r))
+    cand = cand[:int(os.environ.get("ABROAD_EMP_N", "14"))]
+    log("searching ops leaders at:", [(r["name"], il_n(r)) for r in cand])
+    if cand:
+        st, items = apify(ACTOR_EMPLOYEES, {"profileScraperMode": "Short ($4 per 1k)", "companies": [r["linkedin"] for r in cand], "jobTitles": EMP_TITLES, "maxItems": int(os.environ.get("EMP_MAX", "25"))})
+        json.dump(items, open(RAW / "employees_abroad.json", "w"), ensure_ascii=False, indent=1)
+        if items:
+            checked |= {slug(r["linkedin"]) for r in cand}
+            save_checked(checked)
+    enrich_emp("enrich_parse")
 
 
 def israel_info(d):
@@ -559,7 +593,7 @@ def israel_info(d):
 
 def row_from_details(d, force=False):
     cities, cnt, hq_text = israel_info(d)
-    if not (cities or cnt >= 3 or force):
+    if not (cnt >= 3 or force):
         return None
     lo, hi, label = get_size(d)
     inds = get_inds(d)
@@ -588,6 +622,10 @@ def landscape():
     new += seed_rows
     _, emp = apify(ACTOR_EMPLOYEES, {"profileScraperMode": "Short ($4 per 1k)", "companies": seeds[:20], "jobTitles": EMP_TITLES, "maxItems": 25})
     json.dump(emp, open(RAW / "employees_seed.json", "w"), ensure_ascii=False, indent=1)
+    if emp:
+        ck = load_checked(rows)
+        ck |= {slug(u) for u in seeds[:20]}
+        save_checked(ck)
     # b) companies found by the Israeli-office search whose HQ is abroad
     raw = json.load(open(RAW / "companies_raw.json"))
     have = {slug(r.get("linkedin", "")) for r in rows} | {norm(r["name"]) for r in rows}
@@ -609,13 +647,18 @@ def landscape():
         new += [r for r in (row_from_details(d) for d in det2) if r and r["name"]]
     # merge: seeds replace weaker auto rows with the same name
     names = {norm(r["name"]): r for r in rows}
-    for r in new:
-        old = names.get(norm(r["name"]))
+    added = set()
+    for r in new:  # seeds come first in `new`; a later duplicate never overwrites them
+        k = norm(r["name"])
+        if k in added:
+            continue
+        old = names.get(k)
         if old:
-            old.update({k: v for k, v in r.items() if v})
+            old.update({kk: v for kk, v in r.items() if v})
         else:
             rows.append(r)
-            names[norm(r["name"])] = r
+            names[k] = r
+        added.add(k)
     write_csv(cp, rows, list(dict.fromkeys(list(rows[0].keys()) + ["hq", "israel_presence"])))
     log(f"landscape: +{len(new)} rows ({len(seed_rows)} seeds), total {len(rows)}; spent {spent:.3f} USD")
 
@@ -643,6 +686,8 @@ if __name__ == "__main__":
         enrich_emp("enrich_parse")  # re-read the ops leaders with the broader Director / VP rule, including the seed companies
     elif len(sys.argv) > 1 and sys.argv[1] in ("enrich", "enrich_parse_old"):
         enrich(sys.argv[1])
+    elif len(sys.argv) > 1 and sys.argv[1] == "emp_abroad":
+        emp_abroad()
     elif len(sys.argv) > 1 and sys.argv[1] in ("enrich_emp", "enrich_parse"):
         enrich_emp(sys.argv[1])
     else:
