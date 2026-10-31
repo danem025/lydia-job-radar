@@ -7293,7 +7293,8 @@ window.RADAR_DATA = {
    "open_roles": "4",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "MedFlow AI",
@@ -7318,7 +7319,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Vortex Imaging",
@@ -7343,7 +7345,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Urologic Health",
@@ -7368,7 +7371,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "FIZE Medical",
@@ -7393,7 +7397,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Scopio Labs",
@@ -7418,7 +7423,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Ibex Medical Analytics",
@@ -7443,7 +7449,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Fairtility",
@@ -7468,7 +7475,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Eleos Health",
@@ -7493,7 +7501,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Navina",
@@ -7518,7 +7527,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Diagnostic Robotics",
@@ -7543,7 +7553,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Healthy.io",
@@ -7568,7 +7579,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "TytoCare",
@@ -7593,7 +7605,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Biobeat",
@@ -7618,7 +7631,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Theranica",
@@ -7643,7 +7657,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": ""
   },
   {
    "name": "TailorMed",
@@ -7668,7 +7683,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "PulseNmore",
@@ -7693,7 +7709,8 @@ window.RADAR_DATA = {
    "open_roles": "2",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Alpha Tau Medical",
@@ -7718,7 +7735,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": ""
   },
   {
    "name": "X-trodes",
@@ -7743,7 +7761,8 @@ window.RADAR_DATA = {
    "open_roles": "1",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "VenoBotic",
@@ -7768,7 +7787,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Hairstetics",
@@ -7793,7 +7813,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Remepy",
@@ -7818,7 +7839,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "IMMA Health",
@@ -7843,7 +7865,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Digital Health Israel",
@@ -7868,7 +7891,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "MakeSense Digital Health",
@@ -7893,7 +7917,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "digital health connection",
@@ -7918,7 +7943,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "RISE: Scaling Healthtech at Assuta",
@@ -7943,7 +7969,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Pulse - Healthtech | Innovation | Entrepreneurship",
@@ -7968,7 +7995,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Israeli Society for HealthTech",
@@ -7993,7 +8021,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Rami Shachar I MedTech",
@@ -8018,7 +8047,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Pulsar Medtech",
@@ -8043,7 +8073,8 @@ window.RADAR_DATA = {
    "open_roles": "1",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "MedTech Go2Market Workshop",
@@ -8068,7 +8099,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "MedTech Innovation Hub",
@@ -8093,7 +8125,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Meuhedet Health Services - מאוחדת",
@@ -8118,7 +8151,8 @@ window.RADAR_DATA = {
    "open_roles": "4",
    "hiring": "Yes: מנהל.ת מרחב צפון מחוז ירושלים 13130",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "HIU - Health Initiatives Unit",
@@ -8143,7 +8177,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Novolog - Delivering Health",
@@ -8168,7 +8203,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "8400 The Health Network",
@@ -8193,7 +8229,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Ummanu Health",
@@ -8218,7 +8255,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "PhysioFlow Health",
@@ -8243,7 +8281,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Clalit Health Services",
@@ -8268,7 +8307,8 @@ window.RADAR_DATA = {
    "open_roles": "6",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Mental Health Innovations IL",
@@ -8293,7 +8333,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Geha Mental Health Center",
@@ -8318,7 +8359,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Get Help Israel - The Israel Association of Mental Health Professionals",
@@ -8343,7 +8385,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "OffRa Health",
@@ -8368,7 +8411,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "המכון הלאומי לחקר שרותי בריאות ומדיניות בריאות Israel National Institute for Health Policy Research",
@@ -8393,7 +8437,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Miberesheet: Health Promotion and Smoking Cessation",
@@ -8418,7 +8463,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Daru Health",
@@ -8443,7 +8489,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Abarbanel Mental Health Center",
@@ -8468,7 +8515,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Mentalics - Experts in Mental Health",
@@ -8493,7 +8541,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Sheba Medical Center, Tel Hashomer",
@@ -8518,7 +8567,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Clalit Innovation",
@@ -8543,7 +8593,8 @@ window.RADAR_DATA = {
    "open_roles": "1",
    "hiring": "Yes: AI Labs Lead",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "GistMD",
@@ -8568,7 +8619,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Nanox AI",
@@ -8593,7 +8645,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Dover Medical & Scientific Equipment Ltd.",
@@ -8604,13 +8657,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "51-200",
-   "business_leader_in_place": "Yes: Oren Dover (General Manager)",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Dover Medical & Scientific Equipment, Ltd., founded in 1974, is one of the leading companies in the Israeli medical market, incorporating revolutionary and high",
-   "why_lydia": "",
+   "why_lydia": "Small company (51-200) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "www.dovermed.co.il",
    "linkedin": "https://www.linkedin.com/company/dover-medical-&-scientific-equipment/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -8618,7 +8671,8 @@ window.RADAR_DATA = {
    "open_roles": "3",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Science tech"
   },
   {
    "name": "Cognishine",
@@ -8629,13 +8683,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "Yes: Adi Topaz (Chief Operating Officer); Natalie Yona (VP of Clinical Strategy  )",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Digital Standard Of Care For Allied Healthcare Therapeutic Services • Specialties: Mental Health",
-   "why_lydia": "",
+   "why_lydia": "Small company (11-50) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "www.cognishine.com",
    "linkedin": "https://www.linkedin.com/company/cognishine-therapy-and-education-ltd/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -8643,7 +8697,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Sweetch",
@@ -8668,7 +8723,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Aliyah Angels Health Care Management",
@@ -8693,7 +8749,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Beilinson - Rabin Medical Center",
@@ -8718,7 +8775,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Femi",
@@ -8743,7 +8801,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "iMDsoft",
@@ -8768,7 +8827,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Suit Case - Consultation and Direction for Mental Health",
@@ -8793,7 +8853,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "HT BioImaging (HTVet)",
@@ -8804,13 +8865,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "Yes: Alexandra Sirotkin (Head of Revenue Operations)",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Specialties: Digital health",
-   "why_lydia": "",
+   "why_lydia": "Small company (11-50) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "www.htbioimaging.com",
    "linkedin": "https://www.linkedin.com/company/ht-bioimaging/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -8818,7 +8879,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Clalit Biomedical Engineering",
@@ -8843,7 +8905,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Meir Medical Center",
@@ -8868,7 +8931,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "MedINT",
@@ -8893,7 +8957,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Kemtai",
@@ -8904,13 +8969,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "Yes: Mike Telem (Co-Founder & Chief Business Officer)",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "...Medicine Institute, Shepherd Rehab Center, Clever Health, Sheba Medical center and more and works with various digital healthcare providers and health system",
-   "why_lydia": "",
+   "why_lydia": "Small company (11-50) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "www.kemtai.com",
    "linkedin": "https://www.linkedin.com/company/kemtai/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -8918,7 +8983,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Essence SmartCare",
@@ -8943,7 +9009,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Mental Health Center Ness Ziona",
@@ -8968,7 +9035,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Pery",
@@ -8993,7 +9061,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Herzliya Medical Center - הרצליה מדיקל סנטר",
@@ -9018,7 +9087,8 @@ window.RADAR_DATA = {
    "open_roles": "2",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "The Institute of Innovation & Medicine of the Future",
@@ -9043,7 +9113,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "8200Bio",
@@ -9068,7 +9139,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Medial EarlySign",
@@ -9079,13 +9151,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "Yes: Itai Katzir (COO, CFO , Chief Commercial Officer EU)",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "We help clients with their early detection and prevention of high-burden diseases using existing, routine EHR data • Specialties: Population Health Management",
-   "why_lydia": "",
+   "why_lydia": "Small company (11-50) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "earlysign.com",
    "linkedin": "https://www.linkedin.com/company/medial-earlysign/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -9093,7 +9165,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Clalit Nursing Division",
@@ -9118,7 +9191,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Mentaily",
@@ -9129,13 +9203,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "Yes: Chen Markus (General Manager); Yael Kessler (Vice President, US Commercialization Strategy and Customer S)",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Revolutionizing Mental Health with AI. First Place Winner in Reboot & Ynet’s Mental Health Initiatives Track 2024.",
-   "why_lydia": "",
+   "why_lydia": "Small company (11-50) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/mentaily/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -9143,7 +9217,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Iluria",
@@ -9168,7 +9243,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "DTI Digital Technologies and Innovation Division",
@@ -9193,7 +9269,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "OutSense",
@@ -9204,13 +9281,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "Yes: Amir Cohn (Head of Operations)",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "OutSense has developed a novel technology capable of accurately analyzing and diagnosing human waste from within a standard toilet bowl. Its solution offers a s",
-   "why_lydia": "",
+   "why_lydia": "Small company (11-50) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "outsensediagnostics.com",
    "linkedin": "https://www.linkedin.com/company/outsense/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -9218,7 +9295,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "SimHawk",
@@ -9243,7 +9321,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Shemesh Wellness",
@@ -9268,7 +9347,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Hedonia",
@@ -9293,7 +9373,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "שרן רפואה עד הבית - Sharan medical",
@@ -9318,7 +9399,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "IMIL - Israel Med Innovation Lab",
@@ -9343,7 +9425,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Embie Clinic",
@@ -9368,7 +9451,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Ichilov Well",
@@ -9393,7 +9477,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Self Help Doctor",
@@ -9418,7 +9503,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Cordio Medical",
@@ -9443,7 +9529,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "CannX",
@@ -9468,7 +9555,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Free Feeling",
@@ -9493,7 +9581,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "SpearHealth",
@@ -9518,7 +9607,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "GGTUDE",
@@ -9543,7 +9633,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "ADI Israel -  Rehab Innovation",
@@ -9568,7 +9659,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Owlytics Healthcare",
@@ -9593,7 +9685,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "IntraPosition",
@@ -9618,7 +9711,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Sheba Longevity Center",
@@ -9643,7 +9737,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Relaxelf- The Emotional Regulation Platform",
@@ -9668,7 +9763,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Mor Research Applications",
@@ -9693,7 +9789,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "HaBait Shel Bar - Israel's Women's Cancer Association (RA)",
@@ -9718,7 +9815,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Telesofia Medical",
@@ -9743,7 +9841,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Leumit Start",
@@ -9768,7 +9867,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "K2Ai",
@@ -9793,7 +9893,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Amygdala",
@@ -9818,7 +9919,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Head Habitat",
@@ -9843,7 +9945,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Wotch",
@@ -9854,13 +9957,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "Yes: Iddo Michael Gescheit (General Manager, North America)",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Wotch Health builds the first medical operating system (medical OS) for physicians and their patients.   Designed by a team of physicians and tech experts, the ",
-   "why_lydia": "",
+   "why_lydia": "Small company (11-50) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "www.wotch.health",
    "linkedin": "https://www.linkedin.com/company/wotch-health/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -9868,7 +9971,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Wellplay",
@@ -9893,7 +9997,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "ISRAEL HEART SOCIETY",
@@ -9918,7 +10023,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Eyecuracy",
@@ -9943,7 +10049,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Sheba Negev",
@@ -9968,7 +10075,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "InnoWolfson- Research & Innovation Authority",
@@ -9993,7 +10101,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Keheala",
@@ -10018,7 +10127,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Levana.ai",
@@ -10043,7 +10153,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "The Samueli Integrative Cancer Pioneering Institute",
@@ -10068,7 +10179,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Israeli Medical Association",
@@ -10093,7 +10205,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Geha Innovation Center",
@@ -10118,7 +10231,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Anxiio",
@@ -10143,7 +10257,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "JHMedical",
@@ -10168,7 +10283,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "CatAI",
@@ -10193,7 +10309,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Betteryou",
@@ -10218,7 +10335,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Imagine Bio",
@@ -10243,7 +10361,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Manor Group",
@@ -10268,7 +10387,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "EMO2YOU",
@@ -10293,7 +10413,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "AMIT Care",
@@ -10318,7 +10439,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Rescue - Instant Help When You Need It",
@@ -10343,7 +10465,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "OmnySense",
@@ -10368,7 +10491,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "MOR -  Medical Centers",
@@ -10393,7 +10517,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Atvisor",
@@ -10418,7 +10543,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "OPERATING TOGETHER",
@@ -10443,7 +10569,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Israeli National Academy of Science in Medicine",
@@ -10468,7 +10595,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "AVAMind",
@@ -10493,7 +10621,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Squadron 325 טייסת",
@@ -10518,7 +10647,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "SAHAR-Online Mental Support",
@@ -10543,7 +10673,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Monitor Innovative Telemedicine",
@@ -10568,7 +10699,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "JoyMee",
@@ -10593,7 +10725,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "CureFacts",
@@ -10618,7 +10751,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Istishari Arab Hospital",
@@ -10643,7 +10777,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "ARHIMOTION",
@@ -10668,7 +10803,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Clinical Research Center of Tel Aviv",
@@ -10693,7 +10829,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Kalir Israel",
@@ -10718,7 +10855,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "HealthONE – Israel Center for Healthcare Innovation and Collaboration",
@@ -10743,7 +10881,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "IMFA - Integrative Medicine For All",
@@ -10768,7 +10907,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "LONGEVIX",
@@ -10793,7 +10933,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "BAYIT CHAM",
@@ -10818,7 +10959,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "ShizimVS",
@@ -10843,7 +10985,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "QualiGene Ltd. - Proficiency Testing for Molecular Diagnostic Laboratories",
@@ -10868,7 +11011,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Shoenbrun Acadmic Nursing School (Ichilov)",
@@ -10893,7 +11037,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Voiceover Israel - הקול שבפנים",
@@ -10918,7 +11063,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "MediSparks (acquired)",
@@ -10943,7 +11089,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Global Healthcare Direct",
@@ -10968,7 +11115,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "PreSee",
@@ -10993,7 +11141,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "PrevisionDX",
@@ -11018,7 +11167,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "ManageMed",
@@ -11043,7 +11193,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Artisan Sonics",
@@ -11068,7 +11219,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "EMASMED",
@@ -11093,7 +11245,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "KetaMind Israel",
@@ -11118,7 +11271,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Aprinove",
@@ -11143,7 +11297,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Sensible Labs",
@@ -11168,7 +11323,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Medisafe medical tourism",
@@ -11193,7 +11349,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "CliniCult",
@@ -11218,7 +11375,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Dror LaNefesh Israel",
@@ -11243,7 +11401,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Plexidoc",
@@ -11268,7 +11427,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Help Plus (Help+)",
@@ -11293,7 +11453,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Liv",
@@ -11318,7 +11479,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Ezra Le'Marpeh by Rabbi Firer",
@@ -11343,7 +11505,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Goaceit",
@@ -11368,7 +11531,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Innovito MD",
@@ -11393,7 +11557,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Med2Cast",
@@ -11418,7 +11583,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "DoQme",
@@ -11443,7 +11609,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Bloomlist 🇮🇱",
@@ -11468,7 +11635,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Toch Creative",
@@ -11493,7 +11661,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Theranote",
@@ -11518,7 +11687,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "ARIEL LABORATOIRE",
@@ -11543,7 +11713,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Yisheng9.com",
@@ -11568,7 +11739,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "inivee",
@@ -11593,7 +11765,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Healife Systems",
@@ -11618,7 +11791,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Cognitive Behavioral Therapy (LI) טיפול קוגניטיבי התנהגותי",
@@ -11643,7 +11817,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "DiaHeroes",
@@ -11668,7 +11843,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Innoccu",
@@ -11693,7 +11869,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "FlowPed Ltd",
@@ -11718,7 +11895,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "S.L Medical&Nursing",
@@ -11743,7 +11921,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "TherapyAlly",
@@ -11768,7 +11947,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "GADY Group",
@@ -11793,7 +11973,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Home care stack - Hacking COVID-19",
@@ -11818,7 +11999,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Friends of the Edith Wolfson Medical Center",
@@ -11843,7 +12025,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "YallaDoctors",
@@ -11868,7 +12051,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Goodha",
@@ -11893,7 +12077,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Mindomics",
@@ -11918,7 +12103,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Managemed-Future-Hospital",
@@ -11943,7 +12129,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "קונסיליום - מומחים בליווי רפואי - Consilium",
@@ -11968,7 +12155,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Bikurim",
@@ -11993,7 +12181,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Neurobica",
@@ -12018,7 +12207,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Carenet IL",
@@ -12043,7 +12233,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "VertiGoes",
@@ -12068,7 +12259,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "HOBar",
@@ -12093,7 +12285,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "TechCare Ventures",
@@ -12118,7 +12311,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "One on One - Your Home in the World of Therapy",
@@ -12143,7 +12337,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Loving Lions",
@@ -12168,7 +12363,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "ThetaFlow",
@@ -12193,7 +12389,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Dr. Avi Ohayon",
@@ -12218,7 +12415,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Play & Reality",
@@ -12243,7 +12441,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Dorot Geriatric Centre",
@@ -12268,7 +12467,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Spokoino.me",
@@ -12293,7 +12493,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Vectorious Medical Technologies",
@@ -12304,13 +12505,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "51-200",
-   "business_leader_in_place": "Yes: Amihay Shraga (VP Operations); Miki Shilinger (VP Operations)",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Vectorious Medical Technologies develops novel treatment for heart failure patients which is based on physician directed, patients’ self-management paradigm. Le",
-   "why_lydia": "",
+   "why_lydia": "Small company (51-200) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "vectoriousmedtech.com",
    "linkedin": "https://www.linkedin.com/company/vectorious-medical-technologies/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -12318,7 +12519,8 @@ window.RADAR_DATA = {
    "open_roles": "1",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Q Core Medical Ltd.",
@@ -12343,7 +12545,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "MST - Medical Surgery Technologies",
@@ -12368,7 +12571,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Vensica Medical",
@@ -12393,7 +12597,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "DALI Medical Devices",
@@ -12418,7 +12623,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Tzamal Medical Group",
@@ -12443,7 +12649,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Oxitone Medical",
@@ -12468,7 +12675,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Healium Medical",
@@ -12493,7 +12701,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Laminate Medical Technologies Ltd.",
@@ -12504,13 +12713,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "Yes: Ran Agam (VP Operations)",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Laminate Medical Technologies is committed to advancing arteriovenous fistula (AVF) function for hemodialysis patients globally. Laminate’s flagship product, Va",
-   "why_lydia": "",
+   "why_lydia": "Small company (11-50) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "www.laminatemedical.com",
    "linkedin": "https://www.linkedin.com/company/laminate-medical/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -12518,7 +12727,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Perflow Medical",
@@ -12543,7 +12753,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Estar Medical",
@@ -12568,7 +12779,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "EyeYon Medical",
@@ -12593,7 +12805,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Ornim Medical",
@@ -12618,7 +12831,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Stratasys Medical",
@@ -12643,7 +12857,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Sealantium Medical",
@@ -12668,7 +12883,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Restore Medical",
@@ -12693,7 +12909,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Sensible Medical Innovations Ltd.",
@@ -12718,7 +12935,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Synchrony Medical",
@@ -12743,7 +12961,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "ClearCut Medical Ltd.",
@@ -12768,7 +12987,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Append Medical",
@@ -12793,7 +13013,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "IVT Medical Ltd.",
@@ -12818,7 +13039,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "VVT Medical",
@@ -12843,7 +13065,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Exero Medical",
@@ -12868,7 +13091,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "ART MEDICAL Ltd.",
@@ -12893,7 +13117,8 @@ window.RADAR_DATA = {
    "open_roles": "2",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "EndoGI Medical",
@@ -12918,7 +13143,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "CAPS Medical",
@@ -12943,7 +13169,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Sela Medical Ltd.",
@@ -12968,7 +13195,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "EARWAYS Medical Ltd.",
@@ -12993,7 +13221,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Valve Medical",
@@ -13018,7 +13247,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Flight Medical Innovations Ltd.",
@@ -13029,13 +13259,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "Yes: Iris Bar-Shlomo (Chief Operating Officer (COO)); Moti Greisas (COO)",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Flight Medical Innovations Ltd. develops, manufactures and markets medical devices for respiratory applications...",
-   "why_lydia": "",
+   "why_lydia": "Small company (11-50) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "www.flight-medical.com",
    "linkedin": "https://www.linkedin.com/company/flight-medical-innovations-ltd./",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -13043,7 +13273,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "GTI Medical Ltd",
@@ -13068,7 +13299,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "SMART Medical Systems LTD.",
@@ -13079,13 +13311,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "Yes: Dror Galron (VP R&D and Operations )",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "SMART Medical Systems Ltd. is a pioneer in the development and manufacture of world-leading medical devices...",
-   "why_lydia": "",
+   "why_lydia": "Small company (11-50) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "www.smartmedsys.com",
    "linkedin": "https://www.linkedin.com/company/smart-medical-systems/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -13093,7 +13325,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Aerotel Medical Systems",
@@ -13118,7 +13351,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "NINA Medical",
@@ -13143,7 +13377,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "NI Medical",
@@ -13168,7 +13403,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Sinusafe Medical",
@@ -13193,7 +13429,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Gad Medical",
@@ -13218,7 +13455,8 @@ window.RADAR_DATA = {
    "open_roles": "1",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "PhotoPill Medical",
@@ -13243,7 +13481,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Neopharm Medical Supplies",
@@ -13254,13 +13493,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "Yes: Alon Segal (General Manager); Tali Lavi (Vice President Operations); Sefi Argaman (General manager)",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Neopharm Medical Supplies was established in 1987.  Since its establishment, the company has been specializing in market development and sales of top of the lin",
-   "why_lydia": "",
+   "why_lydia": "Small company (11-50) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "www.neopharm.co.il",
    "linkedin": "https://www.linkedin.com/company/neopharm-medical/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -13268,7 +13507,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Snipe Medical",
@@ -13293,7 +13533,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Eternium Medical",
@@ -13318,7 +13559,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "R-Cure Medical Ltd.",
@@ -13343,7 +13585,8 @@ window.RADAR_DATA = {
    "open_roles": "1",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "IDEA Bio-Medical",
@@ -13368,7 +13611,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "MICA AI Medical",
@@ -13393,7 +13637,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Gil Medical Group Ltd.",
@@ -13418,7 +13663,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Pylon Medical",
@@ -13443,7 +13689,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Paieon Medical",
@@ -13454,13 +13701,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "Yes: Amir Blumenfeld (coo, pm)",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Paieon Medical is a medical imaging company pioneering in the field of real-time image analysis for cardio-vascular interventional procedures.    Paieon offers ",
-   "why_lydia": "",
+   "why_lydia": "Small company (11-50) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "www.paieon.com",
    "linkedin": "https://www.linkedin.com/company/paieon-medical/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -13468,7 +13715,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Eximo Medical",
@@ -13493,7 +13741,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Matskin Medical Devices LTD",
@@ -13518,7 +13767,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "E-Motion Medical Ltd",
@@ -13543,7 +13793,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Reborn Medical",
@@ -13568,7 +13819,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Focal Medical Technology LTD.",
@@ -13593,7 +13845,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Biop Medical Ltd.",
@@ -13618,7 +13871,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "ALTHEA MEDICAL LTD",
@@ -13643,7 +13897,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "ClearMargin Medical LTD",
@@ -13668,7 +13923,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "RMD - Rose Medical Device",
@@ -13693,7 +13949,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Discover Medical Devices Ltd.",
@@ -13718,7 +13975,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "BeWeld Medical",
@@ -13743,7 +14001,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "in2 By Virility Medical",
@@ -13768,7 +14027,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "TINGO MEDICAL LTD",
@@ -13793,7 +14053,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Actics Medical",
@@ -13818,7 +14079,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "MDR&D 2021- Medical Device R&D Summit",
@@ -13843,7 +14105,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "TRILIO - Medical",
@@ -13868,7 +14131,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Kudu Medical Technologies",
@@ -13893,7 +14157,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Voyager Medical Research",
@@ -13918,7 +14183,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Lensy Medical",
@@ -13943,7 +14209,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "AnaCure Medical",
@@ -13968,7 +14235,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Galaxy Medical Tecnologies Ltd",
@@ -13993,7 +14261,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Chemitec - Advanced Medical Solutions",
@@ -14018,7 +14287,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Insuline Medical",
@@ -14043,7 +14313,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "AL-RAD Medical",
@@ -14068,7 +14339,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Triticum Medical",
@@ -14093,7 +14365,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Avnet Medical Equipment Ltd.",
@@ -14118,7 +14391,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "SetBone Medical",
@@ -14143,7 +14417,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "BSP Medical",
@@ -14168,7 +14443,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Dimedico Medical Technologies Ltd.",
@@ -14193,7 +14469,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "HM Medical Solution",
@@ -14218,7 +14495,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Maksons Medical",
@@ -14243,7 +14521,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Yehonatan Medical",
@@ -14268,7 +14547,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Dimoveo Medical",
@@ -14293,7 +14573,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Beaty - By Medical Feedback Technologies Ltd",
@@ -14318,7 +14599,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Renalyte Medical",
@@ -14343,7 +14625,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "CORSENS Medical",
@@ -14368,7 +14651,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Pythagoras Medical Ltd.",
@@ -14393,7 +14677,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Under Pressure Medical ltd.",
@@ -14418,7 +14703,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Peak Medical Ltd",
@@ -14443,7 +14729,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "HumanTouch Surgical",
@@ -14468,7 +14755,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "LapSpace Medical",
@@ -14493,7 +14781,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Nanox Vision",
@@ -14504,13 +14793,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "51-200",
-   "business_leader_in_place": "Yes: Ofir Koren (General Manager, Arc Division)",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Democratizing Medical Imaging",
-   "why_lydia": "",
+   "why_lydia": "Small company (51-200) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "www.nanox.vision",
    "linkedin": "https://www.linkedin.com/company/nanox-imaging/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -14518,7 +14807,8 @@ window.RADAR_DATA = {
    "open_roles": "4",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Pi-Cardia",
@@ -14543,7 +14833,8 @@ window.RADAR_DATA = {
    "open_roles": "3",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Momentis Surgical™",
@@ -14554,13 +14845,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "51-200",
-   "business_leader_in_place": "Yes: Harel Hershkovitz (VP of Global Operations/ Supply Chain  at Momentis Surgical.); Duncan Moffat (Executive Vice President of Coporate Operations)",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Momentis Surgical (formerly Memic Innovative Surgery) is a medical device company founded in 2013 and based in Tel Aviv, Israel with a wholly owned subsidiary b",
-   "why_lydia": "",
+   "why_lydia": "Small company (51-200) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "www.momentissurgical.com",
    "linkedin": "https://www.linkedin.com/company/momentis-surgical/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -14568,7 +14859,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Neurolief",
@@ -14593,7 +14885,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "CorNeat Vision",
@@ -14604,13 +14897,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "Yes: Tzvika (Mike) Fisher (Chief Operating Officer); Lilach Zaks (Head of Operations & HR)",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "​CorNeat Vision is a leading and innovative ophthalmic medical device company, with a product portfolio addressing unmet needs in cornea, glaucoma, and ocular s",
-   "why_lydia": "",
+   "why_lydia": "Small company (11-50) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "www.corneat.com",
    "linkedin": "https://www.linkedin.com/company/corneat-vision/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -14618,7 +14911,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Noraly Medical",
@@ -14643,7 +14937,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Physio-Logic Ltd.",
@@ -14668,7 +14963,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "EyeControl",
@@ -14679,13 +14975,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "Yes: Naftali Schapiro (VP Clinical Operations and customer success )",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Adaptive communication across care settings • Specialties: medical device",
-   "why_lydia": "",
+   "why_lydia": "Small company (11-50) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "www.eyecontrol.co.il",
    "linkedin": "https://www.linkedin.com/company/eyecontrol/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -14693,7 +14989,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Inovytec",
@@ -14704,13 +15001,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "Yes: Arik Kochanovski (Vice President Operations); Benny Harati (VP Operations)",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Inovytec Medical Solutions Ltd. (“Inovytec”) specializes in cutting-edge technologies for medical emergencies’ first-line solutions, particularly for respirator",
-   "why_lydia": "",
+   "why_lydia": "Small company (11-50) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "www.inovytec.com",
    "linkedin": "https://www.linkedin.com/company/inovytec-medical-solutions/",
-   "fit": "100",
+   "fit": "115",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -14718,7 +15015,8 @@ window.RADAR_DATA = {
    "open_roles": "1",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Anatomy Medical Technologies",
@@ -14743,7 +15041,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "ProIV Medical",
@@ -14768,7 +15067,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Laserlux Medical ltd",
@@ -14793,7 +15093,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Longan Medical Ltd.",
@@ -14818,7 +15119,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Synergy3DMed",
@@ -14843,7 +15145,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Quintra Medical",
@@ -14868,7 +15171,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Bioxtreme Rehabilitation Robotics",
@@ -14893,7 +15197,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Shell-Case Ltd",
@@ -14918,7 +15223,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "MEDX Xelerator LP",
@@ -14943,7 +15249,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Radiaction Ltd.",
@@ -14968,7 +15275,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Magna Mater Medical",
@@ -14993,7 +15301,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Inspira Technologies",
@@ -15004,7 +15313,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Yariv Hillel (Vice President Operations); Avi Shabtay (COO | Acting VP R&D & RA )",
    "signal": "Inspira Technologies (NASDAQ: IINN) is a commercial-stage medical device company specializing in advanced respiratory support and real-time blood monitoring sol",
    "why_lydia": "",
    "warm_path": "",
@@ -15018,7 +15327,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "MENIMED Medical",
@@ -15029,13 +15339,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "An innovative disposable and radiolucent spinal retractor –\nfor minimally invasive surgical procedures",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/menimed/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -15043,7 +15353,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Meir-Roz Medical",
@@ -15068,7 +15379,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Sarel Medical Equipment and Medicine Services",
@@ -15093,7 +15405,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "AH2I Medical Group",
@@ -15118,7 +15431,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Techsomed",
@@ -15143,7 +15457,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "MobileODT",
@@ -15168,7 +15483,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "R.S NESS Group - Solutions For Life Science Companies",
@@ -15193,7 +15509,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "VeinWay Ltd.",
@@ -15218,7 +15535,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Israel",
@@ -15243,7 +15561,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "B. Medical Logistics B.M.L",
@@ -15254,13 +15573,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/b.-medical-logistics-b.m.l/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -15268,7 +15587,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "VITALERTER",
@@ -15279,7 +15599,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Sammy E. (Vice President Of Marketing And Business Development); 荣荣 苗 (COO)",
    "signal": "Reinvent Elderly Care and Patient Safety - \nNext Generation Monitoring for Modern Healthcare Facilities • Specialties: Medical devices",
    "why_lydia": "",
    "warm_path": "",
@@ -15293,7 +15613,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Pollogen",
@@ -15318,7 +15639,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Bendit Technologies",
@@ -15329,13 +15651,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "...venture between three experienced groups from production, Quality& Regulation and development in the medical field.",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/bendit-technologies/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -15343,7 +15665,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "PathKeeper",
@@ -15354,7 +15677,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Bojan Matovski (General Manager, CEO at the Skopje branch)",
    "signal": "PathKeeper was co-founded by a HSS trained spine surgeon in Israel frustrated by current robotic and navigation systems, and a medical 3-D camera engineering ex",
    "why_lydia": "",
    "warm_path": "",
@@ -15368,7 +15691,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "New Phase",
@@ -15379,7 +15703,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Irie Meltzer (VP Business Development)",
    "signal": "Specialties: medical device",
    "why_lydia": "",
    "warm_path": "",
@@ -15393,7 +15717,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "INNOVENTRIC",
@@ -15418,7 +15743,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "CartiHeal",
@@ -15429,13 +15755,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "CartiHeal, a privately-held medical device company with headquarters in Israel, develops proprietary implants for the treatment of cartilage and osteochondral d",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/cartiheal/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -15443,7 +15769,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "MedHub-AI",
@@ -15454,7 +15781,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Yarden Bruch-El (COO and RA)",
    "signal": "MedHub-AI develops deep learning video analysis algorithms in order to provide accurate diagnostic insights and practical guidance for physicians.  MedHub-AI al",
    "why_lydia": "",
    "warm_path": "",
@@ -15468,7 +15795,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "EZbra",
@@ -15479,7 +15807,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Daniela Mavor (VP Strategy and Corporate Development); Addi Gefen (Head of Operations); Karina Cadovica-Saltupere (Vice President of Business Development)",
    "signal": "..., standing at the forefront of medical device innovation. Our flagship product, EZbra, is the world’s first...",
    "why_lydia": "",
    "warm_path": "",
@@ -15493,7 +15821,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "RevitalVision",
@@ -15518,7 +15847,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "ICI Meeting December 6-8, 2026",
@@ -15543,7 +15873,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "AMI Technologies",
@@ -15568,7 +15899,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "CardioVia",
@@ -15579,7 +15911,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Or Hazan (Co-Founder & COO)",
    "signal": "CardioVia is a medical device company founded and located in Israel. We at CardioVia provide physicians with a minimally invasive access capability to the heart",
    "why_lydia": "",
    "warm_path": "",
@@ -15593,7 +15925,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "CRIL Tech",
@@ -15618,7 +15951,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "P.Square Medical Ltd.",
@@ -15643,7 +15977,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "BDR Group",
@@ -15668,7 +16003,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Picodya",
@@ -15693,7 +16029,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Gamida Ltd.",
@@ -15718,7 +16055,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Trupharm Ltd.",
@@ -15743,7 +16081,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Orimed GTD",
@@ -15768,7 +16107,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Exalenz Bioscience Ltd.",
@@ -15793,7 +16133,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Luminera LTD",
@@ -15818,7 +16159,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Shizim Group",
@@ -15843,7 +16185,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "NeuroAudit",
@@ -15854,13 +16197,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "NeuroAudit is developing technologies based on psychoacoustics ultrasonic stimulation for various medical and wellness applications, such as personalized treatm",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/neuroaudit/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -15868,7 +16211,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "OrSense",
@@ -15893,7 +16237,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Sanoculis Ltd.",
@@ -15904,13 +16249,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Sanoculis Ltd. is a company specializing in ophthalmic medical device technology.",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/sanoculis/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -15918,7 +16263,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Nanopass Technologies Ltd.",
@@ -15943,7 +16289,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Curespec",
@@ -15954,7 +16301,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Liron Housman (Director of Business Development)",
    "signal": "Offering nephrology and cardiovascular solutions, a medical device for Chronic Kidney Disease & Hypertension management",
    "why_lydia": "",
    "warm_path": "",
@@ -15968,7 +16315,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Dr. David Yakobi- Cardiac Surgeon / Medical Consultant",
@@ -15979,13 +16327,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Cardio-Thoracic Surgery, Cardiology, Vascular Surgery, Intensive Care, Emergency Medicine, TeleMedicine, Digital-Health",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/davidyakobi/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -15993,7 +16341,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "ATLASense Biomed",
@@ -16018,7 +16367,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Levant",
@@ -16029,7 +16379,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Sariel Nahmanovitz (Vice President Operations)",
    "signal": "80 years of delivering innovative medical technologies and treatment solutions.",
    "why_lydia": "",
    "warm_path": "",
@@ -16043,7 +16393,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "CASTOMADE",
@@ -16068,7 +16419,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "S.T International Ophthalmic Lenses",
@@ -16079,13 +16431,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Specialties: Medical Devices",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/s-t-international-ophthalmic-lenses/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -16093,7 +16445,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "LuminX",
@@ -16104,13 +16457,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "...brings together a multidisciplinary team of experts with extensive experience in medical device R&D, machine learning...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/luminx-smile/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -16118,7 +16471,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Medisim Ltd.",
@@ -16143,7 +16497,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Tonson-Labs",
@@ -16154,13 +16509,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "WHO WE ARE:   Tonson Labs is a pioneer in the development of medical devices – an expert engineering turnkey concept...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/tonsonlabs/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -16168,7 +16523,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Hospitech Respiration Ltd.",
@@ -16193,7 +16549,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Medassist Private Medical Services",
@@ -16204,13 +16561,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/medassist-private-medical-services/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -16218,7 +16575,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "HealthWatch Technologies",
@@ -16229,13 +16587,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "...innovative medical device technology company based in Kfar Saba, Israel. It is focused on the development of next generation sensor technologies; and marketi",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/healthwatch-technologies/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -16243,7 +16601,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Core Scientific Creations Ltd.",
@@ -16254,7 +16613,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Lilia Litovshik (Chief Operating Officer)",
    "signal": "About us: Core Scientific Creations, Ltd is a pioneering medical technology company dedicated to revolutionizing wound...",
    "why_lydia": "",
    "warm_path": "",
@@ -16268,7 +16627,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Amos Gazit Ltd.",
@@ -16279,7 +16639,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Eyal Rosenbaum (VP Operations & Service); Einat Gazit (joint managing director)",
    "signal": "...of Israeli medical evolution, industrial development, political and military struggles. Amos Gazit is now retired from managing...",
    "why_lydia": "",
    "warm_path": "",
@@ -16293,7 +16653,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Body Space Medical",
@@ -16318,7 +16679,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "SignaLife",
@@ -16329,7 +16691,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Igal Itzhakov (VP Operations)",
    "signal": "SignaLife is a technology company developing life saving AI optic sensors for medical use. The company’s products are designed to provide a non-invasive and con",
    "why_lydia": "",
    "warm_path": "",
@@ -16343,7 +16705,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "SILBERMANN",
@@ -16368,7 +16731,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "CTS Dental Israel",
@@ -16393,7 +16757,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "M.R.C Ltd-Laboratory Equipment",
@@ -16418,7 +16783,8 @@ window.RADAR_DATA = {
    "open_roles": "1",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "TavTech, Ltd",
@@ -16443,7 +16809,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Mediplast Sterilization Services by Novolog",
@@ -16468,7 +16835,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Equanimity AI",
@@ -16493,7 +16861,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Cellenis",
@@ -16518,7 +16887,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "NeoraVision",
@@ -16529,13 +16899,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "NeoraVision (formerly NanoDrops) is a medical device company developing an optical patterning solution to provide multi...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/nanodrops/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -16543,7 +16913,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Symbiosis",
@@ -16554,13 +16925,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Symbiosis C.M. is an innovative medical device company dedicated to solving anatomical variability in valvular heart disease, allowing better fit and better per",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/symbiosis-cm/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -16568,7 +16939,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "BesTech Ltd.",
@@ -16593,7 +16965,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Al Shaker Scientific u0026 Medical Supplies Co",
@@ -16618,7 +16991,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Amitai",
@@ -16643,7 +17017,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "NLT SPINE",
@@ -16654,13 +17029,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "NLT SPINE vision is to lead the minimally-invasive revolution in spine surgery.    The Company develops and markets medical devices (implants and instruments) i",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/nlt-spine/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -16668,7 +17043,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Inspir Labs",
@@ -16679,13 +17055,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Inspir Labs develops innovative respiratory-related medical devices aimed at ensuring caregivers' safety.",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/inspir-labs-ltd/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -16693,7 +17069,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "PhenoTA",
@@ -16704,7 +17081,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Maya Melnikov (Head of Clinical Data & Operations)",
    "signal": "At PhenoTA, we envision a world where routine blood tests provide unparalleled insights into our health. By introducing novel technology and advanced AI capabil",
    "why_lydia": "",
    "warm_path": "",
@@ -16718,7 +17095,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "EndoWays",
@@ -16743,7 +17121,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Headovations",
@@ -16754,7 +17133,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Ami Prager (COO | Head of North American Operations)",
    "signal": "...to our team. headaloft.com  Headovations HEADALOFT is a registered medical device (FDA / CE MDR). Not a substitute for professional medical advice.",
    "why_lydia": "",
    "warm_path": "",
@@ -16768,7 +17147,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "eBeam4Therapy",
@@ -16793,7 +17173,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Active Lasers",
@@ -16818,7 +17199,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "CoreBone",
@@ -16829,13 +17211,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Bone and Cartilage Regeneration - A scalable coral platform for bone, cartilage, and osteochondral regeneration • Specialties: medical device",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/corebone/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -16843,7 +17225,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "AdOM Advanced Optical Technologies Ltd.",
@@ -16868,7 +17251,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "EndoPulse Ltd.",
@@ -16879,13 +17263,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "EndoPulse is a medical device company developing the next generation of life-saving cardiac support. Our mission is to enhance outcomes for patients with critic",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/endopulse-ltd/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -16893,7 +17277,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "I.C.S Integrity Consulting Services",
@@ -16918,7 +17303,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "LensFree",
@@ -16929,13 +17315,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "LensFree develops a medical imaging system that dramatically reduces the radiation dose and enhances image quality.",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/lensfree/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -16943,7 +17329,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "LINE-A Technologies",
@@ -16968,7 +17355,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "VVT Med Ltd.",
@@ -16979,13 +17367,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "VVT Medical specializes in the research, development and manufacturing of minimally invasive, non-thermal non-tumescent...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/vvt-med-ltd-/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -16993,7 +17381,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Step of Mind ltd",
@@ -17004,13 +17393,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Specialties: medical devices",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/step-of-mind-ltd/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17018,7 +17407,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Bio ReFine Ltd.",
@@ -17029,13 +17419,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Bio-ReFine, an Israeli medical device company in the field of interventional structural cardiology, has developed...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/bio-refine/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17043,7 +17433,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Magnetics Ltd.",
@@ -17054,13 +17445,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "ABOUT US  Magnetics LTD provides leading edge performance solutions in the medical systems sphere. We provide...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/magnetics-ltd/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17068,7 +17459,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "TinnitX",
@@ -17079,13 +17471,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Hear No Evil. \nDeveloping a personal adaptive tinnitus masker • Specialties: medical device",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/tinnitx/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17093,7 +17485,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Cassit",
@@ -17104,13 +17497,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "...company with over 35 medical devices for limb fixation. Following 8-year expertise in splints and assistive devices...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/cassit/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17118,7 +17511,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "JewelSplint",
@@ -17143,7 +17537,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "3Dsil",
@@ -17168,7 +17563,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "ARGAMON-MED",
@@ -17179,13 +17575,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "A company focused on developing miniaturized medical devices for life-saving applications in the field",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/argamon-med/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17193,7 +17589,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "H.R.Z. Software Services LTD",
@@ -17204,13 +17601,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Connecting Medical Devices & Healthcare Information Systems",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/rz-software-services/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17218,7 +17615,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Orcamed",
@@ -17243,7 +17641,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "LDP Consulting",
@@ -17268,7 +17667,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "emsight ltd",
@@ -17279,13 +17679,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Emsight is pioneering groundbreaking, non-invasive cataract treatment solutions, offering ophthalmologists cutting-edge technology to address the root cause of ",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/emsight-ltd/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17293,7 +17693,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Nephronyx",
@@ -17318,7 +17719,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "oggii.",
@@ -17329,13 +17731,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Specialties: medical devices",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/oggii/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17343,7 +17745,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "SinoMedIs Ltd",
@@ -17368,7 +17771,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Medi-Rom",
@@ -17393,7 +17797,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Rafimed Ltd.",
@@ -17418,7 +17823,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "UNFO Med Ltd.",
@@ -17443,7 +17849,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "NOHAYO Ltd",
@@ -17468,7 +17875,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "SYBIONIX",
@@ -17479,13 +17887,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "SYBIONIX LTD,  a leading provider of medical devices, is dedicated to revolutionizing the healthcare...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/yuval/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17493,7 +17901,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Mediseb Ltd.",
@@ -17504,13 +17913,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "...for products in the medical devices field.    Mediseb formally began business operations in 2009 after several years of performing...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/mediseb-ltd-/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17518,7 +17927,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Blueyes",
@@ -17529,13 +17939,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Specialties: Medical Device",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/blueyes/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17543,7 +17953,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Yakar Engineering",
@@ -17568,7 +17979,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Neurokeeper",
@@ -17593,7 +18005,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "MTRE Advanced Technologies Ltd.",
@@ -17618,7 +18031,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "S.L.P. ltd.",
@@ -17643,7 +18057,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Alviv Laser Solutions",
@@ -17654,13 +18069,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "ALVIV Laser Solutions is a bio-convergence medical device company developing distributive and life-changing solutions",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/alviv-laser-solutions/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17668,7 +18083,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Prime Medics LTD Israel",
@@ -17693,7 +18109,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "qualityworks.",
@@ -17704,13 +18121,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Over 17 years of proven experience in the Medical Device industry, offering a variety of quality assurance & regulatory affairs consulting services customized t",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/qualityworkspro/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17718,7 +18135,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "eve medics",
@@ -17743,7 +18161,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "T. Golan Technologies Ltd.",
@@ -17754,13 +18173,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Medical devices & disposable ,manufactoring services - full turn key solution. Clean room manufacturing-ISO Class 7&8.",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/t-golan-technologies-ltd/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17768,7 +18187,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Accurate Studio",
@@ -17793,7 +18213,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "ASAP View",
@@ -17804,13 +18225,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Cognitive Airway Management Solutions • Specialties: Medical device",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/asap-view/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17818,7 +18239,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "TREMCO Rubber & Plastic Products",
@@ -17843,7 +18265,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "QABOOST",
@@ -17854,13 +18277,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Supports medical device and pharmaceutical organizations in strengthening quality systems, improving operational control, and building sustainable audit readine",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/qaboost/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17868,7 +18291,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "KeyMedic",
@@ -17879,13 +18303,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "KeyMedic offers Regulatory Affairs, Quality Management System and Compliance expertise to the medical device industry.",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/keymedic/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17893,7 +18317,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Aerotel Ltd",
@@ -17918,7 +18343,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Fotona Israel",
@@ -17943,7 +18369,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "ACS med - Advanced Customized Solutions",
@@ -17954,13 +18381,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "ACS-Med is a Manufacturer-Supplier Company with many years of market presence and experience in the medical field worldwide.   We supply quality products for th",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/acs-med/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17968,7 +18395,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "I.M.S DISTRIBUTORS",
@@ -17979,13 +18407,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Since 2013 I.M.S. Innovative Medical Solutions, has been leading the Israeli Foot & Ankle implants Market.",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/i-m-s-distributors/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -17993,7 +18421,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "RegulogPlus (Medical Device)",
@@ -18018,7 +18447,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Gamidor Diagnostics",
@@ -18043,7 +18473,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "POCARED Diagnostics Ltd.",
@@ -18068,7 +18499,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "ENCO Scientific Services and Diagnostics",
@@ -18093,7 +18525,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "SANA Diagnostics LTD",
@@ -18118,7 +18551,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Hemo AI",
@@ -18129,13 +18563,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Hemo AI is an early-stage medical-device company developing an autonomous platform for longitudinal blood monitoring...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/hemoai/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -18143,7 +18577,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Stabilix AI",
@@ -18168,7 +18603,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Morpheus.AI",
@@ -18179,13 +18615,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "At Morpheus-AI, we developed a decision support system to help physicians prioritize what truly matters in a timely manner, aiming to prevent complications. We ",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/morpheus-lab/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -18193,7 +18629,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "2Care - 24\\7 AI supervision for your elderly & caregivers",
@@ -18218,7 +18655,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Serenus.AI",
@@ -18229,13 +18667,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Serenus.AI is the first patented Generative AI system that empowers medical decisions at critical crossroads, saving lives and valuable resources. Serenus.AI in",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/serenus-ai/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -18243,7 +18681,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Maverick Medical AI",
@@ -18254,13 +18693,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Real-Time AI Powered Documentation Improvement and Autonomous Medical Coding",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/maverick-medical-ai/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -18268,7 +18707,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Bookit.ai",
@@ -18279,13 +18719,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Bookit.ai reduces the wait time for patients to receive medical appointments. We use automated scheduling assistants to create a comprehensive platform of docto",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/bookit-ai/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -18293,7 +18733,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Haya AI",
@@ -18304,13 +18745,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "AI Assistant for Families with Neurodivergent Children",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/talkhaya/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -18318,7 +18759,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "SHL Telemedicine",
@@ -18343,7 +18785,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Elfi-Tech",
@@ -18354,13 +18797,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Elfi-Tech’s mission is to develop non-invasive blood flow monitoring solutions for in-hospital and home care • Specialties: Patient Monitoring",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/elfi-tech-ltd/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -18368,7 +18811,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Vaica",
@@ -18379,13 +18823,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Digital health company that offers a patient-support platform coupled with medication management IoT devices for RPM",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/vaica/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -18393,7 +18837,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Commwell Research & Development",
@@ -18404,13 +18849,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Commwell provides state of the art tools for sophisticated remote patient monitoring, wellness, remote diagnostic...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/commwell-research-development/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -18418,7 +18863,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Da-Ta Biotech Ltd",
@@ -18443,7 +18889,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "ImPact Biotech",
@@ -18468,7 +18915,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "DenovAI Biotech",
@@ -18493,7 +18941,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "BioLink - TAU Biotech Club",
@@ -18504,7 +18953,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Dor Peer (Co-Founder & Managing Director)",
    "signal": "Welcome to BioLink - The Biotech Club of Tel Aviv University!  🧬The world of life sciences is evolving...",
    "why_lydia": "",
    "warm_path": "",
@@ -18518,7 +18967,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Restart Biotech Ltd",
@@ -18529,13 +18979,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "A group of close friends and some of the finest minds in the Israeli biotech and oncological community we are challenging possible to completely transform outco",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/restart-biotech-ltd/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -18543,7 +18993,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "ADRES Int'l Biotech Consultation & Execution",
@@ -18568,7 +19019,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Oligo Biotech Ltd.",
@@ -18593,7 +19045,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Weizmann Biotech Club",
@@ -18618,7 +19071,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "HBI BIOTECH SCIENCES",
@@ -18643,7 +19097,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Teva Pharmaceuticals",
@@ -18668,7 +19123,8 @@ window.RADAR_DATA = {
    "open_roles": "18",
    "hiring": "Yes: Product Manager; Senior Manager, DMPK Project Leader; AI Technical Lead; Senior Manager, Medical Writing; Global Program Associate Director (GPAD), Innovative Medicines Global Prog",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Tzamal Bio Pharma",
@@ -18693,7 +19149,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Reinvent Pharma",
@@ -18718,7 +19175,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "MSICS Pharma",
@@ -18743,7 +19201,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "InnoCan Pharma",
@@ -18754,7 +19213,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Roni Kamhi (Board member, Director & COO (CSE:INNO) (FSE:IP4) (OTCQB:INN)",
    "signal": "InnoCan Pharma is a pharmaceutical company specializing in developing novel therapeutics that harness the unique healing properties of Cannabinoids to improve q",
    "why_lydia": "",
    "warm_path": "",
@@ -18768,7 +19227,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Ravona Pharma",
@@ -18793,7 +19253,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Dr. Samuelov Better Pharma",
@@ -18818,7 +19279,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Nasus Pharma",
@@ -18843,7 +19305,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Kamari Pharma",
@@ -18868,7 +19331,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Levation Pharma, Ltd.",
@@ -18893,7 +19357,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Pharma Israel",
@@ -18904,7 +19369,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Kobi Tzoref (General Manager)",
    "signal": "...of medicines, vaccines and medical technologies.  Pharma Israel’s main goal is to provide patients in Israel...",
    "why_lydia": "",
    "warm_path": "",
@@ -18918,7 +19383,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Pharma Tamar",
@@ -18943,7 +19409,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "3R Pharma LTD",
@@ -18954,13 +19421,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "3R Pharma LTD is developing effective ophthalmic cannabinoid formulations and therapy to help millions of people suffering from chronic ocular debilitating cond",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/3r-pharma-ltd/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -18968,7 +19435,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Medison Pharma",
@@ -18993,7 +19461,8 @@ window.RADAR_DATA = {
    "open_roles": "10",
    "hiring": "Yes: Senior Applications Specialist; Product Manager, Specialty, Israel; Senior AI Enablement; Senior Product Designer, Business Technology; Global Planning Director",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Mapi Pharma",
@@ -19018,7 +19487,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "PHARMA C",
@@ -19043,7 +19513,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "TRIAL•IN Pharma Ltd",
@@ -19068,7 +19539,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Mybiotics Pharma LTD",
@@ -19093,7 +19565,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "OWC Pharma",
@@ -19118,7 +19591,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Pharma Clinical S.A.G (2003) Ltd.",
@@ -19143,7 +19617,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Peritech Pharma",
@@ -19168,7 +19643,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Calathea Pharma",
@@ -19179,13 +19655,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Calathea Pharma supports all stages of product development and lifecycle to clients in the Chemical, Pharma and related industries.  1.With diverse and in-depth",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/calathea-pharma/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -19193,7 +19669,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Trigone Pharma",
@@ -19218,7 +19695,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "CTG Pharma",
@@ -19243,7 +19721,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Bionic Pharma",
@@ -19268,7 +19747,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Biobis Pharma",
@@ -19293,7 +19773,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Cornes Pharma",
@@ -19318,7 +19799,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Wize Pharma",
@@ -19343,7 +19825,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "BAIBYS™ Fertility",
@@ -19354,13 +19837,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "BAIBYS™ revolutionizes fertility treatment with cutting-edge AI and micro-robotics. Our autonomous system transforms...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/baibys/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -19368,7 +19851,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "FertilAI",
@@ -19393,7 +19877,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Zotal",
@@ -19418,7 +19903,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "ORM Fertility Israel | פונדקאות בארה",
@@ -19443,7 +19929,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": ""
   },
   {
    "name": "AIVF",
@@ -19454,13 +19941,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Next Generation IVF • Specialties: fertility treatments",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/aivf/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -19468,7 +19955,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Cocoa Cure Center, Israel",
@@ -19493,7 +19981,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Science tech"
   },
   {
    "name": "MFC Male Fertility Center",
@@ -19518,7 +20007,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Alternative Pain Clinic in Memory of Dr. Rosa Kotlyar",
@@ -19543,7 +20033,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Axiovale Life Sciences",
@@ -19554,13 +20045,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Life Sciences Strategy & Venture Development | Fertility, Stem Cells & Epigenetics",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/axiovale-life-sciences/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -19568,7 +20059,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Science tech"
   },
   {
    "name": "FertileSAFE Ltd",
@@ -19593,7 +20085,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Eilei-Thyia",
@@ -19618,7 +20111,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "MFC Global",
@@ -19643,7 +20137,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Lotus Femtech AI",
@@ -19668,7 +20163,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Olympus BioProtect",
@@ -19693,7 +20189,8 @@ window.RADAR_DATA = {
    "open_roles": "4",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Compugen",
@@ -19718,7 +20215,8 @@ window.RADAR_DATA = {
    "open_roles": "1",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Isotopia Molecular Imaging ltd",
@@ -19729,7 +20227,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Tzachi Levy (Site General Manager); Uria Goobi (Nuclear Pharmacy General Manager)",
    "signal": "Nuclear medicine, Radiopharmaceuticals, CMO Services • Specialties: Oncology",
    "why_lydia": "",
    "warm_path": "",
@@ -19743,7 +20241,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Novartis Israel",
@@ -19768,7 +20267,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Sight",
@@ -19793,7 +20293,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Neopharm Group",
@@ -19804,7 +20305,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Ran Fuhrer (Vice President, Business Development); Tal Fuhrer (Chief Business Officer); Pini Azulay (General Manager); Nadav Weininger (General Manager)",
    "signal": "...innovative solutions for improving health in the fields of oncology, hematology, autoimmune and metabolic diseases...",
    "why_lydia": "",
    "warm_path": "",
@@ -19818,7 +20319,8 @@ window.RADAR_DATA = {
    "open_roles": "4",
    "hiring": "Yes: Product Manager",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Neopharm Israel",
@@ -19829,7 +20331,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Ran Levin (Vice President Of Business Development); Shelly Lupo (Personal Assistant to General Manager)",
    "signal": "..., Biotechnology or Healthcare markets. We operate mainly in the fields of rare, and orphan diseases, oncology, hematology...",
    "why_lydia": "",
    "warm_path": "",
@@ -19843,7 +20345,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Pangea Biomed",
@@ -19854,7 +20357,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Emmanuel Elalouf (Chief Operating Officer)",
    "signal": "Redefining Precision Oncology",
    "why_lydia": "",
    "warm_path": "",
@@ -19868,7 +20371,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "1E Therapeutics",
@@ -19893,7 +20397,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Schneider Children's Medical Center of Israel",
@@ -19918,7 +20423,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "NeoTX Therapeutics LTD",
@@ -19943,7 +20449,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "KinBio",
@@ -19968,7 +20475,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "TargetGene Biotechnologies LTD",
@@ -19993,7 +20501,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Nexentis Technologies",
@@ -20004,13 +20513,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "...on mitochondrial biology, precision oncology, and inflammatory metabolic diseases. The company biotechnology segment, driven...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/nexentis-tech/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -20018,7 +20527,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Biopharma Investment and Management",
@@ -20043,7 +20553,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "RGL Research",
@@ -20068,7 +20579,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Vidac Pharma",
@@ -20093,7 +20605,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "NanoGhost",
@@ -20118,7 +20631,8 @@ window.RADAR_DATA = {
    "open_roles": "1",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Metabomed Ltd.",
@@ -20143,7 +20657,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Vaxil Bio Ltd.",
@@ -20168,7 +20683,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Infiniplex",
@@ -20193,7 +20709,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "ViruCure Therapeutics",
@@ -20204,13 +20721,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Specialties: Oncology",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/virucure-therapeutics/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -20218,7 +20735,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "DeepOncology AI",
@@ -20229,13 +20747,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Deep Learning & Quantum computing • Specialties: oncology",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/bayesian-io/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -20243,7 +20761,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Nanorobotics",
@@ -20254,13 +20773,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "...through the membrane until disrupting its nucleus. We are bringing a new modality to oncology - Mechanotherapy. Our recent animal studies...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/nanorobotics/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -20268,7 +20787,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Sheba International Division",
@@ -20293,7 +20813,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Cancer Hope",
@@ -20318,7 +20839,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Urology Department, Sheba Medical Center",
@@ -20343,7 +20865,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Medinex",
@@ -20368,7 +20891,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "AIEMD.ai",
@@ -20379,13 +20903,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Precision Oncology, Simplified.  We build explainable AI based CDS platform that doctors can actually trust.",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/aiemd-ai/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -20393,7 +20917,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "NetwoRx Bio",
@@ -20418,7 +20943,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Hiveomics",
@@ -20443,7 +20969,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "medisracenter medical tourism",
@@ -20468,7 +20995,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "ThinkingBio",
@@ -20479,13 +21007,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Business Development & Investment Banking • Specialties: Oncology",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/thinkingbio-ltd/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -20493,7 +21021,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Metabomed",
@@ -20518,7 +21047,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Smartomica Clinic",
@@ -20543,7 +21073,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Medilis Systems ltd.",
@@ -20568,7 +21099,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "MetaBrain-BioSystesms",
@@ -20593,7 +21125,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Future MD Solutions",
@@ -20618,7 +21151,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "eSelf AI (acquired by Kaltura)",
@@ -20629,13 +21163,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "...for thousands of years. While texting, which began just 30 years ago, has had some negative effects on mental health...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/eself-ai/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -20643,7 +21177,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "NeuroKaire",
@@ -20654,7 +21189,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: David Pattison, CPA (Vice President, Business Development); Sivan Shemesh (Head of HR and Operations)",
    "signal": "...connected and learn more about our mission to revolutionize mental health: https://linktr.ee/NeuroKaire",
    "why_lydia": "",
    "warm_path": "",
@@ -20668,7 +21203,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Mind Guard",
@@ -20679,13 +21215,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "AI Diagnostics. Human Strategy. Measurable Fixes. Your AI and Automation Officer • Specialties: Mental health",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/mind-guard/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -20693,7 +21229,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Dive Health",
@@ -20704,13 +21241,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Solving the international mental health personnel crisis using AI!",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/divehealths/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -20718,7 +21255,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "MoodKnight by 4Girls, Ltd.",
@@ -20743,7 +21281,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "SmartClinic קליניקה חכמה",
@@ -20768,7 +21307,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Day21",
@@ -20793,7 +21333,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "The Red Swan - Universal natural medicine",
@@ -20804,13 +21345,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "...a wide spectrum of conditions – from consciousness and mental health, dermatology and orthopedics, to immunology...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/theredswan/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -20818,7 +21359,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "בואו Come Together",
@@ -20843,7 +21385,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Vision Elements",
@@ -20854,13 +21397,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "...medical imaging, homeland security, satellite and aerial imaging, consumer and industrial inspection...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/vision-elements/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -20868,7 +21411,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Algotec",
@@ -20879,13 +21423,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Creating innovative medical imaging solutions",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/algotec/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -20893,7 +21437,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "QART Medical",
@@ -20904,13 +21449,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "A first-in-class, real-time 3D imaging system providing a quantitative topographic map of the sperm morphology.",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/qart-medical/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -20918,7 +21463,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "RTC-Vision Ltd.",
@@ -20929,13 +21475,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "...in Machine Learning, Deep Learning, 3D technologies, advanced Image Processing, Medical Imaging, Visual Inspection, and Robotics, RTC Vision caters to a dive",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/rtc-vision-ltd./",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -20943,7 +21489,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Virusight Diagnostic",
@@ -20968,7 +21515,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Spectralics",
@@ -20979,13 +21527,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "...Development Kit) for imaging systems functions as a technological infrastructure designed to support advanced displays, interfaces, cameras, sensors, medical",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/spectralics/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -20993,7 +21541,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Knell Family Institute for Artificial Intelligence",
@@ -21018,7 +21567,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Sagol Brain Institute",
@@ -21043,7 +21593,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Science tech"
   },
   {
    "name": "Getter Bio Med",
@@ -21054,13 +21605,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "...and most experienced companies in the medical, scientific, and industrial sectors. With decades of expertise, we specialize in the import, marketing, and dis",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/getter-bio-med/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -21068,7 +21619,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Deep Vision Systems",
@@ -21079,13 +21631,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "We’re all about computer vision and AI, with the goal to transform innovative ideas into real-world solutions. Our expertise spans making factories and logistic",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/deep-vision-systsems/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -21093,7 +21645,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Ardon Medical Equipment Ltd",
@@ -21104,7 +21657,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Alon Eisenstadt (General Manager)",
    "signal": "Ardon Medical Equipment Ltd. is an Israeli company founded in 1981, with over 40 years of experience in the healthcare sector. The company specializes in the di",
    "why_lydia": "",
    "warm_path": "",
@@ -21118,7 +21671,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "RF With Care",
@@ -21129,13 +21683,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Microwave Design House • Specialties: Medical Imaging",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/rf-with-care/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -21143,7 +21697,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "SAMPL Lab",
@@ -21168,7 +21723,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Zebrafish community IDEA Bio-Medical",
@@ -21193,7 +21749,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Niev Pacific Connections",
@@ -21204,13 +21761,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "...Products for High Resolution Imaging and Medical equipment.",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/niev-pacific-connections/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -21218,7 +21775,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "PacsSee Imaging Platforms Ltd.",
@@ -21243,7 +21801,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "MedSof-Imaging",
@@ -21254,13 +21813,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "MedSoft-Imaging is a boutique software company specializing in the development of software for medical imaging products. MedSoft-Imaging offers a full range of ",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/medsof/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -21268,7 +21827,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "BOARDTECH-LTD",
@@ -21293,7 +21853,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": ""
   },
   {
    "name": "Medgate Global",
@@ -21304,7 +21865,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Shlomit Berlinka Valenstein (Chief Operating Officer at Medgate Global)",
    "signal": "MedGate is a next-generation remote proctoring and telepresence platform that revolutionizes how medical procedures...",
    "why_lydia": "",
    "warm_path": "",
@@ -21318,7 +21879,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "Offner Technologies",
@@ -21329,13 +21891,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Patent-pending acoustic measurement designed for radiation-free, micron-precision medical imaging.",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/offner-technologies/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -21343,7 +21905,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Dentstorm Ltd.",
@@ -21368,7 +21931,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Healthtech"
   },
   {
    "name": "3D Surgical Center",
@@ -21379,13 +21943,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Our goal is to improve healthcare through personalized surgical technologies",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/3d-surgical-center/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -21393,7 +21957,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "OCON Therapeutics",
@@ -21418,7 +21983,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "MediWound",
@@ -21443,7 +22009,8 @@ window.RADAR_DATA = {
    "open_roles": "3",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Valtech Cardio",
@@ -21454,13 +22021,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Valtech Cardio Ltd., develops devices for the treatment of mitral valve regurgitation (MR), the most common heart valve disease. The company develops a range of",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/valtech-cardio/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -21468,7 +22035,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Phantom GI",
@@ -21493,7 +22061,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "WoundClot",
@@ -21518,7 +22087,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "XPlan",
@@ -21543,7 +22113,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "PolyPid Ltd.",
@@ -21554,7 +22125,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Ori Warshavsky (Chief Operating Officer - US Operations); Jean-Marc Hagai (Chief Commercial / Business Officer); Maria Rubin (Executive Vice President (EVP) of Operations); Shifra Fain-Shmueli (Head o",
    "signal": "...novel, locally administered therapies to improve surgical outcomes. Our PLEX (Polymer-Lipid Encapsulation matriX) technology is a unique platform that is anc",
    "why_lydia": "",
    "warm_path": "",
@@ -21568,7 +22139,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Med-Pro Co'​",
@@ -21593,7 +22165,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Vvital Biomed Ltd.",
@@ -21604,13 +22177,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Vvital is developing a novel transcatheter mitral valve repair solution (VLR) for treatment of the mitral valve leakage, known as Mitral Regurgitation (MR). The",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/vvital-biomed-ltd/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -21618,7 +22191,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
   },
   {
    "name": "Implay Technologies Ltd - Dental Implants and Accessories Manufacturer",
@@ -21643,7 +22217,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "ClickDent",
@@ -21668,7 +22243,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Dr Zubery - dental clinic",
@@ -21693,7 +22269,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Magnolia Aesthetics",
@@ -21718,7 +22295,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Melav",
@@ -21729,13 +22307,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Melav is an AI-assisted perioperative guidance platform for patients, surgeons and hospitals.  From preparation to recovery, Melav helps surgical teams structur",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/melav-care/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -21743,7 +22321,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Dr. Eidelman's Tel Aviv Dental Clinic",
@@ -21768,7 +22347,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "MediSale",
@@ -21793,7 +22373,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "Mediclase",
@@ -21818,7 +22399,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "MediGlow IL",
@@ -21829,13 +22411,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "...medicine and plastic surgery, including innovative implants, surgical technologies, energy-based devices, injectables...",
-   "why_lydia": "",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "",
    "linkedin": "https://www.linkedin.com/company/mediglow-il/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Low",
    "status": "To check",
@@ -21843,7 +22425,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": ""
+   "israel_presence": "",
+   "sector": "Medtech"
   },
   {
    "name": "NYX Technologies",
@@ -21868,7 +22451,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "",
-   "israel_presence": "Israeli office: Israel; about 8 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Israel; about 8 employees on LinkedIn in Israel",
+   "sector": "Healthtech"
   },
   {
    "name": "Guardoc Health",
@@ -21893,7 +22477,8 @@ window.RADAR_DATA = {
    "open_roles": "1",
    "hiring": "Yes: Product Manager",
    "hq": "New York City, NY, United States",
-   "israel_presence": "Israeli office: Tel Aviv; about 32 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Tel Aviv; about 32 employees on LinkedIn in Israel",
+   "sector": "Healthtech"
   },
   {
    "name": "Datos Health",
@@ -21918,7 +22503,8 @@ window.RADAR_DATA = {
    "open_roles": "",
    "hiring": "",
    "hq": "New York City, NY, United States",
-   "israel_presence": "Israeli office: ?; about 27 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: ?; about 27 employees on LinkedIn in Israel",
+   "sector": "Healthtech"
   },
   {
    "name": "S.A.SAGUY Ltd",
@@ -21929,13 +22515,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "2-10",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Precision Materials & Medical Device Components | Representing Leading Global Manufacturers in Israel\n ",
-   "why_lydia": "",
+   "why_lydia": "Small company (2-10) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "saguy.net",
    "linkedin": "https://www.linkedin.com/company/s-a-saguy-ltd/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Medium",
    "status": "To check",
@@ -21943,7 +22529,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": "Israeli office: Savyon"
+   "israel_presence": "Israeli office: Savyon",
+   "sector": "Medtech"
   },
   {
    "name": "Magenta Medical Ltd.",
@@ -21954,7 +22541,7 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "51-200",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "Yes: Keri McGovern (Director, Clinical Specialist Operations); Veronica Lewis (Director, Clinical Operations); Ori Friedland (Vice President Operations)",
    "signal": "Self-Expanding Percutaneous Mechanical Circulatory Support",
    "why_lydia": "",
    "warm_path": "",
@@ -21968,7 +22555,8 @@ window.RADAR_DATA = {
    "open_roles": "5",
    "hiring": "Yes: Information Technology Manager",
    "hq": "",
-   "israel_presence": "Israeli office: Kadima; about 89 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Kadima; about 89 employees on LinkedIn in Israel",
+   "sector": "Medtech"
   },
   {
    "name": "MedTech Commercialization Institute",
@@ -21993,7 +22581,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": "Israeli office: Hertzeliya; about 4 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Hertzeliya; about 4 employees on LinkedIn in Israel",
+   "sector": "Healthtech"
   },
   {
    "name": "AEYE Health",
@@ -22018,7 +22607,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "New York City, NY, United States",
-   "israel_presence": "Israeli office: Tel Aviv; about 19 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Tel Aviv; about 19 employees on LinkedIn in Israel",
+   "sector": "Healthtech"
   },
   {
    "name": "docdok.health",
@@ -22043,7 +22633,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "Basel, Switzerland",
-   "israel_presence": "Israeli office: Ramat Gan; about 5 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Ramat Gan; about 5 employees on LinkedIn in Israel",
+   "sector": "Healthtech"
   },
   {
    "name": "Grid Health",
@@ -22068,7 +22659,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "Boston, MA, United States",
-   "israel_presence": "Israeli office: Tel Aviv; about 4 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Tel Aviv; about 4 employees on LinkedIn in Israel",
+   "sector": "Healthtech"
   },
   {
    "name": "HealthHub, MTIIR, Israel Ministry of Health",
@@ -22093,7 +22685,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": "Israeli office: Tel-HaShomer; about 1 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Tel-HaShomer; about 1 employees on LinkedIn in Israel",
+   "sector": "Healthtech"
   },
   {
    "name": "Viz.ai",
@@ -22118,7 +22711,8 @@ window.RADAR_DATA = {
    "open_roles": "7",
    "hiring": "Yes: Senior Information Security Manager (GRC Focus)",
    "hq": "San Francisco, CA, United States",
-   "israel_presence": "Israeli office: Tel Aviv; about 127 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Tel Aviv; about 127 employees on LinkedIn in Israel",
+   "sector": "Healthtech"
   },
   {
    "name": "Life-Medic",
@@ -22129,13 +22723,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "Revolutionize Healthcare Through Digital-Health Technology 🩺👨‍💻",
-   "why_lydia": "",
+   "why_lydia": "Small company (11-50) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "www.life-medic.com",
    "linkedin": "https://www.linkedin.com/company/life-medic/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Medium",
    "status": "To check",
@@ -22143,7 +22737,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": "Israeli office: Tel Aviv; about 1 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Tel Aviv; about 1 employees on LinkedIn in Israel",
+   "sector": "Healthtech"
   },
   {
    "name": "FeelBetter",
@@ -22168,7 +22763,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "Boston, MA, United States",
-   "israel_presence": "Israeli office: Tel Aviv; about 18 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Tel Aviv; about 18 employees on LinkedIn in Israel",
+   "sector": "Healthtech"
   },
   {
    "name": "DiA Imaging Analysis - acquired by Philips",
@@ -22193,7 +22789,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": "Israeli office: Beersheba, Ramat Gan; about 16 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Beersheba, Ramat Gan; about 16 employees on LinkedIn in Israel",
+   "sector": "Medtech"
   },
   {
    "name": "Dan Innovation",
@@ -22218,7 +22815,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": "Israeli office: Ganei Tikva; about 1 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Ganei Tikva; about 1 employees on LinkedIn in Israel",
+   "sector": "Healthtech"
   },
   {
    "name": "Medical Link",
@@ -22243,7 +22841,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": "Israeli office: Sde Warburg; about 1 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Sde Warburg; about 1 employees on LinkedIn in Israel",
+   "sector": "Medtech"
   },
   {
    "name": "VALFIX Medical",
@@ -22268,7 +22867,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "Framingham, MA, United States",
-   "israel_presence": "Israeli office: Tel Aviv; about 4 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Tel Aviv; about 4 employees on LinkedIn in Israel",
+   "sector": "Medtech"
   },
   {
    "name": "LifeOnKey Inc.",
@@ -22293,7 +22893,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": "Israeli office: Herzlya; about 2 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Herzlya; about 2 employees on LinkedIn in Israel",
+   "sector": "Healthtech"
   },
   {
    "name": "BlueWind Medical",
@@ -22318,7 +22919,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "Salt Lake City, UT, United States",
-   "israel_presence": "Israeli office: Herzliya; about 45 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Herzliya; about 45 employees on LinkedIn in Israel",
+   "sector": "Medtech"
   },
   {
    "name": "StimCardio Medical",
@@ -22343,7 +22945,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "Los Angeles, CA, United States",
-   "israel_presence": "Israeli office: Ness Ziona; about 5 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Ness Ziona; about 5 employees on LinkedIn in Israel",
+   "sector": "Medtech"
   },
   {
    "name": "Assia Medical",
@@ -22354,13 +22957,13 @@ window.RADAR_DATA = {
    "last_round": "",
    "investors_known": "",
    "headcount": "11-50",
-   "business_leader_in_place": "To check",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
    "signal": "The largest surgical group practice in Israel",
-   "why_lydia": "",
+   "why_lydia": "Small company (11-50) with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
    "warm_path": "",
    "website": "www.assia.co.il",
    "linkedin": "https://www.linkedin.com/company/assia-medical/",
-   "fit": "75",
+   "fit": "90",
    "source": "linkedin-search",
    "confidence": "Medium",
    "status": "To check",
@@ -22368,7 +22971,8 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": "Israeli office: Tel Aviv; about 18 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Tel Aviv; about 18 employees on LinkedIn in Israel",
+   "sector": "Medtech"
   },
   {
    "name": "Intratech Medical",
@@ -22393,7 +22997,4818 @@ window.RADAR_DATA = {
    "open_roles": "0",
    "hiring": "No fitting role open",
    "hq": "",
-   "israel_presence": "Israeli office: Shefayim; about 2 employees on LinkedIn in Israel"
+   "israel_presence": "Israeli office: Shefayim; about 2 employees on LinkedIn in Israel",
+   "sector": "Medtech"
+  },
+  {
+   "name": "Insurtech Israel News",
+   "city": "Kfar saba",
+   "commute_zone": "Yes",
+   "segment": "Newspaper Publishing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "All The News In The Israeli Insurtech Ecosystem",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/insurtech-israel-news/",
+   "fit": "60",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Insurtech Israel 2023 Global Summit",
+   "city": "Or Yehuda",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "InsurTech Israel, established to promote and lead the Israeli Insurtech ecosystem",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/insurtech-israel-2023/",
+   "fit": "60",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "InsurTech Israel",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Venture Capital and Private Equity Principals",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
+   "signal": "InsurTech Israel stands at the forefront of the Israeli Insurtech landscape, pioneering innovation across four core domains. Our multifaceted approach encompass",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/insurtechisrael/",
+   "fit": "90",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "The Israeli Insurtech Accelerator",
+   "city": "Tel-Aviv",
+   "commute_zone": "Yes",
+   "segment": "Venture Capital and Private Equity Principals",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "insurtech, insurance, investments, and High Tech",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/the-israeli-insurtech-accelerator/",
+   "fit": "60",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Insurance Secrets",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
+   "signal": "Welcome to INSURANCE SECRETS  In a world where digital risks evolve faster than ever, standard insurance awareness is no longer sufficient. For agencies navigat",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/insurance-secrets/",
+   "fit": "90",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Five Sigma - AI Claims Management",
+   "city": "Tel Aviv-Yafo",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "Yes: Eyal Veitzman (Chief Operating Officer)",
+   "signal": "Five Sigma is a leading insurtech company providing AI-native claims management technology to P&C insurers, MGAs, TPAs, and self-insureds. At the center is Cliv",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/five-sigma/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Softwave",
+   "city": "RISHON LEZION",
+   "commute_zone": "Borderline",
+   "segment": "Technology, Information and Internet",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Softwave provides end-to-end software development and technology consulting services to organizations of all sizes across multiple industries — including Bankin",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/softwaveltd/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Connected Insurance",
+   "city": "Tel aviv",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
+   "signal": "Reconnecting insurance to our everyday lives on digital platforms",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/ci-apfie/",
+   "fit": "90",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Insurtix",
+   "city": "Herzelia",
+   "commute_zone": "To check",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Insurtix is a breakthrough digital core solution in insurance. It enables, using advanced technology and simple and available management tools, to manage end-to",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/insurtix/",
+   "fit": "55",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Olive",
+   "city": "Tel Aviv - Yafo",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
+   "signal": "Olive is rethinking the way people manage insurance and savings - replacing outdated, complex, and non-transparent processes with a simple, clear, and objective",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/olive-ins/",
+   "fit": "90",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "ToChat",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "Yes: Liav Avisror (General Manager)",
+   "signal": "...each lead, when, and what was said. • Reputation protected: our Number Health technology keeps your numbers healthy, so leads...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/callbeat/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "MediMe.AI",
+   "city": "Bnei-Brak",
+   "commute_zone": "To check",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...and empowering them to increase sales, transparency, and retention.  We operate at the intersection of technology and insurance...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/themedime/",
+   "fit": "55",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "VoiceSpin",
+   "city": "Givatayim",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "Yes: Hagit M. (Director of Finance And Operations)",
+   "signal": "VoiceSpin is a cloud-based AI contact center software provider that delivers powerful solutions for SMEs and large enterprises across industries like healthcare",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/voicespin/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "COMPLEYES AI",
+   "city": "Herzliya",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
+   "signal": "...procedures, that must be followed across every role, every day. Across industries, such as construction, healthcare, insurance...",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/sby-innovative-compliance-solutions/",
+   "fit": "90",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Demandoo Insurance",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
+   "signal": "A digital insurance agency focused on global on-demand / episodic insurance solutions",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/demandoo-insurance/",
+   "fit": "90",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Surance.io",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "None found on LinkedIn (partial check)",
+   "signal": "..., enabling insurance carriers to offer a frictionless product to policy holders. Surance.io operates the policy following production, through risk assessment",
+   "why_lydia": "Small company () with no COO / Chief of Staff / ops leader found on LinkedIn: possible cold-email target",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/surance.io/",
+   "fit": "90",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Maximizer AI",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Maximizer AI helps insurance investigators get more out of every conversation, photo, and document.  During live investigative interviews, Maximizer AI provides",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/maximizer-ai/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "N.O.A.H.",
+   "city": "Tel-Aviv",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "AI-processed satellite data for crop insurance.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/n-o-a-h/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Polybot -להבין את פוליסת ביטוח הבריאות הפרטי שלך תוך שניות",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Polybot is an innovative Israeli insurtech platform that revolutionizes how policyholders and insurance agents understand and maximize their private health insu",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/poly-bot/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "MedinTec Ltd.",
+   "city": "Petach Tikva",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "MedinClaim is a breakthrough AI platform, for full automation of the entire adjudication process of any medical related claims. It is developed by MedinTec, an ",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/medintec-ltd./",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Blue Cape",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Data Infrastructure and Analytics",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...infrastructure to quantify epidemiological risk within underwriting frameworks. The initiative evolved into Blue Cape ; a predictive risk-intelligence InsurT",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/bluecapestealth/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Futura Genetics",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "A digital health platform, powered by genomic data, for the use of life insurance clients.  For life insurers...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/futura-genetics/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "MARV-IN",
+   "city": "TEL AVIV",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "A platform that shortens the medical underwriting process in insurance companies and provides a quick solution for purchasing insurance in a digital form in a f",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/marv-in/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Innovate-Israel",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Business Consulting and Services",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...a leader in sectors such as IT, Automotive, Consumer products, Health, Pharmaceutical, Finance, E-commerce, Retail, Banking, Insurance, Energy, IoT, Construc",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/innovateisrael/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Ginger",
+   "city": "Tel aviv",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Welcome to GINGER, the insure-tech startup providing innovative health and travel insurance solutions for High-Tech companies. Our digital platform and accompan",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/ginger-travel-insurance/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "GINI LTD",
+   "city": "Tel-Aviv",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...-driven platform. Our service allows customers to compare, purchase, and manage insurance policies, including mortgage life insurance, health insurance, trav",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/gini-ltd/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Need2Lead LTD.",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...-leading positions in the education, automotive, health, aesthetics and insurance verticals.    By developing a leading...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/medi-click-ltd-/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "NTT Innovation Laboratory Israel",
+   "city": "Kfar Saba",
+   "commute_zone": "Yes",
+   "segment": "IT Services and IT Consulting",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...through our business operations.   Based in Israel, NTT Innovation Laboratory Israel (NTT Israel) is a first-of-its kind...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/ntt-innovation-laboratory-israel/",
+   "fit": "60",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Science tech"
+  },
+  {
+   "name": "Lumitron ltd",
+   "city": "Petach-Tikva",
+   "commute_zone": "To check",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "A leading supplier of a broad range of instrumentation and consumable solutions for laboratories,pharma,medical &biotech • Specialties: Liquid handling and auto",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/lumitron-ltd/",
+   "fit": "55",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "CITRINE Solutions LTD.",
+   "city": "Kfar Saba",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "A boutique consulting firm for both Digital health technology and Life science laboratory assimilations.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/citrine-solutions/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "BUNKER-255",
+   "city": "119 Sokolov",
+   "commute_zone": "Yes",
+   "segment": "Technology, Information and Internet",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Bunker-255 is an underground R&D laboratory leading in the development of prototypes and tomorrow’s startups...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/bunker-255/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Science tech"
+  },
+  {
+   "name": "CytoReason",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "The First Cell-Centered Computational Model of Human Disease • Specialties: Bioinformatics",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/cytoreason/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "QuickSeq",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Your genomics partner: NGS, Sanger and bioinformatics, from sample to insight.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/quickseqbio/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "NetaGenomiX",
+   "city": "Holon",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...crops, built on five pillars: Genome Analysis, Bioinformatics Algorithms, Genome Editing,  Plant Transformation...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/netagenomix/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Agrematch",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Function-First Chemistry for Enterprise R&D • Specialties: Bioinformatics",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/agrematch/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "OMGene.AI",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": " • Specialties: Bioinformatics",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/omgeneai/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Science tech"
+  },
+  {
+   "name": "Applied Genomics",
+   "city": "Ness Ziona",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Your Partner in Quality Bioinformatics Solutions",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/applied-genomics/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Michael Kand - Research & Recruitment Services",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "..., bioinformatics & AI, and funding. Founded in 2017, we started as a boutique recruitment firm placing scientists and executives...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/michael-kand/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "MNDL Bio",
+   "city": "TEL AVIV",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "The Predictive Engine for Scalable Protein Production • Specialties: bioinformatics",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/mndl-bio/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "NaerobiX",
+   "city": "Nes Ziona Science park",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "..., efficacy, and optimal performance in real-world conditions. Through advanced microbiology, biochemistry, and bioinformatics...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/naerobix/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Immunotherapy Research Center",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "The center is bringing together world-leading researchers in order to reveal the full potential of immunotherapy • Specialties: Bioinformatics",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/immunotherapy-research-center/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "iGEM TAU",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "We are a team of enthusiastic students from Tel Aviv University, passionate about synthetic biology.  Our diverse backgrounds in bioinformatics, biomedical engi",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/igem-tau/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "DaBoost",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": ".../Big Data, Bioinformatics, Cyber Security, Hardware Acceleration and many more.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/daboostsystems/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Medtech"
+  },
+  {
+   "name": "Amai Proteins",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": " • Specialties: Structural Bioinformatics",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/amai-proteins/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "caVos Biotech",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "caVos Biotech is a VC-backed company leveraging comparative genomics and AI to uncover novel mRNA therapeutics...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/cavos-biotech-ltd/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "DNAtix",
+   "city": "Ramat Gan",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "About DNAtix  DNAtix the Cyber Genetics Smart Platform - providing anonymous and encrypted genetic services including: analysis, storage and transfer of digitiz",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/dnatix/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Spartan Group",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Artificial Intelligence",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...data in medical centers.   Genetic4all innovation is based on unique BigData storage and analysis platform that bring...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/geneticall-com/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Smartomica",
+   "city": "Tel-Aviv",
+   "commute_zone": "Yes",
+   "segment": "Medical Practices",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Smartomica is an AI‑enabled clinical IT platform developed around a proprietary methodology for complex patient...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/smartomica/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Evogene",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Real-World Innovation. Pioneering chemical Discovery with Generative AI",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/evogene/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Bloomsbury Pharma AI Ltd.",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Bloomsbury Pharma AI uses Artificial Intelligence and Big Data to identify new indications for existing drugs, reduce the time, cost and risk in drug discovery.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/bloomsbury-pharma-ai-ltd/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "ProPhet",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "ProPhet is an AI-driven company transforming small molecule drug discovery, with a focus on proteins that are hard...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/pro-phet/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "CombinAble.AI (acquired by Insitro)",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...and computational technologies that will transform the process of drug discovery and development for the betterment of human health...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/combinable-ai/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "AION Labs",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "We are a venture studio leveraging AI to revolutionize drug discovery and development",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/aion-labs/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Itay&Beyond",
+   "city": "Jerusalem",
+   "commute_zone": "No",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Pioneering neuropsychiatric & neurological treatments with brain organoids, functional readouts, and AI • Specialties: ai drug discovery",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/itayandbiond/",
+   "fit": "25",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Tissue Dynamics",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Tissue Dynamics is an AI-driven Bionic-Human-MPS Drug Development company with Animal-Free, Human-Relevant Disease Models and Sensor-Illuminated Drug Discovery ",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/tissuedynamics/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "MeNow",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "MeNow is an AI-driven discovery company focused on developing novel natural bioactive compounds for FOOD, COSMETICS & HEALTH.  We integrate advanced probabilist",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/menow-ai/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "HealiosBio",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Patient biology, redefined • Specialties: AI in Healthcare",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/healiosbio/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Scojen Institute",
+   "city": "Herzliya",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "The Institute for Synthetic Biology at Reichman University",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/scojen-institute/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "MEATOLOGIC",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "MeatoLogic is a B2B deep-tech company dedicated to revolutionizing cellular agriculture. We deliver superior cells to the FoodTech industry, facilitating scalab",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/meatologic/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Due Science",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Independent experimental diligence and biotech verification for investment and licensing decisions • Specialties: Synthetic Biology",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/duescience/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Circuit-Bio LTD",
+   "city": "Ness Ziona",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Circuit-Bio is a synthetic biology company developing an innovative unique platform of logical gene circuits for cancer immunotherapy.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/circuit-bio-ltd/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "CROP4CLIMA",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Nurturing Resilient Crops for Sustainable Food Security in a Changing Climate • Specialties: Synthetic biology",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/crop4clima/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Zvi Meitar Institute for Legal Implications of Emerging Technologies",
+   "city": "Herzliya",
+   "commute_zone": "Yes",
+   "segment": "Research Services",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...generation energy sources, telemedicine, synthetic biology, genetically modified organisms, personalized medicine and next...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/zvimeitarinstitute/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Science tech"
+  },
+  {
+   "name": "Enzymit",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Enzymit is setting a new paradigm for bioproduction through the design and creation of novel enzymes that streamline production processes, reduce costs and prom",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/enzymit/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Protein Production Service (PPS)",
+   "city": "yavne",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "PPS (Protein Production Services) provides Synthetic Biology (SynBio) solutions to the Food-Tech, Bio-Pharma...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/pps-protein-production-service/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Materials Consultancy",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Research Services",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Offering R&D consulting services in Materials Science and Engineering, Metallurgy, Nanotechnology, Batteries...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/materials-consultancy/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Science tech"
+  },
+  {
+   "name": "Landa Labs",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Nanotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Landa Labs focuses on nanotechnology, specifically nano-materials, aiming to create “Big Things from Small Particles...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/landa-labs/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Science tech"
+  },
+  {
+   "name": "Gauzy",
+   "city": "Tel-Aviv Yafo",
+   "commute_zone": "Yes",
+   "segment": "Nanotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": ".... By making materials that do more, we reimagine how we interact with our surroundings and the spaces we spend our time...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/gauzycorp/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Science tech"
+  },
+  {
+   "name": "Cannabis GMP",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...our customers: Teva, Tikun Olam, J&J, Weizmann institute of science, BOL pharma, Seach, Monsanto, Evogene, Collplant, J&J, Sigma-Aldrich and many others.  Ou",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/cannabis-gmp/",
+   "fit": "38",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Grace Breeding",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...to the price volatility which was caused by the Russia’s invasion of Ukraine and resulting lack of raw materials supply from Russia.  Grace Breeding was foun",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/grace-breeding/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "BJM Laboratories Ltd.",
+   "city": "Or Yehuda",
+   "commute_zone": "Yes",
+   "segment": "Medical Equipment Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "BJM specialise in developing and manufacturing state of the art, novel dental materials. BJM R&D group is constantly in search for new technologies and is pione",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/bjm-laboratories-ltd/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Medtech"
+  },
+  {
+   "name": "TAU.nano - The Center for Nanoscience and Nanotechnology at Tel Aviv University",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Nanotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Roman Abramovich building for nano & quantum science & technology; Jan Koum Center for Nanoscience & Nanotechnology",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/tel-aviv-university-center-for-nanoscience-nanotechnology/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Science tech"
+  },
+  {
+   "name": "Bar Ilan's Institute for Nanotechnology and Advanced Materials (BINA)",
+   "city": "Ramat Gan",
+   "commute_zone": "Yes",
+   "segment": "Nanotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Bar Ilan's Institute for Nanotechnology and Advanced Materials (BINA) is a dynamic and growing scientific community. At BINA, a renowned research staff – includ",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/bar-ilan-s-institute-for-nanotechnology-and-advanced-materials-bina/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Science tech"
+  },
+  {
+   "name": "Bar-Ilan Institute for Nanotechnology and Advanced materials (BINA), Bar Ilan University",
+   "city": "Ramat Gan",
+   "commute_zone": "Yes",
+   "segment": "Nanotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Bar Ilan Institute for Nanotechnology and Advanced materials",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/bar-ilan-institute-for-nanotechnology-and-advanced-materials-bina-bar-ilan-university/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Science tech"
+  },
+  {
+   "name": "Geneyx Genomex Ltd.",
+   "city": "Herzliya",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Geneyx develops an AI-powered SaaS platform for clinical genetic data analysis, enabling rapid, scalable, and precise...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/geneyxgenomex/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Scala Biodesign",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...through Phase II clinical trials, and proteins that were previously considered out of reach across biotherapeutics, enzymes...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/scala-biodesign/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "KSM Research & Innovation",
+   "city": "Tel Aviv-Yafo",
+   "commute_zone": "Yes",
+   "segment": "Research Services",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...a cloud-based research platform integrating big data and AI technologies; the Tipa Biobank™, a 1M - sample repository (the largest of its kind in Israel); cu",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/ksm-research-innovation/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Science tech"
+  },
+  {
+   "name": "I-NEXT Data",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "I-NEXT DATA AI Center is a leading Center of Excellence for Applied Medical AI, integrating AI based solutions into all parts of the healthcare organization wor",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/i-nextdata/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Longevity AI",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Transform your practice's clinical and lifestyle data into personalized, evidence based longevity plans - automatically.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/longevity-ai/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Medasense Biometrics Ltd.",
+   "city": "Ramat Gan",
+   "commute_zone": "Yes",
+   "segment": "Medical Equipment Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "NOL-Nociception Level Index® - AI-driven technology transforming personalized PAIN monitoring and management.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/medasense-biometrics-ltd-/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Medtech"
+  },
+  {
+   "name": "Undecimal Bio",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Undecimal Bio is a breakthrough platform biotechnology with its own internal pipeline. Our core mission is to revolutionize the delivery of RNA therapeutics by ",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/undecimal-bio/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "CLEW",
+   "city": "Netanya",
+   "commute_zone": "Borderline",
+   "segment": "Information Technology & Services",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "CLEW provides an intelligent clinical surveillance platform powered by FDA-cleared, Class II AI predictions that enables decision support for complex clinical s",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/clewmed/",
+   "fit": "38",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Quai.MD",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Quai mitigates care variability by standardizing physician’s decision making with an AI-based platform for personalized clinical pathways.   Clinical pathways a",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/quai-md/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "TeraCyte Analytics",
+   "city": "Ness Ziona",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "TeraCyte Analytics generates a new class of dynamic, functional biological data at scale and builds AI models to turn...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/teracyte-analytics/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "NOGA Therapeutics",
+   "city": "Ness-Zionna",
+   "commute_zone": "To check",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...immunodeficiency, and is advancing toward clinical development in collaboration with the NIH.  NOGA’s platform combines synthetic promoter engineering and AI",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/noga-therapeutics/",
+   "fit": "30",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Shela",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "At Shela, our collective expertise in OB-GYN, AI, and Omics allows us to develop comprehensive multi-disciplinary...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/shela-womens-health-tech/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "DragOnFlow Systems LTD",
+   "city": "Tel Aviv-Yafo",
+   "commute_zone": "Yes",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...-driven structuring with human oversight to transform static protocols into deterministic clinical workflows. AI converts...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/dragonflow-systems/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Patho-Logica – Experimental Pathology Services Laboratory",
+   "city": "Ness Ziona",
+   "commute_zone": "Borderline",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Patho-Logica provides services in the field of pathology and related scientific services.  We support scientists, investogators and physicians during the pre-cl",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/patho-logica/",
+   "fit": "38",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Panacea-ml",
+   "city": "Ra'anana",
+   "commute_zone": "Yes",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Explainable-AI Platform to Streamline Clinical Trial Design",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/panacea-ml/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Kahun",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Kahun leverages its advanced knowledge structuring technology to facilitate the clinical application of GenAI.   Trusted by leading publishers, pharmaceutical c",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/kahun/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "StuffThatWorks",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "The First AI-Native Patient Intelligence Platform Powering Next-Gen Clinical Development & Commercial Strategies",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/stuffthatworks/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Deepbrief",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...that should follow rarely happens consistently, objectively, or at scale. DeepBrief is the AI platform that automates debriefing for medical teams across bot",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/deepbrieff/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Causalis.ai",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...throughout the patient's journey.   Our team is developing a robust Causal AI platform that can analyze and discover the cause- effect relationships between ",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/causalis-ai/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Breath of Health",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...of disease, including Covid-19. The low-cost diagnostic, which identifies over 500 particles through its proprietary AI software...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/breath-of-health/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Nurse2Tech",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Technology, Information and Internet",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...could be better.  That experience can take us far beyond the bedside - to careers in product, informatics, clinical AI, entrepreneurship, innovation, and mor",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/nurse2tech/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "DataClue.io",
+   "city": "Rishon Lezion",
+   "commute_zone": "Borderline",
+   "segment": "IT Services and IT Consulting",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Creating new clinical insights and evidence from clinical trials data",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/dataclue-io/",
+   "fit": "38",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "SP Clinical Studies and Healthcare Data",
+   "city": "Kfar Saba",
+   "commute_zone": "Yes",
+   "segment": "Research Services",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "SP Clinical Studies & Healthcare Data (SPCS) provides medical device start-up companies and other healthcare innovative enterprises with the experienced support",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/sp-clinical-studies/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Medtech"
+  },
+  {
+   "name": "Habitu Ltd. - acquired by RxE2 Inc.",
+   "city": "Herzliya",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Habitu is an AI-based solution applying Distributed Trial Management across life-routines and points-of-care for better trial performance. Habitu uses behavior-",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/habitu-health/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Dalia Givony, Regulatory & Clinical Consulting",
+   "city": "Modiin",
+   "commute_zone": "Borderline",
+   "segment": "Business Consulting and Services",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Strategic Regulatory & Clinical Leadership for AI Medical Devices",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/dalia-givony-regulatory-clinical-consulting/",
+   "fit": "38",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Medtech"
+  },
+  {
+   "name": "DeepVision Lab",
+   "city": "Ramat Gan",
+   "commute_zone": "Yes",
+   "segment": "Medical Practices",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "An AI pipeline in medicine, providing access to cutting edge research by integrating clinical and technical expertise.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/deepvision-lab/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Optio",
+   "city": "Tel Aviv-Yafo",
+   "commute_zone": "Yes",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Boost your clinical trial recruitment • Specialties: Enrollment management software",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/optiobytrialog/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "R.R. Global | Alonei Esther",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "R.R. Global, a subsidiary of R.R Systems Ltd., specializes in MedTech & software solutions for managing hospitals, medical centers, health care services beyond ",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/r-r-global-alonei-esther/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Atlas SSG",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...a robust suite of services and secure communication between mobile devices and the hospital systems.  Patient engagement...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/atlas-solutions1/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Medtech"
+  },
+  {
+   "name": "NeuraLight",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...decades of world-class neuroscience research with a breakthrough AI engine and proprietary data, the NeuraLight platform...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/neuralight/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Stor.ai, a Relationshop Company",
+   "city": "RAMAT-GAN",
+   "commute_zone": "To check",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...loyalty and grow sales  The platform offers grocers true omnichannel engagement and personalization tools for health...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/storai/",
+   "fit": "55",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Psifas Initiative for Precision Medicine",
+   "city": "Ramat Gan",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Psifas is committed to creating a platform that allows researchers to access longitudinal medical records and whole genome sequencing data. This platform will e",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/psifas-initiative-for-precision-medicine/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Datwise",
+   "city": "Raanana",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Datwise helps organizations turn complex safety, occupational health and environmental processes into clear, coordinated action.  Our Environment, Health and Sa",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/datwise-ehs/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Q.AI",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Q.AI is an intelligent customer experience platform that bridges the $180 billion gap caused to service providers (healthcare, hospitality, restaurants, etc.) b",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/q-ai/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Newton Tech",
+   "city": "Tel Aviv - Yafo",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...design. Just the data your trial was missing. Clinical trials have always measured movement. Most reduce it to a timestamp. We extract what's actually there.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/newtontech-ai/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "R.R. Knowledge Systems and Technologies LTD",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "IT Services and IT Consulting",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Specialties: health",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/rrsystemsksat/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "WizeAssist",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...designed for sports professionals. Our innovative platform empowers trainers, physiotherapists, and coaches, giving...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/wizeassists/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Glean Health",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Glean Health is a digital health startup helping patients and caregivers in the US to automatically and easily collect all their health data from their health p",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/glean-health/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Informego",
+   "city": "Kochav Yair Tzur Yigal",
+   "commute_zone": "To check",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": ".... The platform is fully certified for information security (ISO 27001), data privacy (EU GDPR), and healthcare compliance (HIPAA...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/informego/",
+   "fit": "55",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "ThemisCare",
+   "city": "Herzliya",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "..., and medical staff to make data-driven decisions within seconds to improve seniors’ treatment.  At Themis, we are developing a collaborative tool and data c",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/themis-care/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "ERA Longevity",
+   "city": "Tel Aviv-Yafo",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "ERA Longevity is a precision health platform focused on advancing human longevity through cutting-edge diagnostics, data-driven insights, and personalized inter",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/era-longevity/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "IMedis",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Medical Device",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "IMedis is developing a first-in-kind comprehensive quality management system for radiology departments. The AI driven...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/imedis-medical/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Medtech"
+  },
+  {
+   "name": "Clair Labs",
+   "city": "Tel-Aviv",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": ".... We envision wide adoption of our medical-grade technology in domains such as sleep disorder diagnosis, at-home pediatric care...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/clair-labs/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Medtech"
+  },
+  {
+   "name": "Therapix Biosciences Ltd.",
+   "city": "Givatayim",
+   "commute_zone": "Yes",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...), for the treatment of Obstructive Sleep Apnea (OSA), and the treatment of Pain; THX-130 for the treatment of Mild...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/therapix-biosciences-ltd-/",
+   "fit": "60",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "ELDA",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Medical Equipment Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...disorders including Epilepsy, Parkinson, Dementia, Sleep disorders and more.  Our breakthrough technology solves the main...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/elda-braintech/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Medtech"
+  },
+  {
+   "name": "Syqe Medical",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "..., sleep better at night, and reduces conventional dosages by two order of magnitude.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/syqe-medical-ltd/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Neurim Pharmaceuticals Ltd",
+   "city": "Tel Aviv-Yafo",
+   "commute_zone": "Yes",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...insomnia, Alzheimer’s dementia and sleep apnea.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/neurim-pharmaceuticals-ltd/",
+   "fit": "60",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Proteimax Biotechnology",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Proteimax\nAdvancing Bioactive Peptides\nTo Better Lives • Specialties: sleep",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/proteimax/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "UltraOral Ltd",
+   "city": "Ra'anana",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...performance, jet lag, sleep and relaxation, sports electrolytes, pain management, smoking cessation, weight management...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/ultraoral-ltd/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Yalmo",
+   "city": "TEL AVIV",
+   "commute_zone": "Yes",
+   "segment": "Mental Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...digital data about a child’s activities, behaviour, sleep, eating habits and medications and uses AI to learn...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/yalmo/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Melikov Center",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...and Alzheimer’s disease, movement disorders and Parkinson’s disease, dizziness, chronic fatigue, sleep disorders, neuropathic pain, and more",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/melikov-center/",
+   "fit": "60",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "SafeLuna",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "The SafeLuna real-time sensing technology remotely monitors an infant’s sleeping pulse and heart rate providing life-saving time for intervention. Our remote se",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/safeluna/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Breathio",
+   "city": "Tel aviv",
+   "commute_zone": "Yes",
+   "segment": "Mental Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Breathio turns mindful breathing into interactive mini-games- your breath moves the game. Our MVP helps reduce stress, improve focus, and sleep through playful,",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/breathioapp/",
+   "fit": "60",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Nutrino Health (acquired by MiniMed)",
+   "city": "Tel-Aviv",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Making every day a better day for people with diabetes.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/nutrino/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "DreaMed",
+   "city": "Petah Tikva",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "AI that transforms diabetes data into expert level treatment recommendations",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/dreamed-diabetes/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Cellergy Therapeutics",
+   "city": "Yavne",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...cellular energy production and enhancing cell function. Target Indications:  Metabolic Disorders Type 2 Diabetes...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/cellergy-therapeutics/",
+   "fit": "63",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Smartzyme Biopharma",
+   "city": "Herzliya Pituach",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...is currently focusing on the Diabetes market where it intends to launch its first two products: a pre-designed enzyme with superior...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/smartzyme-innovation-ltd/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "CATR - The Center of Advanced Technologies in Rehabilitation",
+   "city": "Ramat- Gan",
+   "commute_zone": "To check",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...with leading clinicians across rehabilitation, neurology, psychiatry, orthopedics, geriatrics, diabetes care, and related fields...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/catr-sheba/",
+   "fit": "30",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Aigis Labs",
+   "city": "Tel - Aviv",
+   "commute_zone": "To check",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Innovative wound management • Specialties: diabetes",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/aigislabs/",
+   "fit": "55",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Insulog",
+   "city": "Ramat Gan",
+   "commute_zone": "Yes",
+   "segment": "Medical Device",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "INSULOG is a unique new device invented by diabetics for diabetics and clinicians. Living with diabetes and treating...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/insulog/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Medtech"
+  },
+  {
+   "name": "Deep Systems Ltd - Spontaneous",
+   "city": "Petah Tikva",
+   "commute_zone": "Yes",
+   "segment": "IT Services and IT Consulting",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Spontaneous is a life style revolution, not just a restaurant reservation system. It is a life changer for the diabetes type 1 population, as well as for both o",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/deep-systems-ltd/",
+   "fit": "60",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Clinical Site",
+   "city": "Raanana",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Find Clinical Trials Locations, Principal Investigators,Sponsors, Collaborators, study data",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/clinicalsite/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Science tech"
+  },
+  {
+   "name": "Seach Medical Group",
+   "city": "Givat Chen",
+   "commute_zone": "To check",
+   "segment": "Biotechnology",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...grade medical Cannabis to Hospitals, Clinical Trials and Patients.  We are deeply involved in Cannabis related medical research, clinical trials and developm",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/seach-medical-cannabis-group/",
+   "fit": "30",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "CANNDOC",
+   "city": "Herzliya",
+   "commute_zone": "Yes",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...development and advanced clinical trials pipeline initiation.  Driven by the mission of meeting patients’ needs and improving...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/canndoc/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Vascular Graft Solutions",
+   "city": "Tel-Aviv",
+   "commute_zone": "Yes",
+   "segment": "Medical Equipment Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...graft longevity.  Pre-clinical and clinical studies confirmed that by restraining wall tension and improving lumen uniformity, the VEST optimizes vein graft ",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/vascular-graft-solutions/",
+   "fit": "35",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Medtech"
+  },
+  {
+   "name": "Chemomab Therapeutics",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...and life-threatening fibro-inflammatory diseases. Chemomab has reported positive results from four clinical trials of nebokitug...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/chemomab/",
+   "fit": "35",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Dor Pharmaceutical Services by Novolog",
+   "city": "Modiin",
+   "commute_zone": "Borderline",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "..., Quality Assurance (including Qualified Person), Clinical Trials (CRO), Pharmacovigilance services and artwork...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/dor-pharmaceutical-services/",
+   "fit": "23",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Biotis Ltd.",
+   "city": "Rosh Ha'Ayin",
+   "commute_zone": "Yes",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...involved in the conduct of clinical trials.    Biotis Ltd. is proud to be the local exclusive representative of leading...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/biotis-ltd./",
+   "fit": "35",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Leumit Weccelerate",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Business Consulting and Services",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "..., with a focus on digital health, with Leumit providing guidance and clinical advice, access to anonymous databases for data research, accompanying regulator",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/leumit-weccelerate/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Alcobra",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...of ADHD.    Alcobra will be conducting clinical trials of ADAIR beginning in 2017. If clinical trials are successful...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/alcobra/",
+   "fit": "35",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Cannabis GXP",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...products and API development >> Quality Assurance and Good Practices >> Cannabis products testing and clinical trials...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/cannabis-gxp/",
+   "fit": "38",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "SciVac Limited",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": ".... For your phase I and II clinical trials, SciVac Ltd. offers manufacturing services under cGMP conditions.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/scivac-therapeutics-inc-/",
+   "fit": "38",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Nextage Therapeutics",
+   "city": "Ness Ziona",
+   "commute_zone": "Borderline",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...up and sterile manufacturing, from preclinical development through clinical trials and commercial supply.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/nextage-tx/",
+   "fit": "38",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "ANV Laser Industry Ltd.",
+   "city": "Petach Tikva",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...components that accelerated their microcatheter navigation platform from early R&D through multicenter clinical trials...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/anvlaser/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Medtech"
+  },
+  {
+   "name": "Q-Trials Ltd.",
+   "city": "Modiin",
+   "commute_zone": "Borderline",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...for Conducting Clinical Trials.  Q-Trials is a growing drug development services company, providing high quality services to pharmaceutical, biologics and me",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/q-trials-ltd./",
+   "fit": "38",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "nRollmed",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "nRollmed offers tailor-made patient recruitment services for clinical trials. Using the latest patient targeting...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/nrollmed/",
+   "fit": "35",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Advanced Biotherapy Center (ABC), Sheba Tel HaShomer City of Health",
+   "city": "Ramat Gan",
+   "commute_zone": "Yes",
+   "segment": "Medical Practices",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...and gene therapy clinical trials. It is the only center in Israel with the capability to produce GMP grade vector.  ABC provides full development and manufac",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/abc-sheba-tel-hashomer/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Flask Data",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "The Digital CRO • Specialties: Clinical Trials design",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/flaskdata/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Stero Biotechs",
+   "city": "Bnei Brak",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...in the US on August 2018 and is pending in main countries around the world.   Stero currently has 3 ongoing clinical trials, 2 phase 2a clinical trials in Cr",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/stero-biotechs/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "PlanetMed",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Research Services",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...for their clinical research and clinical trials endeavors.    https://planetmed.pro/",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/planetmed360/",
+   "fit": "35",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Science tech"
+  },
+  {
+   "name": "inPACK",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "For the first time in Israel, unique and comprehensive Clinical Supply Management (CSM) solutions are offered for clinical trials in 600 square meters facility.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/inpack/",
+   "fit": "23",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "BioStats Statistical Consulting ltd.",
+   "city": "Modiin",
+   "commute_zone": "Borderline",
+   "segment": "Biotechnology Research",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "BioStats Statistical Consulting Ltd. is a boutique biostatistics and clinical data consulting firm specializing...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/biostats-ltd/",
+   "fit": "38",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Eximore",
+   "city": "Rosh Haayin",
+   "commute_zone": "Yes",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...care.  With a strategic focus on advancing our glaucoma and dry eye treatments through Phase 2 clinical trials, Eximore...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/eximore/",
+   "fit": "35",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Maayan-Haim Fagron Israel",
+   "city": "Rishon LeTsiyon",
+   "commute_zone": "Borderline",
+   "segment": "Pharmaceutical Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...for aesthetics, dermatology, ophthalmology, urology, clinical trials, and more, we provide high-quality, innovative...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/maayan-haim-fagron-israel/",
+   "fit": "38",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "LPS Solutions",
+   "city": "Tel-Aviv",
+   "commute_zone": "Yes",
+   "segment": "Technology, Information and Internet",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...: healthcare, psychology and therapy, pharma and clinical trials, legal, and research.  Why teams choose LPS: • 100% offline...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/lps-ai-solutions/",
+   "fit": "50",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "Perfection-CRO Ltd.",
+   "city": "Rehovot",
+   "commute_zone": "Borderline",
+   "segment": "Research Services",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Specialties: Management of Clinical trials",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/perfection-cro-ltd-/",
+   "fit": "23",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Science tech"
+  },
+  {
+   "name": "Micromedic Technologies Ltd.",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Medical Equipment Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...digital pathology by combining color and morphology.     CellDetect® Bladder cancer test combines high-performance...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/micromedic-technologies-ltd-/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Medtech"
+  },
+  {
+   "name": "Pathology Institute : Sheba Medical Center",
+   "city": "Ramat Gan",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Innovation in Pathology : By Sheba & ARC • Specialties: Digital Pathology",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/shebapathology/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "M.E.D-PD",
+   "city": "kfar saba",
+   "commute_zone": "Yes",
+   "segment": "Engineering Services",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "...development. Strategic consulting for MedTech startups and established companies. A hands-on approach combines cutting-edge...",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/m-e-d-pd/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": ""
+  },
+  {
+   "name": "Zimin Institutes",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Technology, Information and Internet",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "We help researchers translate their scientific projects into real-world innovation • Specialties: Startup Incubation",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/zimininstitutes/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Science tech"
+  },
+  {
+   "name": "MedVest UK LLP",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Medical Equipment Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Digital Health & Medtech management company",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/medvest-uk-llp/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Medtech"
+  },
+  {
+   "name": "The Optical Imaging and Biosensing Laboratory at Bar Ilan University",
+   "city": "Ramat Gan",
+   "commute_zone": "Yes",
+   "segment": "Research Services",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "",
+   "business_leader_in_place": "To check",
+   "signal": "Dr. Amos Danielli's Optical Imaging and Biosensing Lab for high sensitivity detection of biomarkers low concentrations.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "",
+   "linkedin": "https://www.linkedin.com/company/the-optical-imaging-and-biosensing-laboratory-at-bar-ilan-university/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Low",
+   "status": "To check",
+   "notes": "Auto-found, not yet reviewed",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "",
+   "sector": "Medtech"
+  },
+  {
+   "name": "Coral Creative Technologies",
+   "city": "Savyon",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "2-10",
+   "business_leader_in_place": "To check",
+   "signal": "Coral Technologies is a multidisciplinary product development and engineering company helping startups, entrepreneurs and established companies turn complex ide",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.mrcoral.co.il",
+   "linkedin": "https://www.linkedin.com/company/mr-coral-com/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "Israeli office: Savyon; about 3 employees on LinkedIn in Israel",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Flow",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "11-50",
+   "business_leader_in_place": "To check",
+   "signal": "AI-Powered Placement Services",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.flowspecialty.com",
+   "linkedin": "https://www.linkedin.com/company/flowspecialty/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Mountain View, CA, United States",
+   "israel_presence": "Israeli office: Tel Aviv; about 8 employees on LinkedIn in Israel",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Lemonade",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "1001-5000",
+   "business_leader_in_place": "To check",
+   "signal": "Digital insurance built on social impact – for your stuff, home, family, pet, and car.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "makers.lemonade.com",
+   "linkedin": "https://www.linkedin.com/company/lemonade-inc-/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "New York City, NY, United States",
+   "israel_presence": "Israeli office: Tel Aviv; about 401 employees on LinkedIn in Israel",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Joshu",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "11-50",
+   "business_leader_in_place": "To check",
+   "signal": "Build, distribute, and grow your commercial insurance products online",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.joshuins.com",
+   "linkedin": "https://www.linkedin.com/company/joshu/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Menlo Park, CA, United States",
+   "israel_presence": "Israeli office: Tel Aviv; about 7 employees on LinkedIn in Israel",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Fairmatic",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "51-200",
+   "business_leader_in_place": "To check",
+   "signal": "Fairmatic is creating a new commercial insurance category by delivering the first data-driven fleet insurance that rewards safety with savings. Fairmatic’s new ",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.fairmatic.com",
+   "linkedin": "https://www.linkedin.com/company/fairmatic/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "New York City, NY, United States",
+   "israel_presence": "Israeli office: Tel Aviv; about 4 employees on LinkedIn in Israel",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Medix Global",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Hospitals and Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "501-1000",
+   "business_leader_in_place": "To check",
+   "signal": "Directing the full potential of medical science to change the course of health globally.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.medix-global.com",
+   "linkedin": "https://www.linkedin.com/company/medix-global/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "London, United Kingdom",
+   "israel_presence": "Israeli office: Tel Aviv; about 11 employees on LinkedIn in Israel",
+   "sector": "Healthtech"
+  },
+  {
+   "name": "Breeze",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "11-50",
+   "business_leader_in_place": "To check",
+   "signal": "Digital Cargo Insurance",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "breezeai.com",
+   "linkedin": "https://www.linkedin.com/company/breeze-cargo-insurance/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "London, United Kingdom",
+   "israel_presence": "Israeli office: Tel Aviv; about 13 employees on LinkedIn in Israel",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Notch",
+   "city": "Ramat Gan",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "51-200",
+   "business_leader_in_place": "To check",
+   "signal": "The AI Engine Behind Regulated Operations.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.notch.cx",
+   "linkedin": "https://www.linkedin.com/company/notchapp/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "New York City, NY, United States",
+   "israel_presence": "Israeli office: Ramat Gan; about 60 employees on LinkedIn in Israel",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Skywatch",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "11-50",
+   "business_leader_in_place": "To check",
+   "signal": "We make Aviation Insurance faster, easier, and more customized to your needs. Fly into the future with SkyWatch.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.skywatch.ai",
+   "linkedin": "https://www.linkedin.com/company/skywatchai/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Palo Alto, CA, United States",
+   "israel_presence": "Israeli office: Tel Aviv; about 5 employees on LinkedIn in Israel",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "DigitalOwl",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Technology, Information and Internet",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "51-200",
+   "business_leader_in_place": "To check",
+   "signal": "The AI platform for summarizing medical records, so your team can make smarter, streamlined decisions.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.digitalowl.com",
+   "linkedin": "https://www.linkedin.com/company/digitalowlai/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "New York City, NY, United States",
+   "israel_presence": "Israeli office: Tel Aviv; about 47 employees on LinkedIn in Israel",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "RAVIN.AI",
+   "city": "Haifa",
+   "commute_zone": "No",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "51-200",
+   "business_leader_in_place": "To check",
+   "signal": "Next generation vehicle assessments powered by DeepDetect™\n",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "ravin.ai",
+   "linkedin": "https://www.linkedin.com/company/ravin-ai/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Austin, TX, United States",
+   "israel_presence": "Israeli office: Haifa, Tel Aviv; about 14 employees on LinkedIn in Israel",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "Sayata",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Insurance",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "51-200",
+   "business_leader_in_place": "To check",
+   "signal": "More time with clients, less time with paperwork. Sayata powers small commercial insurance.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.sayata.com",
+   "linkedin": "https://www.linkedin.com/company/sayatainsurance/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Boston, MA, United States",
+   "israel_presence": "Israeli office: Tel Aviv; about 16 employees on LinkedIn in Israel",
+   "sector": "Insurtech"
+  },
+  {
+   "name": "binah.ai",
+   "city": "Ramat Gan",
+   "commute_zone": "Yes",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "51-200",
+   "business_leader_in_place": "To check",
+   "signal": "Smartphone-Based Health Checks for Anyone, Anywhere ",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.binah.ai",
+   "linkedin": "https://www.linkedin.com/company/binah-ai/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Boston, MA, United States",
+   "israel_presence": "Israeli office: Ramat Gan; about 27 employees on LinkedIn in Israel",
+   "sector": "Medtech"
+  },
+  {
+   "name": "PreciseMent",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Mental Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "2-10",
+   "business_leader_in_place": "To check",
+   "signal": "Pioneering Precision Medicine in Mental Health",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "precisement.health",
+   "linkedin": "https://www.linkedin.com/company/precisement-health/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "New York City, NY, United States",
+   "israel_presence": "Israeli office: Tel Aviv; about 3 employees on LinkedIn in Israel",
+   "sector": "Medtech"
+  },
+  {
+   "name": "Dot Compliance",
+   "city": "Reẖovot",
+   "commute_zone": "To check",
+   "segment": "Software Development",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "201-500",
+   "business_leader_in_place": "To check",
+   "signal": "AI-Powered eQMS for Life Sciences Quality Management",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.dotcompliance.com",
+   "linkedin": "https://www.linkedin.com/company/dot-compliance/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Phoenix, AZ, United States",
+   "israel_presence": "Israeli office: Reẖovot; about 122 employees on LinkedIn in Israel",
+   "sector": "Science tech"
+  },
+  {
+   "name": "Dream Big Health",
+   "city": "Tel Aviv",
+   "commute_zone": "Yes",
+   "segment": "Business Consulting and Services",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "11-50",
+   "business_leader_in_place": "To check",
+   "signal": "Navigating the Pathway to Market Entry and Broad Adoption of New Healthcare Technologies",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.dreambighealth.com",
+   "linkedin": "https://www.linkedin.com/company/dream-big-health/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Denver, CO, United States",
+   "israel_presence": "Israeli office: Tel Aviv; about 3 employees on LinkedIn in Israel",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "GAIA BIO",
+   "city": "Herzliya",
+   "commute_zone": "Yes",
+   "segment": "Biotechnology",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "2-10",
+   "business_leader_in_place": "To check",
+   "signal": "A first Synthetic Biology platform focused on environment and sustainability",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.gaiabiotechnologies.com",
+   "linkedin": "https://www.linkedin.com/company/gaia-biotechnologies/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "Israeli office: Herzliya; about 4 employees on LinkedIn in Israel",
+   "sector": "Biotech / pharma"
+  },
+  {
+   "name": "BioView",
+   "city": "Reẖovot",
+   "commute_zone": "To check",
+   "segment": "Medical Equipment Manufacturing",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "11-50",
+   "business_leader_in_place": "To check",
+   "signal": "BioView improves cancer patient assessment and outcomes through advanced cellular imaging and AI-driven analysis.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.bioview.com",
+   "linkedin": "https://www.linkedin.com/company/bioview2020/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found; HQ abroad, Israeli office",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "Billerica, MA, United States",
+   "israel_presence": "Israeli office: Reẖovot; about 22 employees on LinkedIn in Israel",
+   "sector": "Medtech"
+  },
+  {
+   "name": "Neurotek",
+   "city": "Hofit",
+   "commute_zone": "To check",
+   "segment": "Mental Health Care",
+   "stage": "",
+   "last_round": "",
+   "investors_known": "",
+   "headcount": "11-50",
+   "business_leader_in_place": "To check",
+   "signal": "Supporting better decisions through objective cognitive performance intelligence at scale.",
+   "why_lydia": "",
+   "warm_path": "",
+   "website": "www.neurotek.ai",
+   "linkedin": "https://www.linkedin.com/company/neurotekmoxo/",
+   "fit": "75",
+   "source": "linkedin-search",
+   "confidence": "Medium",
+   "status": "To check",
+   "notes": "Auto-found",
+   "open_roles": "",
+   "hiring": "",
+   "hq": "",
+   "israel_presence": "Israeli office: Hofit; about 15 employees on LinkedIn in Israel",
+   "sector": "Healthtech"
   }
  ],
  "headhunters": [
