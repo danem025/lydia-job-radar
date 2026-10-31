@@ -251,7 +251,7 @@ function pipelineView(){
     <td class="name">${esc(r.name)}</td><td>${kind==="vcs"?"VC":"Company"}</td><td>${pill(s, s==="In discussion"||s==="Interview"?"ok":"")}</td>
     <td>${esc(t.followup||"")}</td><td class="why">${esc(t.notes||r.notes||"")}</td></tr>`;}).join("")}</tbody></table>`;
 }
-const RF = {kind:"", hide:true, min:0};
+const RF = {kind:"", hide:true, min:0, sec:false};
 function radarState(it){ return (track["radar:"+it.id]||{}).state || ""; }
 function radarView(){
   const isJobs = view==="jobs";
@@ -260,10 +260,11 @@ function radarView(){
     <p>${isJobs?"Every morning, new jobs from LinkedIn, Drushim and company career pages land here, scored for Lydia.":"Israel news (funding rounds, FDA, partnerships) and LinkedIn hiring posts land here, scored for Lydia."}</p>
     <p class="note">${isJobs?"No jobs yet.":"Nothing yet. LinkedIn posts are paused to save Apify credit; news fills this tab each morning."}</p></div>`;
   const last = items.reduce((m,i)=>i.found>m?i.found:m,"");
-  const rows = items.filter(i => (isJobs || !RF.kind || i.kind===RF.kind) && (!RF.hide || radarState(i)!=="dismissed") && (i.score||0)>=RF.min);
+  const rows = items.filter(i => (isJobs || !RF.kind || i.kind===RF.kind) && (!(isJobs&&RF.sec) || !/outside her sectors|sector unknown/.test(i.why||"")) && (!RF.hide || radarState(i)!=="dismissed") && (i.score||0)>=RF.min);
   return `<div class="filters">
       ${isJobs?"":`<select id="rk"><option value="">News + LinkedIn posts</option>${["news","post"].map(k=>`<option ${RF.kind===k?"selected":""} value="${k}">${k==="news"?"News only":"LinkedIn posts only"}</option>`).join("")}</select>`}
       <select id="rm">${[0,50,70].map(v=>`<option ${RF.min===v?"selected":""} value="${v}">${v?"Score ≥ "+v:"All scores"}</option>`).join("")}</select>
+      ${isJobs?`<label style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="rs" ${RF.sec?"checked":""}> Her sectors only</label>`:""}
       <label style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="rh" ${RF.hide?"checked":""}> Hide dismissed</label>
       <span class="note" style="margin-left:auto">Last update: ${esc(last)} · ${rows.length} items</span>
     </div>
@@ -282,6 +283,7 @@ function bindRadar(){
   const rk=document.getElementById("rk"), rm=document.getElementById("rm"), rh=document.getElementById("rh");
   if(rk) rk.onchange=()=>{RF.kind=rk.value;render();};
   if(rm) rm.onchange=()=>{RF.min=+rm.value;render();};
+  const rs=document.getElementById("rs"); if(rs) rs.onchange=()=>{RF.sec=rs.checked;render();};
   if(rh) rh.onchange=()=>{RF.hide=rh.checked;render();};
   document.querySelectorAll(".rb").forEach(b=>b.onclick=()=>{
     const k="radar:"+b.dataset.id; const cur=(track[k]||{}).state;

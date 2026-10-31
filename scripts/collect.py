@@ -90,7 +90,7 @@ TITLE_EXCLUDE = re.compile(r"מכירות|שיווק דיגיטלי|משאבי �
                            r"\btax\b|audit|\bit\b|devops|engineer|developer|software|data scien|\bsales\b|account manager|key account|account exec|supply chain|logistics|procurement|purchas|merchandis|"
                            r"\bstore\b|branch|nurse|pharmacist|physician|teacher|clinical|regulatory|scientist|research|r&d|laborator|pharmacovigilance|drug safety|biostat|process development|"
                            r"formulation|analytical|validation|manufactur|production|packaging|warehouse|facilit|office manager|administrat|secretary|receptionist|driver|technician|"
-                           r"product|marketing|acquisition|growth|project manager|program manager|programme|\bgenai\b|\bai (labs|solutions|enablement)|\bsite\b|opex|clinical|trial|sales|brand|customer|crm|\bseo\b|content|social media|פרויקט|שיווק|מוצר|\bqa\b|quality|assistant|coordinator|intern\b|junior|cashier|chef|cleaner|security guard|"
+                           r"כספים|תוכן|קהילות|התנדבות|\bplant\b|lab operations|\bcfo\b|finance|financial|ממשקים|עובדים זרים|בית מלאכה|product|marketing|acquisition|growth|project manager|program manager|programme|\bgenai\b|\bai (labs|solutions|enablement)|\bsite\b|opex|clinical|trial|sales|brand|customer|crm|\bseo\b|content|social media|פרויקט|שיווק|מוצר|\bqa\b|quality|assistant|coordinator|intern\b|junior|cashier|chef|cleaner|security guard|"
                            r"algorithm|backend|frontend|infrastructure|tech lead|technical lead|team lead|biolog|distribution center|\bux\b|product design|product designer|"
                            r"medical manager|medical writing|medical excellence|"
                            r"medical science|dmpk|hotel|hospitality|information technology|enterprise applications|business applications|"
@@ -190,7 +190,8 @@ def score(item):
     else:
         in_domain = bool(DOMAIN.search(text)) or bool(mapped)
     if item["kind"] in ("job", "news") and not in_domain:
-        pts -= 25 if (item["kind"] == "job" and not item.get("detail")) else 80
+        # jobs outside her sectors stay visible (tagged, ranked lower); news outside her sectors is dropped
+        pts -= 0 if item["kind"] == "job" else 80
         why.append("outside her sectors" if item.get("detail") or item["kind"] == "news" else "sector unknown")
     elif in_domain and item["kind"] == "job":
         why.append("sector ok")

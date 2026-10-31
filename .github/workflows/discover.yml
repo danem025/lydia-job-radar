@@ -7,7 +7,7 @@ on:
         description: "probe (tiny test) or full (real run, uses Apify credit)"
         default: "probe"
         type: choice
-        options: [probe, locprobe, full, enrich, enrich_emp, landscape, emp_abroad, expand, enrich_parse, rebuild]
+        options: [probe, locprobe, full, enrich, enrich_emp, landscape, emp_abroad, expand, headhunters, enrich_parse, rebuild]
       budget_usd:
         description: "Max Apify spend for this run (USD)"
         default: "3.0"
@@ -37,7 +37,7 @@ jobs:
           BUDGET_USD: ${{ inputs.budget_usd }}
           CAP_COMPANIES: "2.0"
           CAP_VC: "0.5"
-          CAP_HH: "0.5"
+          CAP_HH: "1.0"
           HQ_ABROAD_N: "30"
           EMP_MAX: "25"
           EMP_N: "160"

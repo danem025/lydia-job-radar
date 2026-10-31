@@ -751,6 +751,39 @@ def locprobe():
         log(f"LOC {name}: total={total} sample={[get_loc(i) for i in items[:6]]}")
 
 
+HH_EXPAND = [q(x, pages=3) for x in [
+    "executive search healthcare", "executive search life sciences", "executive search medtech", "executive search biotech", "executive search digital health",
+    "executive search insurance", "executive search insurtech", "executive search venture capital", "executive search startups", "executive search C-level",
+    "COO search", "recruitment pharma", "recruitment medical devices", "recruitment life sciences", "recruitment insurance", "recruitment fintech insurtech",
+    "senior management recruitment", "leadership recruitment Israel", "headhunters Israel", "boutique executive search", "talent partner venture capital",
+    "השמה בכירים", "איתור מנהלים", "השמת מנהלים בכירים", "השמה ביוטק פארמה", "השמה מכשור רפואי", "השמה ביטוח", "חברת השמה הייטק"]]
+HH_FOCUS = [("Health / life sciences", r"health|medic|biotech|pharma|clinical|life ?science|medtech|ביוטק|פארמה|רפוא|בריאות|מכשור"),
+            ("Insurance / insurtech", r"insur|ביטוח|insurtech"), ("VC / startups", r"venture|startup|vc\b|הייטק|סטארט")]
+
+
+def headhunters():
+    raw = run_jobs(HH_EXPAND, cap=float(os.environ.get("CAP_HH", "1.0")))
+    json.dump(raw, open(RAW / "headhunters_raw2.json", "w"), ensure_ascii=False, indent=1)
+    hp = ROOT / "data" / "headhunters.csv"
+    eh = read_csv(hp)
+    newh = []
+    for c in raw:
+        t = text_of(c)
+        health, fit, row, loc = build_company(c)
+        if not row["name"] or not HH_WORDS.search(t + " " + row["name"]) or not is_israeli(loc):
+            continue
+        foc = [lab for lab, rx in HH_FOCUS if re.search(rx, t, re.I)]
+        ex = bool(re.search(r"executive search|head ?hunt|executive recruit|search firm|c-level|c-suite|senior (management|leadership)|איתור|בכירים", t, re.I))
+        person = bool(re.search(r"^[A-Z][a-z]+ [A-Z][a-z]+ ?[-–|]", row["name"]))
+        newh.append({"name": row["name"], "type": "Individual recruiter" if person else ("Executive search" if ex else "Recruitment / HR / staffing"), "city": row["city"],
+                     "commute_zone": row["commute_zone"], "focus": ", ".join(foc) or "General / tech (check for health)", "headcount": row["headcount"],
+                     "website": row["website"], "linkedin": row["linkedin"], "fit": str((30 + 25 * len(foc)) + (20 if ex else 0) - (15 if person else 0)),
+                     "source": "linkedin-search", "confidence": "Low", "status": "To check", "notes": (c.get("tagline") or "")[:160]})
+    a = merge(eh, newh, None)
+    write_csv(hp, eh, ["name", "type", "city", "commute_zone", "focus", "headcount", "website", "linkedin", "fit", "source", "confidence", "status", "notes"])
+    log(f"headhunters: +{a}, total {len(eh)}; spent {spent:.2f} USD")
+
+
 if __name__ == "__main__":
     if not TOKEN and (len(sys.argv) < 2 or sys.argv[1] not in ("rebuild", "enrich_parse")):
         sys.exit("APIFY_TOKEN missing")
@@ -758,6 +791,8 @@ if __name__ == "__main__":
         locprobe()
     elif len(sys.argv) > 1 and sys.argv[1] == "expand":
         expand()
+    elif len(sys.argv) > 1 and sys.argv[1] == "headhunters":
+        headhunters()
     elif len(sys.argv) > 1 and sys.argv[1] == "landscape":
         landscape()
         enrich_emp("enrich_parse")  # re-read the ops leaders with the broader Director / VP rule, including the seed companies
