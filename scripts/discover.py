@@ -251,6 +251,21 @@ def merge(existing, new, keyfn):
     return added
 
 
+SECTORS = [("Insurtech", re.compile(r"insur", re.I)),
+           ("Biotech / pharma", re.compile(r"biotech|pharma|drug|therapeutic|genom|oncolog|vaccine|cell therapy|molecul", re.I)),
+           ("Medtech", re.compile(r"medical (device|equipment)|surgic|imaging|diagnos|implant|catheter|ultrasound|wearable|device|hardware", re.I)),
+           ("Science tech", re.compile(r"laborator|bioinformatics|scientific|nanotech|materials|research services|deep ?tech|life sciences", re.I)),
+           ("Healthtech", re.compile(r"health|care\b|clinical|patient|hospital|telemed|digital|\bAI\b|software|platform", re.I))]
+
+
+def sector_of(industries, text):
+    t = " ".join(industries) + " " + (text or "")
+    for name, rx in SECTORS:
+        if rx.search(t):
+            return name
+    return ""
+
+
 HEALTH_IND = {"hospitals and health care", "medical equipment manufacturing", "medical device", "medical devices", "biotechnology research", "biotechnology",
               "pharmaceutical manufacturing", "mental health care", "health", "medical practices", "public health", "telehealth", "digital health"}
 TECH_IND = {"software development", "it services and it consulting", "technology, information and internet", "data infrastructure and analytics",
@@ -278,6 +293,11 @@ def build_company(c):
     bad = any(i in BAD_IND for i in il)
     techw, clinicw = bool(TECHW.search(t)), bool(CLINICW.search(t))
     health = (in_health or (strong and any(i in TECH_IND for i in il))) and not (bad and not in_health)
+    tl = t.lower()
+    insur = ("insurtech" in tl) or (any(i in ("insurance", "insurance carriers") for i in il) and techw)
+    sci = bool(re.search(r"scientific|laborator|bioinformat|genomic|nanotech|life science|deep ?tech", tl)) and any(
+        i in TECH_IND or i in ("research services", "nanotechnology research", "biotechnology research") for i in il)
+    health = health or insur or sci
     if "medical practices" in il and not techw:
         health = False
     if "mental health care" in il and clinicw and not techw:
@@ -295,6 +315,7 @@ def build_company(c):
         "linkedin": c.get("linkedinUrl") or "", "signal": (c.get("tagline") or c.get("summary") or "")[:160],
         "source": "linkedin-search", "confidence": "Low", "status": "To check", "fit": str(fit),
         "business_leader_in_place": "To check", "notes": "Auto-found, not yet reviewed",
+        "sector": ("Insurtech" if insur and not in_health else sector_of(inds, head)),
     }, loc
 
 
@@ -525,15 +546,15 @@ def enrich_emp(mode):
         if (r.get("business_leader_in_place") or "").startswith("None found") and r.get("source") == "linkedin-search" and not CHECKED.exists():
             pass
     checked = load_checked(rows)
-    cand = [r for r in rows if r.get("source") == "linkedin-search" and r.get("linkedin") and r.get("headcount") and r.get("commute_zone") in ("Yes", "Borderline") and not r.get("hq")]
+    cand = [r for r in rows if r.get("source") == "linkedin-search" and r.get("linkedin") and r.get("commute_zone") in ("Yes", "Borderline") and not r.get("hq")]
     cand.sort(key=lambda r: -int(r.get("fit") or 0))
-    top = cand[:40]
+    top = cand[:int(os.environ.get("EMP_N", "40"))]
     seeds_ = [r for r in rows if "seed list" in (r.get("notes") or "") and r.get("linkedin") and r not in top]
     abroad = [r for r in rows if r.get("hq") and r.get("linkedin") and r not in top and r not in seeds_]
     top = top + seeds_ + abroad
     if mode == "enrich_emp":
         emp = []
-        todo = [r for r in top[:40] if slug(r["linkedin"]) not in checked]
+        todo = [r for r in top[:int(os.environ.get("EMP_N", "40"))] if slug(r["linkedin"]) not in checked]
         for i in range(0, len(todo), 20):
             ch = todo[i:i + 20]
             st, items = apify(ACTOR_EMPLOYEES, {"profileScraperMode": "Short ($4 per 1k)", "companies": [r["linkedin"] for r in ch], "jobTitles": EMP_TITLES, "maxItems": 25})
@@ -603,11 +624,65 @@ def row_from_details(d, force=False):
     presence = ""
     if cities or cnt:
         presence = "Israeli office: " + (", ".join(dict.fromkeys(cities)) or "?") + (f"; about {cnt} employees on LinkedIn in Israel" if cnt else "")
-    return {"name": (d.get("name") or "").strip(), "city": city, "commute_zone": z, "segment": ", ".join(inds[:2]), "headcount": label,
+    return {"name": (d.get("name") or "").strip(), "sector": sector_of(inds, (d.get("tagline") or "") + " " + (d.get("description") or "")[:300] + " " + (d.get("name") or "")),
+            "city": city, "commute_zone": z, "segment": ", ".join(inds[:2]), "headcount": label,
             "website": (d.get("website") or "").replace("https://", "").replace("http://", "").rstrip("/"), "linkedin": d.get("linkedinUrl") or "",
             "signal": (d.get("tagline") or d.get("description") or "")[:160], "hq": hq_text if abroad else "", "israel_presence": presence,
             "source": "linkedin-search", "confidence": "Medium" if label else "Low", "status": "To check", "fit": "100" if force else "75",
             "business_leader_in_place": "To check", "notes": "Auto-found" + ("; HQ abroad, Israeli office" if abroad else "") + ("; added from the seed list" if force else "")}
+
+
+def q(query, ids=None, pages=2):
+    j = {"searchQuery": query, "locations": LOC, "takePages": pages}
+    if ids:
+        j["industryIds"] = ids
+    return j
+
+
+# ordered by value: the sectors the map did not cover yet come first
+EXPAND_JOBS = [q(x) for x in ["insurtech", "insurance technology", "insurance AI", "claims automation", "underwriting platform", "health insurance platform"]] + \
+              [q(x) for x in ["life sciences software", "laboratory automation", "bioinformatics", "genomics platform", "scientific instruments", "drug discovery AI", "synthetic biology", "materials science", "nanotechnology"]] + \
+              [q(x) for x in ["remote patient monitoring platform", "clinical AI", "hospital software", "health data platform", "care coordination", "radiology AI", "pathology AI", "cardiology AI",
+                               "sleep", "diabetes", "women's health", "mental health platform", "clinical trials", "digital pathology", "surgical robotics", "wearable sensors", "digital health startup", "medtech startup"]]
+
+
+def expand():
+    cp = ROOT / "data" / "companies.csv"
+    rows = read_csv(cp)
+    for r in rows:  # backfill the sector of everything already on the map
+        if not r.get("sector"):
+            r["sector"] = sector_of([x.strip() for x in (r.get("segment") or "").split(",") if x.strip()], r["name"] + " " + (r.get("signal") or ""))
+    # a) new searches (insurtech, science tech, more health) + the old raw results, with the wider sector gate
+    comp_raw = run_jobs(EXPAND_JOBS, cap=float(os.environ.get("CAP_COMPANIES", "1.4")))
+    json.dump(comp_raw, open(RAW / "companies_raw2.json", "w"), ensure_ascii=False, indent=1)
+    old_raw = json.load(open(RAW / "companies_raw.json"))
+    new, abroad, seen = [], [], set()
+    have = {slug(r.get("linkedin", "")) for r in rows} | {norm(r["name"]) for r in rows}
+    for c in comp_raw + old_raw:
+        key = slug(c.get("linkedinUrl", "")) or norm(c.get("name"))
+        if key in seen or key in have or norm(c.get("name")) in have:
+            continue
+        seen.add(key)
+        health, fit, row, loc = build_company(c)
+        if not (health and row["name"] and re.search(r"[A-Za-z0-9\u0590-\u05FF]", row["name"]) and fit >= 15):
+            continue
+        (new if is_israeli(loc) else abroad).append(row if is_israeli(loc) else (fit, c))
+    a = merge(rows, new, None)
+    log(f"expand: +{a} companies with an Israeli HQ; {len(abroad)} candidates with HQ abroad")
+    # b) HQ abroad: keep the ones with real staff in Israel
+    abroad.sort(key=lambda x: -x[0])
+    urls = [c["linkedinUrl"] for _, c in abroad[:int(os.environ.get("HQ_ABROAD_N", "100"))] if c.get("linkedinUrl")]
+    if urls:
+        _, det = apify("harvestapi/linkedin-company", {"companies": urls})
+        json.dump(det, open(RAW / "details_hqabroad2.json", "w"), ensure_ascii=False, indent=1)
+        names = {norm(r["name"]) for r in rows}
+        add = [r for r in (row_from_details(d) for d in det) if r and r["name"] and norm(r["name"]) not in names]
+        rows += add
+        log(f"expand: +{len(add)} companies headquartered abroad with at least 3 people in Israel")
+    write_csv(cp, rows, list(dict.fromkeys(list(rows[0].keys()) + ["sector", "hq", "israel_presence"])))
+    # c) ops leaders (COO or Director / VP level) for the best-ranked companies not searched yet
+    enrich_emp("enrich_emp")
+    log(f"expand done; spent {spent:.3f} USD")
 
 
 def landscape():
@@ -681,6 +756,8 @@ if __name__ == "__main__":
         sys.exit("APIFY_TOKEN missing")
     if len(sys.argv) > 1 and sys.argv[1] == "locprobe":
         locprobe()
+    elif len(sys.argv) > 1 and sys.argv[1] == "expand":
+        expand()
     elif len(sys.argv) > 1 and sys.argv[1] == "landscape":
         landscape()
         enrich_emp("enrich_parse")  # re-read the ops leaders with the broader Director / VP rule, including the seed companies
