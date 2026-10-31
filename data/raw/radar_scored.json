@@ -1,56 +1,5 @@
 [
  {
-  "id": "ab54aaf7a7099f18",
-  "kind": "job",
-  "source": "LinkedIn",
-  "title": "Head of AI Transformation",
-  "company": "Guesty",
-  "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-  "date": "2026-10-26",
-  "url": "https://il.linkedin.com/jobs/view/head-of-ai-transformation-at-guesty-4482924943",
-  "query": "Chief of Staff insurtech",
-  "found": "2026-10-31",
-  "industry": "Internet Publishing",
-  "summary": "Guesty is the all-in-one platform helping hospitality businesses around the world automate, optimize, and scale their operations. We’re a fast-growing global startup that’s transforming how the industry works — from guest experience to business growth. With a powerful suite of features and integrations with 150+ industry partners — including Airbnb, Vrbo, Booking.com, Expedia, Google Travel, and many more — Guesty empowers property managers to deliver top-tier guest experiences while running more efficient, data-driven operations. We’re proud to have over 900+ team members across 16 countries worldwide, all working together to build the future of hospitality technology. If you’re looking to ",
-  "detail": true,
-  "score": 70,
-  "why": "target role: transformation; health: hospital; near home: Tel Aviv; sector ok"
- },
- {
-  "id": "ba22a191bbcd6999",
-  "kind": "job",
-  "source": "LinkedIn",
-  "title": "Head of CX Operations",
-  "company": "Guesty",
-  "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-  "date": "2026-10-30",
-  "url": "https://il.linkedin.com/jobs/view/head-of-cx-operations-at-guesty-4461313906",
-  "query": "Chief of Staff insurtech",
-  "found": "2026-10-31",
-  "industry": "Internet Publishing",
-  "summary": "Guesty is the all-in-one platform helping hospitality businesses around the world automate, optimize, and scale their operations. We’re a fast-growing global startup that’s transforming how the industry works — from guest experience to business growth. With a powerful suite of features and integrations with 150+ industry partners — including Airbnb, Vrbo, Booking.com, Expedia, Google Travel, and many more — Guesty empowers property managers to deliver top-tier guest experiences while running more efficient, data-driven operations. We’re proud to have over 900+ team members across 16 countries worldwide, all working together to build the future of hospitality technology. If you’re looking to ",
-  "detail": true,
-  "score": 70,
-  "why": "target role: operations; health: hospital; near home: Tel Aviv; sector ok"
- },
- {
-  "id": "6b6aa442c662325f",
-  "kind": "job",
-  "source": "LinkedIn",
-  "title": "PROGRAM DIRECTOR - COH - $1,500 Sign-On Bonus, $1,500 Retention Bonus at 6 Months, $2,000 Retention Bonus at 12 Months",
-  "company": "VOA Northern Rockies",
-  "location": "Kiryat Gat, South District, Israel",
-  "date": "2026-10-29",
-  "url": "https://il.linkedin.com/jobs/view/program-director-coh-%241-500-sign-on-bonus-%241-500-retention-bonus-at-6-months-%242-000-retention-bonus-at-12-months-at-voa-northern-rockies-4483056442",
-  "query": "Chief of Staff health",
-  "found": "2026-10-31",
-  "industry": "Non-profit Organizations",
-  "summary": "Summary/Objective The Director is responsible for the Leadership and Operations of the Center of Hope alcohol crisis center. Responsibilities include ensuring program compliance with policies and procedures, staffing and human resource management, business planning, risk management, and client services. Essential Functions Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. Establish and maintain community relationships to promote program advocacy; represent the organization in the community Ensure facilities comply with fire, safety, and health department standards at all times Ensure facilities and programs comply with certifica",
-  "detail": true,
-  "score": 60,
-  "why": "target role: program director; health: health; sector ok"
- },
- {
   "id": "236f39d5e668ea80",
   "kind": "news",
   "source": "Leader Biography",
@@ -909,7 +858,7 @@
   "query": "COO health",
   "found": "2026-10-31",
   "score": 0,
-  "why": "not a target role; near home: Tel Aviv; sector unknown"
+  "why": "not a target role; near home: Tel Aviv; sector ok"
  },
  {
   "id": "9db10cb4fb21932f",
@@ -2777,6 +2726,20 @@
   "why": "not a target role; health: clinical; near home: Raanana; sector ok"
  },
  {
+  "id": "69b8782ad933c491",
+  "kind": "job",
+  "source": "LinkedIn",
+  "title": "Business Development Analyst",
+  "company": "Gad Medical",
+  "location": "Rosh HaAyin, Center District, Israel",
+  "date": "2026-10-31",
+  "url": "https://il.linkedin.com/jobs/view/business-development-analyst-at-gad-medical-4483931711",
+  "query": "Business Operations pharma",
+  "found": "2026-10-31",
+  "score": 0,
+  "why": "not a target role; health: medical; near home: Rosh HaAyin; seniority/role mismatch; sector ok"
+ },
+ {
   "id": "7f9a630dacdf0125",
   "kind": "job",
   "source": "LinkedIn",
@@ -4254,6 +4217,21 @@
   "why": "outside her sectors"
  },
  {
+  "id": "1759a97a3d4f5d9b",
+  "kind": "news",
+  "source": "scanx.trade",
+  "title": "Elbit Systems files shelf prospectus to raise capital in Israel - scanx.trade",
+  "company": "",
+  "location": "",
+  "summary": "Elbit Systems files shelf prospectus to raise capital in Israel scanx.trade",
+  "date": "2026-10-29",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSnZzM0xGYUR4WGtyVzlUbkVuQ2V5V2dOYk9wMUp3MGhEVkFxQkpIcHdaaFM5NDZfWGh6ME5Wb2dSbUpKbWliZ200Umx3OFBoZ2s3OU1MMExUMTJMLUxZdkJwZzJocXlobk1meUNpcTkxZ2Fja1podGVxY1pubWtMTFAxTnUtVlphZ1JkQm84SGRFQTdEV180bWtDdWdnajFFR01iZzRGakI3czY2eC12VmRkVFo?oc=5",
+  "query": "Israeli biotech raises",
+  "found": "2026-10-31",
+  "score": 0,
+  "why": "outside her sectors"
+ },
+ {
   "id": "49255a3baead3064",
   "kind": "news",
   "source": "CTech",
@@ -4434,15 +4412,15 @@
   "why": "health: health; not about Israel"
  },
  {
-  "id": "7836879f1c992902",
+  "id": "e83021de96bb3bb7",
   "kind": "news",
   "source": "eHealth Magazine",
-  "title": "Health Minister of Rajasthan Calls for Healthy Lifestyle to Beat Diabetes - eHealth Magazine",
+  "title": "Laurus Labs to invest Rs 450 cr to expand its capacity this fiscal - eHealth Magazine",
   "company": "",
   "location": "",
-  "summary": "Health Minister of Rajasthan Calls for Healthy Lifestyle to Beat Diabetes eHealth Magazine",
+  "summary": "Laurus Labs to invest Rs 450 cr to expand its capacity this fiscal eHealth Magazine",
   "date": "2026-10-28",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNHR0Wkh2cFQ3ZlZqOW8tWjlTeVhhNWdJTjFSSXhQdUZ1ZDlrSGl2Yi1qNElNYTZkeFpzVHVYZ1Y0N0QxZmg0VFBFa0I1V0QwdXlSVzQ5VV9QSWR2MlFBT21MVC1oaFlTU2xDRjctNE5SM0RtZ2V3RUVNWkx1Wm51SVdrVnQ0eEg4MUhmaU5DTEJKSHdmQnczblM1U2VEMFNyUS1ZajhFQkVVeXRZaWJFWXlMWGU?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUllfd3pOS1hVcVZVb2hKd0diUXZFX0xaYTh1bXM2bTRJOUNzVW5ValFxcjd2eHpKTEZFdGY5R1BJbV9VbVVRYlVSNHBXOWh6bVl2ZzNPSlA1cHNtQ3FxNGpQcjlqdnN4QmRTa0xKM0QtTDdRYW9zYVBRazR2WWNONGxES2t3QWdRbFlkdi1TYVhrSTVpczRQeExiR1l4VDhVeG9LOE1zN2RSakU?oc=5",
   "query": "Israeli health startup appoints CEO",
   "found": "2026-10-31",
   "score": 0,
@@ -4554,34 +4532,19 @@
   "why": "signal: appoints; not about Israel; outside her sectors"
  },
  {
-  "id": "f193a60f8ac6e359",
+  "id": "fe452940dd70ecad",
   "kind": "news",
-  "source": "Bloomberg.com",
-  "title": "MicroPort Appoints Jonathan Chen CEO After Chairman Resigns - Bloomberg.com",
+  "source": "Bloomberg",
+  "title": "MicroPort Appoints Jonathan Chen CEO After Chairman Resigns - Bloomberg",
   "company": "",
   "location": "",
-  "summary": "MicroPort Appoints Jonathan Chen CEO After Chairman Resigns Bloomberg.com",
+  "summary": "MicroPort Appoints Jonathan Chen CEO After Chairman Resigns Bloomberg",
   "date": "2026-10-25",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNREwxOGZMMVd1a2pDWklCYmJ6V2J4T2tQNUNJNUhXb2tlMEIxUmxZdHgtVkJVaVpWWUR2ZU1hYWZRT2NKMGRLM2N1d1hIMW1zSVFaRmFjaTRoMi1LVGlYMzVZcHVuNkhKVWVib19ZZVF0LTZZSXdzVmZkejcwNmZQNWkxSFpLTHc2OWJ2RUljQmgzSV9yZklXc29lbi15M3VBWHEtdVVKM19Pb3NvLWRJ?oc=5",
   "query": "Israeli startup chief operating officer appointed health",
   "found": "2026-10-31",
   "score": 0,
   "why": "signal: appoints; not about Israel; outside her sectors"
- },
- {
-  "id": "c11867ad935d3f1a",
-  "kind": "news",
-  "source": "Simply Wall Street",
-  "title": "Trafalgar International (OTCPK:TRFA) - Stock Analysis - Simply Wall Street",
-  "company": "",
-  "location": "",
-  "summary": "Trafalgar International (OTCPK:TRFA) - Stock Analysis Simply Wall Street",
-  "date": "2026-10-25",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMzJtS0c1UlZXQ1k3THNhT0hxQlhGWjBqUGhUUnZ2dF9VenVBbE94cmp0SjhBMXhTMTdna2drRjhBMnZ3Y0toYTJUWHVDdFlyazRpdTMwV3Zld01RYjc2UWdGY3JBWF9tY3lUVXpIcWF6V2VKRzVkcnd6YlFBQUpzT3ZLdkZhTUdsVnZwVEs1WHA?oc=5",
-  "query": "Israeli startup chief operating officer appointed health",
-  "found": "2026-10-31",
-  "score": 0,
-  "why": "not about Israel; outside her sectors; stock-market noise"
  },
  {
   "id": "aefd9b00e2b00cda",
@@ -4627,6 +4590,21 @@
   "found": "2026-10-31",
   "score": 0,
   "why": "signal: appoints; not about Israel; outside her sectors"
+ },
+ {
+  "id": "a3eec867e74373a9",
+  "kind": "news",
+  "source": "Stock Titan",
+  "title": "CEO departs as Cooper Companies (COO) puts an independent director in charge. - Stock Titan",
+  "company": "",
+  "location": "",
+  "summary": "CEO departs as Cooper Companies (COO) puts an independent director in charge. Stock Titan",
+  "date": "2026-10-27",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSjVETE5RYjByM0tlYjg2SnZoc1NxRXBONHNscUlIUGl3THBCZ1U2c3dsMmJ1dG4zOFlGSmVCMWwwckVSU3lYa3FBMk5tc0Y2TnVPWVVhdEktWDFSZ29TUWVtYWdBcnFGR3ZpYTBYbF9wTUFEZE9GeFRldkU4ZHpkaDgtRHRnRmRBQk1Wb1Q5S3RuM0dVVXZmUzZGSUVWaE9nR1YtNHFoRTVvNFAt?oc=5",
+  "query": "Israeli startup chief operating officer appointed health",
+  "found": "2026-10-31",
+  "score": 0,
+  "why": "not about Israel; outside her sectors; stock-market noise"
  },
  {
   "id": "389e9750e880154f",
