@@ -85,7 +85,12 @@ TITLE_EXCLUDE = re.compile(r"מכירות|שיווק דיגיטלי|משאבי �
                            r"\btax\b|audit|\bit\b|devops|engineer|developer|software|data scien|\bsales\b|account manager|key account|account exec|supply chain|logistics|procurement|purchas|merchandis|"
                            r"\bstore\b|branch|nurse|pharmacist|physician|teacher|clinical|regulatory|scientist|research|r&d|laborator|pharmacovigilance|drug safety|biostat|process development|"
                            r"formulation|analytical|validation|manufactur|production|packaging|warehouse|facilit|office manager|administrat|secretary|receptionist|driver|technician|"
-                           r"\bqa\b|quality|assistant|coordinator|intern\b|junior|cashier|chef|cleaner|security guard", re.I)
+                           r"\bqa\b|quality|assistant|coordinator|intern\b|junior|cashier|chef|cleaner|security guard|"
+                           r"algorithm|backend|frontend|infrastructure|tech lead|technical lead|team lead|biolog|distribution center|\bdesign|\bux\b|acquisition|growth marketing|"
+                           r"marketing|product manager|product group|product specialist|head of product|vp product|vice president of products|medical manager|medical writing|medical excellence|"
+                           r"medical science|dmpk|hotel|hospitality|sourcing|e-commerce|\bcro\b|\bciso\b|\bcio\b|\bcto\b|information technology|enterprise applications|business applications|"
+                           r"ai solutions|ai enablement|ai labs|account specialist|applications specialist|insurance manager|pricing expert|\bgrc\b|embedded|"
+                           r"רפוא|אח/ות|אסתטי|התפתחות הילד|סחר|גיוס משאבים|חשבות|תיקי לקוחות|תיק לקוחות|מסעות לקוח|scientific director|business complex|מרפא|רפואי|סיעוד|אחיות|טיפת חלב|פיזיותרפ|בריאות הנפש|שירות לקוחות|חשבונות|חשב/ת|חיתום|חותם|חתמ|תביעות|סוכן|אחזקה|הנדסה|חשמל|מזכיר|טכנולוג|אבטחת|תשתיות|פארמה|מרכז לוגיסטי|מסחר|שכונת|סניף|מרחב|מוקד|תפעול לבית|בית חולים|מנהל/ת איכות|מנהל.ת איכות", re.I)
 
 
 def title_match(item):
