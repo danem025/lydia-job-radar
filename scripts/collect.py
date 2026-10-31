@@ -93,6 +93,9 @@ def title_match(item):
     return m.group(0) if (m and TITLE_LEVEL.search(t)) else None
 
 
+STRONG_DOMAIN = re.compile(r"\bpatients?\b|clinical|medtech|medical device|biotech|pharma\w*|healthtech|insurtech|\bFDA\b|diagnostic\w*|hospitals?|life sciences?|underwriting", re.I)
+
+
 def job_details(item):
     """Open the public LinkedIn posting to read its industry and description (no login)."""
     m = re.search(r"(\d{8,})", item.get("url", ""))
@@ -155,7 +158,13 @@ def score(item):
         pts -= 40
         why.append("seniority/role mismatch")
     # Only her sectors: healthtech, medtech, insurtech, biotech / life sciences / science
-    in_domain = bool(DOMAIN.search(text)) or bool(mapped)
+    if item["kind"] == "job":
+        # judge the company's industry, the title and the company name; benefits boilerplate ("health insurance") must not count
+        head = f"{item.get('title','')} {item.get('company','')} {item.get('industry','')}".lower()
+        strong = len(STRONG_DOMAIN.findall(item.get("summary", "").lower()))
+        in_domain = bool(DOMAIN.search(head)) or strong >= 3 or bool(mapped)
+    else:
+        in_domain = bool(DOMAIN.search(text)) or bool(mapped)
     if item["kind"] in ("job", "news") and not in_domain:
         pts -= 25 if (item["kind"] == "job" and not item.get("detail")) else 80
         why.append("outside her sectors" if item.get("detail") or item["kind"] == "news" else "sector unknown")
