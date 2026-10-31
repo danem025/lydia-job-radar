@@ -76,16 +76,21 @@ STATS = {"detail_ok": 0, "detail_status": {}, "kept_candidates": 0}
 NEWS_JUNK_EXTRA = re.compile(r"stock price|, news, quote|estimates|tradingview|trading|nasdaq:|nyse:|\(drts|\bdrtsw\b|ticker|chart|forecast|dividend", re.I)
 
 
-TITLE_ROLE = re.compile(r"ראש מטה|סמנכ.?ל|מנכ.?ל|תפעול|אסטרטגי|פיתוח עסקי|שותפויות|חדשנות|chief of staff|chief operating|\bcoo\b|chief business|\bcbo\b|business operations|biz ?ops|strateg|operations|"
-                        r"business development|general manager|managing director|program|portfolio|transformation|venture|partner|entrepreneur in residence|growth|\bbd\b|commercial|market access|"
-                        r"partnership|alliance|innovation|consult|business (manager|lead|unit|analyst)|product", re.I)
-TITLE_LEVEL = re.compile(r"סמנכ|מנכ|מנהל|ראש|בכיר|chief|\bvp\b|vice president|head|director|\blead\b|senior|manager|principal|partner|general|\bevp\b|\bsvp\b|president|\bgm\b", re.I)
+# Lydia = COO / Chief of Staff / strategy / BizOps / business development / general management / VC platform.
+# A job only passes if its title contains one of these CORE roles (no generic "manager", no product/marketing/project roles).
+TITLE_ROLE = re.compile(r"ראש מטה|סמנכ.?ל\w* (תפעול|אסטרטגי|פיתוח עסקי|עסקים|שותפויות|צמיחה)|מנכ.?ל|מנהל\w*\W+(תפעול|אסטרטגי|פיתוח עסקי)|ראש\w*\W+(תחום |צוות )?(תפעול|אסטרטגי|פיתוח עסקי)|"
+                        r"chief of staff|chief operating|\bcoo\b|chief business|chief strategy|\bcbo\b|\bcso\b|business operations|biz ?ops|bizops|strateg(y|ic) (&|and)? ?(operations|planning|partnerships|initiatives|projects)|"
+                        r"(vp|vice president|director|head|lead|manager|chief|svp|evp)[ ,\-–of]*(of )?(corporate )?(strategy|strategic|operations|business development|business operations|partnerships|transformation|general management|business)|"
+                        r"strategy (&|and) ops|strategy lead|strategy manager|operations (lead|manager|director)|general manager|managing director|entrepreneur in residence|venture (partner|builder)|"
+                        r"(vp|vice president|director|head|svp|evp|chief)\\b.{0,40}\\b(strateg\\w*|operations|business development|partnerships|transformation)|"
+                        r"head of (platform|portfolio operations|value creation)|(platform|value creation|portfolio operations) (lead|manager|director|partner)|business development (director|manager|lead|head)", re.I)
+TITLE_LEVEL = re.compile(r"סמנכ|מנכ|מנהל|ראש|בכיר|chief|\bvp\b|vice president|head|director|\blead\b|senior|manager|principal|partner|general|\bevp\b|\bsvp\b|president|\bgm\b|\bceo\b", re.I)
 TITLE_EXCLUDE = re.compile(r"מכירות|שיווק דיגיטלי|משאבי אנוש|לוגיסטיקה|מחסן|נהג|רכש|הנהלת חשבונות|מהנדס|אחות|רופא|טכנאי|קבלה|מעבדה|מחקר|רגולט|קליני|"
                            r"hr business|human resources|\bhr\b|talent|recruit|customer service|customer success|support|legal|counsel|payroll|accountant|accounting|finance manager|financial|treasury|"
                            r"\btax\b|audit|\bit\b|devops|engineer|developer|software|data scien|\bsales\b|account manager|key account|account exec|supply chain|logistics|procurement|purchas|merchandis|"
                            r"\bstore\b|branch|nurse|pharmacist|physician|teacher|clinical|regulatory|scientist|research|r&d|laborator|pharmacovigilance|drug safety|biostat|process development|"
                            r"formulation|analytical|validation|manufactur|production|packaging|warehouse|facilit|office manager|administrat|secretary|receptionist|driver|technician|"
-                           r"\bqa\b|quality|assistant|coordinator|intern\b|junior|cashier|chef|cleaner|security guard|"
+                           r"product|marketing|acquisition|growth|project manager|program manager|programme|\bgenai\b|\bai (labs|solutions|enablement)|\bsite\b|opex|clinical|trial|sales|brand|customer|crm|\bseo\b|content|social media|פרויקט|שיווק|מוצר|\bqa\b|quality|assistant|coordinator|intern\b|junior|cashier|chef|cleaner|security guard|"
                            r"algorithm|backend|frontend|infrastructure|tech lead|technical lead|team lead|biolog|distribution center|\bux\b|product design|product designer|"
                            r"medical manager|medical writing|medical excellence|"
                            r"medical science|dmpk|hotel|hospitality|information technology|enterprise applications|business applications|"
@@ -101,6 +106,8 @@ def title_match(item):
     if not lvl:
         return None
     role = TITLE_ROLE.search(t)
+    if item["kind"] == "job" and not role:
+        return None
     return (role or lvl).group(0)
 
 
