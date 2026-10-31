@@ -20599,6 +20599,40 @@ window.RADAR_DATA = {
    "why": "target role: business development; health: health, pharma; near home: Tel Aviv; sector ok"
   },
   {
+   "id": "ab54aaf7a7099f18",
+   "kind": "job",
+   "source": "LinkedIn",
+   "title": "Head of AI Transformation",
+   "company": "Guesty",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "date": "2026-10-26",
+   "url": "https://il.linkedin.com/jobs/view/head-of-ai-transformation-at-guesty-4482924943",
+   "query": "Chief of Staff insurtech",
+   "found": "2026-10-31",
+   "industry": "Internet Publishing",
+   "summary": "Guesty is the all-in-one platform helping hospitality businesses around the world automate, optimize, and scale their operations. We’re a fast-growing global startup that’s transforming how the industry works — from guest experience to business growth. With a powerful suite of features and integrations with 150+ industry partners — including Airbnb, Vrbo, Booking.com, Expedia, Google Travel, and many more — Guesty empowers property managers to deliver top-tier guest experiences while running more efficient, data-driven operations. We’re proud to have over 900+ team members across 16 countries worldwide, all working together to build the future of hospitality technology. If you’re looking to ",
+   "detail": true,
+   "score": 70,
+   "why": "target role: transformation; health: hospital; near home: Tel Aviv; sector ok"
+  },
+  {
+   "id": "ba22a191bbcd6999",
+   "kind": "job",
+   "source": "LinkedIn",
+   "title": "Head of CX Operations",
+   "company": "Guesty",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "date": "2026-10-30",
+   "url": "https://il.linkedin.com/jobs/view/head-of-cx-operations-at-guesty-4461313906",
+   "query": "Chief of Staff insurtech",
+   "found": "2026-10-31",
+   "industry": "Internet Publishing",
+   "summary": "Guesty is the all-in-one platform helping hospitality businesses around the world automate, optimize, and scale their operations. We’re a fast-growing global startup that’s transforming how the industry works — from guest experience to business growth. With a powerful suite of features and integrations with 150+ industry partners — including Airbnb, Vrbo, Booking.com, Expedia, Google Travel, and many more — Guesty empowers property managers to deliver top-tier guest experiences while running more efficient, data-driven operations. We’re proud to have over 900+ team members across 16 countries worldwide, all working together to build the future of hospitality technology. If you’re looking to ",
+   "detail": true,
+   "score": 70,
+   "why": "target role: operations; health: hospital; near home: Tel Aviv; sector ok"
+  },
+  {
    "id": "2e3f1fcda6f7feee",
    "kind": "job",
    "source": "LinkedIn",
@@ -20667,6 +20701,23 @@ window.RADAR_DATA = {
    "why": "target role: operations; health: biotech; sector ok"
   },
   {
+   "id": "6b6aa442c662325f",
+   "kind": "job",
+   "source": "LinkedIn",
+   "title": "PROGRAM DIRECTOR - COH - $1,500 Sign-On Bonus, $1,500 Retention Bonus at 6 Months, $2,000 Retention Bonus at 12 Months",
+   "company": "VOA Northern Rockies",
+   "location": "Kiryat Gat, South District, Israel",
+   "date": "2026-10-29",
+   "url": "https://il.linkedin.com/jobs/view/program-director-coh-%241-500-sign-on-bonus-%241-500-retention-bonus-at-6-months-%242-000-retention-bonus-at-12-months-at-voa-northern-rockies-4483056442",
+   "query": "Chief of Staff health",
+   "found": "2026-10-31",
+   "industry": "Non-profit Organizations",
+   "summary": "Summary/Objective The Director is responsible for the Leadership and Operations of the Center of Hope alcohol crisis center. Responsibilities include ensuring program compliance with policies and procedures, staffing and human resource management, business planning, risk management, and client services. Essential Functions Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. Establish and maintain community relationships to promote program advocacy; represent the organization in the community Ensure facilities comply with fire, safety, and health department standards at all times Ensure facilities and programs comply with certifica",
+   "detail": true,
+   "score": 60,
+   "why": "target role: program director; health: health; sector ok"
+  },
+  {
    "id": "3c47394e984fc651",
    "kind": "job",
    "source": "LinkedIn",
@@ -20715,5 +20766,6 @@ window.RADAR_DATA = {
    "score": 45,
    "why": "health: medtech; on her map: Biobeat"
   }
- ]
+ ],
+ "hiring": {}
 };
