@@ -1,9 +1,26 @@
-cache seeded with 400 items from the previous Radar
-linkedin_jobs: 868 items
-drushim_jobs: 2080 items
-google_news: 55 items
+linkedin_jobs: 874 items
+drushim_jobs: 2039 items
+secret_tlv_jobs: 50 items
+techaviv chief of staff 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
+techaviv coo 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
+techaviv chief operating officer 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
+techaviv head of operations 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
+techaviv vp operations 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
+techaviv director of operations 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
+techaviv business operations 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
+techaviv bizops 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
+techaviv strategy 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
+techaviv head of strategy 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
+techaviv business development 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
+techaviv head of business development 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
+techaviv general manager 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
+techaviv partnerships 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
+techaviv venture 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
+techaviv platform 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
+techaviv_jobs: 0 items
+google_news: 84 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 199, 'detail_status': {200: 199, 429: 2, 404: 119}, 'kept_candidates': 0}
-radar published: 161 items (cache holds 1784)
+details: {'detail_ok': 1, 'detail_status': {200: 1}, 'kept_candidates': 0}
+radar published: 62 items (cache holds 2059)
