@@ -20578,36 +20578,6 @@ window.RADAR_DATA = {
    "found": "2026-10-31",
    "score": 45,
    "why": "health: medtech; on her map: Biobeat"
-  },
-  {
-   "id": "a9bb550a224fb41c",
-   "kind": "news",
-   "source": "Yahoo! Finance Canada",
-   "title": "Alpha Tau Medical Ltd. (DRTS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "company": "",
-   "location": "",
-   "summary": "Alpha Tau Medical Ltd. (DRTS) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "date": "2026-10-30",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hZWFPU2NRWHFqMUt2Um9yRFh5blN1SXlJNDIwX0ZfUjVLYlR5Wlk1clpZVFlZYlpFQUV3d2NEaHBsSjZHNml3emRxR1RPazlpa0E?oc=5",
-   "query": "\"TailorMed\" OR \"PulseNmore\" OR \"Alpha Tau Medical\" OR \"IMMA Health\"",
-   "found": "2026-10-31",
-   "score": 45,
-   "why": "health: medical; on her map: Alpha Tau Medical"
-  },
-  {
-   "id": "84fb461707d8d76a",
-   "kind": "news",
-   "source": "TradingView",
-   "title": "Alpha Tau Medical Ltd. Estimates – NASDAQ:DRTSW - TradingView",
-   "company": "",
-   "location": "",
-   "summary": "Alpha Tau Medical Ltd. Estimates – NASDAQ:DRTSW TradingView",
-   "date": "2026-10-28",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aSmJ2UUVLSHYzcm0xeTNNa0Z6Qjh5Y0UxRDhhVkV1WTFnUXdMRjlBdjlpTkpxTmdOWmdOY0d6a19ESTRQcGh5alpyaGoxTjZTR2daT1pmd3g4YUVnSG9tbnlXZ2l2bTZRNFNzcE1ZdlpOdFBGREtvMVFR?oc=5",
-   "query": "\"TailorMed\" OR \"PulseNmore\" OR \"Alpha Tau Medical\" OR \"IMMA Health\"",
-   "found": "2026-10-31",
-   "score": 45,
-   "why": "health: medical; on her map: Alpha Tau Medical"
   }
  ]
 };
