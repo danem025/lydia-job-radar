@@ -269,7 +269,7 @@ function radarView(){
       <span class="note" style="margin-left:auto">Last update: ${esc(last)} · ${rows.length} items</span>
     </div>
     ${rows.length ? `<table><thead><tr><th>Score</th><th>Item</th><th class="hide-sm">Why</th><th>Found</th><th></th></tr></thead><tbody>
-    ${rows.map(i=>{ const st=radarState(i); return `<tr${st==="saved"?' style="background:#f3faf7"':''}>
+    ${rows.map(i=>{ const st=radarState(i); return `<tr class="rrow" data-id="${esc(i.id)}" style="cursor:pointer${st==="saved"?';background:#f3faf7':''}">
       <td>${pill(i.score, i.score>=70?"ok":(i.score>=50?"":"low"))}</td>
       <td><a class="name ri" data-id="${esc(i.id)}" style="color:inherit;cursor:pointer">${esc(i.title)}</a> <a href="${esc(i.url)}" target="_blank" rel="noopener" title="Open the posting" style="text-decoration:none">↗</a>
         <div class="sub">${pill(i.kind==="job"?"Job":i.kind==="news"?"News":"Post")} ${esc(i.company)} ${i.location?"· "+esc(i.location):""} · ${esc(i.source)}</div></td>
@@ -285,7 +285,8 @@ function bindRadar(){
   if(rm) rm.onchange=()=>{RF.min=+rm.value;render();};
   const rs=document.getElementById("rs"); if(rs) rs.onchange=()=>{RF.sec=rs.checked;render();};
   if(rh) rh.onchange=()=>{RF.hide=rh.checked;render();};
-  document.querySelectorAll(".ri").forEach(a=>a.onclick=()=>openRadarItem(a.dataset.id));
+  document.querySelectorAll(".rrow").forEach(tr=>tr.onclick=e=>{ if(e.target.closest("button")||e.target.closest("a[href]")) return; openRadarItem(tr.dataset.id); });
+  document.querySelectorAll(".ri").forEach(a=>a.onclick=e=>{ e.stopPropagation(); openRadarItem(a.dataset.id); });
   document.querySelectorAll(".rb").forEach(b=>b.onclick=()=>{
     const k="radar:"+b.dataset.id; const cur=(track[k]||{}).state;
     track[k]=Object.assign({}, track[k]||{}, {state: cur===b.dataset.s ? "" : b.dataset.s}); save(); push(k); render();
