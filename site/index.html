@@ -207,7 +207,7 @@ function companyTable(rows){
   if(!rows.length) return `<div class="empty">No company matches these filters.</div>`;
   return `<table><thead><tr><th>Company</th><th>Zone</th><th class="hide-sm">Size / last round</th><th class="hide-sm">Investors</th><th class="hide-sm">Ops leader</th><th>Hiring for Lydia?</th><th>Why Lydia</th><th>Status</th></tr></thead><tbody>
   ${rows.map((r,i)=>`<tr data-k="companies" data-i="${D.companies.indexOf(r)}">
-    <td><div class="name">${esc(r.name)}</div><div class="sub">${esc(r.segment)} · ${esc(r.city)}</div></td>
+    <td><div class="name">${esc(r.name)}</div><div class="sub">${esc(r.segment)} · ${esc(r.city)}${r.hq?` · <span style="color:#b4541a">HQ ${esc(r.hq)}</span>`:""}</div></td>
     <td>${zonePill(r.commute_zone)}</td>
     <td class="hide-sm">${esc(r.stage)}${r.headcount?`<div class="sub">${esc(r.headcount)} people</div>`:""}<div class="sub">${esc(r.last_round)}</div></td>
     <td class="hide-sm">${esc(r.investors_known)}${r.warm_path?`<div>${pill("Warm: "+r.warm_path,"warm")}</div>`:""}</td>
@@ -315,7 +315,7 @@ function bindRows(){ document.querySelectorAll("tbody tr[data-k]").forEach(tr =>
 // ---- drawer ----
 const LABELS = {type:"Type",city:"City",commute_zone:"Commute",health_focus:"Health focus",segment:"Segment",stage:"Stage",ticket:"Ticket",
   known_health_portfolio:"Health portfolio",recent_activity:"Recent activity",last_round:"Last round",investors_known:"Investors",headcount:"Headcount",
-  business_leader_in_place:"Ops leader (LinkedIn)",hiring:"Hiring (fitting roles)",open_roles:"Open roles (all)",signal:"Signal",why_lydia:"Why Lydia",fit_for_lydia:"Fit for Lydia",warm_path:"Warm path",
+  business_leader_in_place:"Ops leader (LinkedIn)",hq:"Headquarters",israel_presence:"Presence in Israel",hiring:"Hiring (fitting roles)",open_roles:"Open roles (all)",signal:"Signal",why_lydia:"Why Lydia",fit_for_lydia:"Fit for Lydia",warm_path:"Warm path",
   headcount:"Size (LinkedIn)",focus:"Focus",linkedin:"LinkedIn",fit:"Fit score",
   website:"Website",source:"Source",confidence:"Confidence",notes:"Research notes"};
 function openItem(kind, i){

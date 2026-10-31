@@ -1,0 +1,5 @@
+# One LinkedIn company URL per line. Companies listed here are always added to the map, with details and an ops-leader check.
+# Lines starting with # are ignored. To add a company: paste its LinkedIn URL on a new line.
+https://www.linkedin.com/company/guardoc-health/
+https://www.linkedin.com/company/nyx-tech/
+https://www.linkedin.com/company/datos-health/

@@ -386,15 +386,27 @@ def main(mode):
     log(f"headhunters: +{a}, total {len(eh)}")
 
 
-EMP_TITLES = ["COO", "Chief Operating Officer", "Chief of Staff", "VP Operations", "VP Business Operations", "Head of Operations",
-              "Chief Business Officer", "VP Strategy", "Head of Strategy", "General Manager", "Business Operations Manager"]
+EMP_TITLES = ["COO", "Chief Operating Officer", "Chief of Staff", "VP Operations", "VP Business Operations", "Head of Operations", "Director of Operations",
+              "Operations Director", "Director of Business Operations", "Head of Business Operations", "Chief Business Officer", "VP Strategy",
+              "Head of Strategy", "General Manager", "VP Business Development", "Managing Director"]
 
 
 def flat(o):
     return json.dumps(o, ensure_ascii=False)
 
 
-OPS_TITLE = re.compile(r"chief operating|\bcoo\b|chief of staff|operations|operating|strategy|chief business|\bcbo\b|general manager|managing director|business development", re.I)
+OPS_CORE = re.compile(r"chief operating|\bcoo\b|chief of staff|operations|operating|\bops\b|strateg|chief business|\bcbo\b|general manager|managing director|business development|corporate development|chief commercial|\bcco\b|chief growth|delivery", re.I)
+OPS_LEVEL = re.compile(r"chief|\bvp\b|vice president|\bsvp\b|\bevp\b|head of|head,|director|general manager|managing director|\bgm\b|president|\bcoo\b|\bcbo\b|\bcco\b", re.I)
+
+
+class _OpsTitle:
+    @staticmethod
+    def search(t):
+        t = t or ""
+        return OPS_CORE.search(t) and OPS_LEVEL.search(t)
+
+
+OPS_TITLE = _OpsTitle()
 
 
 def apply_enrichment(rows, top, det, emp):
@@ -501,6 +513,8 @@ def enrich_emp(mode):
     cand = [r for r in rows if r.get("source") == "linkedin-search" and r.get("linkedin") and r.get("headcount") and r.get("commute_zone") in ("Yes", "Borderline")]
     cand.sort(key=lambda r: -int(r.get("fit") or 0))
     top = cand[:40]
+    seeds_ = [r for r in rows if "seed list" in (r.get("notes") or "") and r.get("linkedin") and r not in top]
+    top = top + seeds_
     chunks = [top[i:i + 20] for i in range(0, len(top), 20)]
     if mode == "enrich_emp":
         emp = []
@@ -514,6 +528,10 @@ def enrich_emp(mode):
         json.dump(emp, open(RAW / "employees_raw.json", "w"), ensure_ascii=False, indent=1)
     else:
         emp = json.load(open(RAW / "employees_raw.json"))
+        extra = RAW / "employees_seed.json"
+        if extra.exists():
+            seen_ids = {e.get("id") for e in emp}
+            emp += [e for e in json.load(open(extra)) if e.get("id") not in seen_ids]
         if emp:
             for r in top:
                 EMP_DONE.add(slug(r["linkedin"]))
@@ -523,6 +541,83 @@ def enrich_emp(mode):
     if emp:
         log("employee keys:", sorted(emp[0].keys()))
         log("employee sample:", flat(emp[0])[:900])
+
+
+def israel_info(d):
+    il = [l for l in (d.get("locations") or []) if isinstance(l, dict) and (l.get("country") == "IL" or "israel" in ((l.get("parsed") or {}).get("text") or "").lower())]
+    cities = [((l.get("parsed") or {}).get("city") or l.get("city") or "") for l in il]
+    cnt = 0
+    for st in d.get("peopleStats") or []:
+        if str(st.get("statTitle", "")).lower() == "locations":
+            for v in st.get("values", []):
+                if str(v.get("title", "")).strip().lower() == "israel":
+                    cnt = max(cnt, int(v.get("count") or 0))
+    hq = next((l for l in (d.get("locations") or []) if isinstance(l, dict) and l.get("headquarter")), None)
+    hq_text = ((hq or {}).get("parsed") or {}).get("text") or ""
+    return [c for c in cities if c], cnt, hq_text
+
+
+def row_from_details(d, force=False):
+    cities, cnt, hq_text = israel_info(d)
+    if not (cities or cnt >= 3 or force):
+        return None
+    lo, hi, label = get_size(d)
+    inds = get_inds(d)
+    city = cities[0] if cities else city_of(hq_text)
+    z = zone(city) if cities else ("To check" if cnt else "No")
+    abroad = bool(hq_text) and not is_israeli(hq_text)
+    presence = ""
+    if cities or cnt:
+        presence = "Israeli office: " + (", ".join(dict.fromkeys(cities)) or "?") + (f"; about {cnt} employees on LinkedIn in Israel" if cnt else "")
+    return {"name": (d.get("name") or "").strip(), "city": city, "commute_zone": z, "segment": ", ".join(inds[:2]), "headcount": label,
+            "website": (d.get("website") or "").replace("https://", "").replace("http://", "").rstrip("/"), "linkedin": d.get("linkedinUrl") or "",
+            "signal": (d.get("tagline") or d.get("description") or "")[:160], "hq": hq_text if abroad else "", "israel_presence": presence,
+            "source": "linkedin-search", "confidence": "Medium" if label else "Low", "status": "To check", "fit": "100" if force else "75",
+            "business_leader_in_place": "To check", "notes": "Auto-found" + ("; HQ abroad, Israeli office" if abroad else "") + ("; added from the seed list" if force else "")}
+
+
+def landscape():
+    cp = ROOT / "data" / "companies.csv"
+    rows = read_csv(cp)
+    seeds = [l.strip() for l in open(ROOT / "data" / "seed_companies.txt", encoding="utf-8") if l.strip() and not l.startswith("#")]
+    new = []
+    # a) seed companies: details + ops-leader search
+    _, det = apify("harvestapi/linkedin-company", {"companies": seeds})
+    json.dump(det, open(RAW / "details_seed.json", "w"), ensure_ascii=False, indent=1)
+    seed_rows = [r for r in (row_from_details(d, force=True) for d in det) if r and r["name"]]
+    new += seed_rows
+    _, emp = apify(ACTOR_EMPLOYEES, {"profileScraperMode": "Short ($4 per 1k)", "companies": seeds[:20], "jobTitles": EMP_TITLES, "maxItems": 25})
+    json.dump(emp, open(RAW / "employees_seed.json", "w"), ensure_ascii=False, indent=1)
+    # b) companies found by the Israeli-office search whose HQ is abroad
+    raw = json.load(open(RAW / "companies_raw.json"))
+    have = {slug(r.get("linkedin", "")) for r in rows} | {norm(r["name"]) for r in rows}
+    cand = []
+    for c in raw:
+        loc = get_loc(c)
+        if is_israeli(loc) or slug(c.get("linkedinUrl", "")) in have or norm(c.get("name")) in have:
+            continue
+        health, fit, row, _ = build_company(c)
+        if health and row["name"] and re.search(r"[A-Za-z0-9]", row["name"]):
+            cand.append((fit, c))
+    cand.sort(key=lambda x: -x[0])
+    n = int(os.environ.get("HQ_ABROAD_N", "35"))
+    urls = [c["linkedinUrl"] for _, c in cand[:n] if c.get("linkedinUrl")]
+    log(f"hq-abroad candidates: {len(cand)}, checking the best {len(urls)}")
+    if urls and spent < BUDGET:
+        _, det2 = apify("harvestapi/linkedin-company", {"companies": urls})
+        json.dump(det2, open(RAW / "details_hqabroad.json", "w"), ensure_ascii=False, indent=1)
+        new += [r for r in (row_from_details(d) for d in det2) if r and r["name"]]
+    # merge: seeds replace weaker auto rows with the same name
+    names = {norm(r["name"]): r for r in rows}
+    for r in new:
+        old = names.get(norm(r["name"]))
+        if old:
+            old.update({k: v for k, v in r.items() if v})
+        else:
+            rows.append(r)
+            names[norm(r["name"])] = r
+    write_csv(cp, rows, list(dict.fromkeys(list(rows[0].keys()) + ["hq", "israel_presence"])))
+    log(f"landscape: +{len(new)} rows ({len(seed_rows)} seeds), total {len(rows)}; spent {spent:.3f} USD")
 
 
 def locprobe():
@@ -543,6 +638,9 @@ if __name__ == "__main__":
         sys.exit("APIFY_TOKEN missing")
     if len(sys.argv) > 1 and sys.argv[1] == "locprobe":
         locprobe()
+    elif len(sys.argv) > 1 and sys.argv[1] == "landscape":
+        landscape()
+        enrich_emp("enrich_parse")  # re-read the ops leaders with the broader Director / VP rule, including the seed companies
     elif len(sys.argv) > 1 and sys.argv[1] in ("enrich", "enrich_parse_old"):
         enrich(sys.argv[1])
     elif len(sys.argv) > 1 and sys.argv[1] in ("enrich_emp", "enrich_parse"):
