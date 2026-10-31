@@ -99,6 +99,11 @@ def title_match(item):
     return (role or lvl).group(0)
 
 
+STATS = {"detail_ok": 0, "detail_status": {}, "kept_candidates": 0}
+NEWS_JUNK_EXTRA = re.compile(r"stock price|, news, quote|estimates|tradingview|trading|nasdaq:|nyse:|\(drts|\bdrtsw\b|ticker|chart|forecast|dividend", re.I)
+STRONG_DOMAIN = re.compile(r"מטופל|קליני|פארמה|ביוטק|מכשור רפואי|ביטוח|\bpatients?\b|clinical|medtech|medical device|biotech|pharma\w*|healthtech|insurtech|\bFDA\b|diagnostic\w*|hospitals?|life sciences?|underwriting", re.I)
+
+
 def job_details(item):
     """Open the public LinkedIn posting to read its industry and description (no login)."""
     m = re.search(r"(\d{8,})", item.get("url", ""))
