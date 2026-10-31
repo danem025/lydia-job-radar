@@ -1,0 +1,29 @@
+name: Probe job boards
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: data-write
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python3 scripts/probe_boards.py | tee data/raw/probe_boards.txt
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add data/raw
+          git diff --cached --quiet || git commit -m "Probe job boards"
+          git pull --rebase origin main
+          git push
