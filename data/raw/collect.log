@@ -1,7 +1,7 @@
 linkedin_jobs: 200 items
-google_news: 49 items
+google_news: 51 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 16, 'detail_status': {200: 16}, 'kept_candidates': 0} | new items: 128 | jobs among new: 87 | jobs in sector: 27
-new kept: 2 / total: 2
+details: {'detail_ok': 35, 'detail_status': {200: 35, 404: 2}, 'kept_candidates': 0} | new items: 130 | jobs among new: 87 | jobs in sector: 33
+new kept: 14 / total: 14
