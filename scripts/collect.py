@@ -72,6 +72,10 @@ NEWS_JUNK = re.compile(r"simply wall|stock ?titan|yahoo finance|marketscreener|t
                        r"stocktwits|nasdaq\.com|stockhouse|financial content|seasonal returns|price target|overvalued|undervalued|shares? (rise|fall|jump|drop)", re.I)
 
 
+STATS = {"detail_ok": 0, "detail_status": {}, "kept_candidates": 0}
+NEWS_JUNK_EXTRA = re.compile(r"stock price|, news, quote|estimates|tradingview|trading|nasdaq:|nyse:|\(drts|\bdrtsw\b|ticker|chart|forecast|dividend", re.I)
+
+
 def job_details(item):
     """Open the public LinkedIn posting to read its industry and description (no login)."""
     m = re.search(r"(\d{8,})", item.get("url", ""))
@@ -79,6 +83,7 @@ def job_details(item):
         return
     try:
         r = requests.get(f"https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{m.group(1)}", headers=UA, timeout=20)
+        STATS["detail_status"][r.status_code] = STATS["detail_status"].get(r.status_code, 0) + 1
         if r.status_code != 200:
             return
         soup = BeautifulSoup(r.text, "html.parser")
@@ -88,6 +93,7 @@ def job_details(item):
         item["industry"] = ind.replace("Industries", "", 1).strip()
         item["summary"] = (desc.get_text(" ", strip=True) if desc else "")[:700]
         item["detail"] = True
+        STATS["detail_ok"] += 1
     except Exception as e:
         log("detail error", e)
 
@@ -141,7 +147,7 @@ def score(item):
         why.append("outside her sectors" if item.get("detail") or item["kind"] == "news" else "sector unknown")
     elif in_domain and item["kind"] == "job":
         why.append("sector ok")
-    if item["kind"] == "news" and NEWS_JUNK.search(f"{item.get('source','')} {item.get('title','')}"):
+    if item["kind"] == "news" and (NEWS_JUNK.search(f"{item.get('source','')} {item.get('title','')}") or NEWS_JUNK_EXTRA.search(item.get("title", ""))):
         pts -= 80
         why.append("stock-market noise")
     item["score"] = max(0, min(100, pts))
@@ -291,6 +297,13 @@ def main():
                 fetched += 1
                 time.sleep(1.2)
             new.append(score(it))
+    try:
+        (ROOT / "data" / "raw").mkdir(parents=True, exist_ok=True)
+        json.dump(sorted(new, key=lambda i: -i["score"])[:400], open(ROOT / "data" / "raw" / "radar_scored.json", "w"), ensure_ascii=False, indent=1)
+    except Exception as e:
+        log("debug dump failed", e)
+    log("details:", STATS, "| new items:", len(new), "| jobs among new:", sum(1 for i in new if i["kind"] == "job"),
+        "| jobs in sector:", sum(1 for i in new if i["kind"] == "job" and "sector ok" in i.get("why", "")))
     keep_after = (NOW - timedelta(days=60)).date().isoformat()
     mins = CONFIG.get("min_score", {})
     keep = lambda i: i.get("score", 0) >= mins.get(i["kind"], 40)

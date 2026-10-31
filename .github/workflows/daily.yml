@@ -20,13 +20,16 @@ jobs:
       - name: Collect
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-        run: python3 scripts/collect.py
+        run: |
+          mkdir -p data/raw
+          python3 scripts/collect.py > data/raw/collect.log 2>&1 || echo "FAILED $?" >> data/raw/collect.log
+          tail -12 data/raw/collect.log
       - name: Build site data
         run: python3 scripts/build_data.py
       - name: Commit
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
-          git add data/radar.json site/data.js
+          git add data/radar.json site/data.js data/raw/collect.log data/raw/radar_scored.json
           git diff --cached --quiet || git commit -m "Daily radar $(date -u +%F)"
           git push
