@@ -12741,7 +12741,7 @@ window.RADAR_DATA = {
    "confidence": "Low",
    "status": "To check",
    "notes": "Auto-found; founded 2012",
-   "open_roles": "0",
+   "open_roles": "1",
    "hiring": "No fitting role open"
   },
   {
@@ -14122,7 +14122,7 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found; founded 2011; specialities: Medical Devices, Emergency Medicine Solutions, Telemedicine, Airway Management Devices, Ultra-Portable Ventilators",
    "open_roles": "1",
-   "hiring": "Yes: Sales Operations Specialist"
+   "hiring": "No fitting role open"
   },
   {
    "name": "Anatomy Medical Technologies",
@@ -17756,7 +17756,7 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "18",
-   "hiring": "Yes: ERP & Commercial Applications IT Team Lead; Global Program Associate Director (GPAD), Innovative Medicines Global Program leadership; Director, Budgets and Forecasting"
+   "hiring": "No fitting role open"
   },
   {
    "name": "Tzamal Bio Pharma",
@@ -18055,7 +18055,7 @@ window.RADAR_DATA = {
    "status": "To check",
    "notes": "Auto-found, not yet reviewed",
    "open_roles": "10",
-   "hiring": "Yes: Director, Indirect Procurement & Facilities, Finance; Global Planning Director; Senior Director, Global Accounting, Finance"
+   "hiring": "No fitting role open"
   },
   {
    "name": "Mapi Pharma",
@@ -23581,15 +23581,6 @@ window.RADAR_DATA = {
    "others": [],
    "updated": "2026-10-31"
   },
-  "c:مختبرات المدينة الطبية": {
-   "checked": [
-    "LinkedIn"
-   ],
-   "open_total": 0,
-   "jobs": [],
-   "others": [],
-   "updated": "2026-10-31"
-  },
   "c:Sheba Negev": {
    "checked": [
     "LinkedIn"
@@ -24787,9 +24778,17 @@ window.RADAR_DATA = {
    "checked": [
     "LinkedIn"
    ],
-   "open_total": 0,
+   "open_total": 1,
    "jobs": [],
-   "others": [],
+   "others": [
+    {
+     "title": "Business Development Analyst",
+     "url": "https://il.linkedin.com/jobs/view/business-development-analyst-at-gad-medical-4483931711",
+     "location": "Rosh HaAyin, Center District, Israel",
+     "date": "2026-10-31",
+     "source": "LinkedIn"
+    }
+   ],
    "updated": "2026-10-31"
   },
   "c:PhotoPill Medical": {
@@ -25387,7 +25386,8 @@ window.RADAR_DATA = {
     "LinkedIn"
    ],
    "open_total": 1,
-   "jobs": [
+   "jobs": [],
+   "others": [
     {
      "title": "Sales Operations Specialist",
      "url": "https://il.linkedin.com/jobs/view/sales-operations-specialist-at-inovytec-4483082096",
@@ -25396,7 +25396,6 @@ window.RADAR_DATA = {
      "source": "LinkedIn"
     }
    ],
-   "others": [],
    "updated": "2026-10-31"
   },
   "c:Anatomy Medical Technologies": {
@@ -26781,29 +26780,7 @@ window.RADAR_DATA = {
     "LinkedIn"
    ],
    "open_total": 18,
-   "jobs": [
-    {
-     "title": "ERP & Commercial Applications IT Team Lead",
-     "url": "https://il.linkedin.com/jobs/view/erp-commercial-applications-it-team-lead-at-teva-pharmaceuticals-4455198223",
-     "location": "Shoham, Center District, Israel",
-     "date": "2026-08-16",
-     "source": "LinkedIn"
-    },
-    {
-     "title": "Global Program Associate Director (GPAD), Innovative Medicines Global Program leadership",
-     "url": "https://il.linkedin.com/jobs/view/global-program-associate-director-gpad-innovative-medicines-global-program-leadership-at-teva-pharmaceuticals-4463198772",
-     "location": "Netanya, Center District, Israel",
-     "date": "2026-09-04",
-     "source": "LinkedIn"
-    },
-    {
-     "title": "Director, Budgets and Forecasting",
-     "url": "https://il.linkedin.com/jobs/view/director-budgets-and-forecasting-at-teva-pharmaceuticals-4479077269",
-     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "date": "2026-10-13",
-     "source": "LinkedIn"
-    }
-   ],
+   "jobs": [],
    "others": [
     {
      "title": "Test Req",
@@ -26817,6 +26794,13 @@ window.RADAR_DATA = {
      "url": "https://il.linkedin.com/jobs/view/product-manager-at-teva-pharmaceuticals-4472779784",
      "location": "Shoham, Center District, Israel",
      "date": "2026-09-28",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "ERP & Commercial Applications IT Team Lead",
+     "url": "https://il.linkedin.com/jobs/view/erp-commercial-applications-it-team-lead-at-teva-pharmaceuticals-4455198223",
+     "location": "Shoham, Center District, Israel",
+     "date": "2026-08-16",
      "source": "LinkedIn"
     },
     {
@@ -26855,6 +26839,20 @@ window.RADAR_DATA = {
      "source": "LinkedIn"
     },
     {
+     "title": "Global Program Associate Director (GPAD), Innovative Medicines Global Program leadership",
+     "url": "https://il.linkedin.com/jobs/view/global-program-associate-director-gpad-innovative-medicines-global-program-leadership-at-teva-pharmaceuticals-4463198772",
+     "location": "Netanya, Center District, Israel",
+     "date": "2026-09-04",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Director, Budgets and Forecasting",
+     "url": "https://il.linkedin.com/jobs/view/director-budgets-and-forecasting-at-teva-pharmaceuticals-4479077269",
+     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "date": "2026-10-13",
+     "source": "LinkedIn"
+    },
+    {
      "title": "מחסנאי/ת לסל\"א",
      "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%97%D7%A1%D7%A0%D7%90%D7%99-%D7%AA-%D7%9C%D7%A1%D7%9C-%D7%90-at-teva-pharmaceuticals-4445930424",
      "location": "Shoham, Center District, Israel",
@@ -26887,27 +26885,6 @@ window.RADAR_DATA = {
      "url": "https://il.linkedin.com/jobs/view/%D7%A0%D7%A6%D7%99%D7%92-%D7%94-%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%AA-%D7%90%D7%96%D7%95%D7%A8-%D7%9E%D7%A8%D7%9B%D7%96-%D7%A9%D7%A8%D7%95%D7%9F-at-teva-pharmaceuticals-4450246317",
      "location": "Shoham, Center District, Israel",
      "date": "2026-08-06",
-     "source": "LinkedIn"
-    },
-    {
-     "title": "נציג/ה רפואית | החלפה לחל\"ד - אזור מרכז\\צפון",
-     "url": "https://il.linkedin.com/jobs/view/%D7%A0%D7%A6%D7%99%D7%92-%D7%94-%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%AA-%D7%94%D7%97%D7%9C%D7%A4%D7%94-%D7%9C%D7%97%D7%9C-%D7%93-%D7%90%D7%96%D7%95%D7%A8-%D7%9E%D7%A8%D7%9B%D7%96-%D7%A6%D7%A4%D7%95%D7%9F-at-teva-pharmaceuticals-4450260007",
-     "location": "Shoham, Center District, Israel",
-     "date": "2026-10-21",
-     "source": "LinkedIn"
-    },
-    {
-     "title": "Supply Service Associate",
-     "url": "https://il.linkedin.com/jobs/view/supply-service-associate-at-teva-pharmaceuticals-4434280856",
-     "location": "Kfar Saba, Center District, Israel",
-     "date": "2026-06-28",
-     "source": "LinkedIn"
-    },
-    {
-     "title": "סטודנט\\ית תכנון ובקרה",
-     "url": "https://il.linkedin.com/jobs/view/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%99%D7%AA-%D7%AA%D7%9B%D7%A0%D7%95%D7%9F-%D7%95%D7%91%D7%A7%D7%A8%D7%94-at-teva-pharmaceuticals-4479826499",
-     "location": "Shoham, Center District, Israel",
-     "date": "2026-10-15",
      "source": "LinkedIn"
     }
    ],
@@ -27026,29 +27003,7 @@ window.RADAR_DATA = {
     "LinkedIn"
    ],
    "open_total": 10,
-   "jobs": [
-    {
-     "title": "Director, Indirect Procurement & Facilities, Finance",
-     "url": "https://il.linkedin.com/jobs/view/director-indirect-procurement-facilities-finance-at-medison-pharma-4288811288",
-     "location": "Petah Tikva, Center District, Israel",
-     "date": "2026-10-28",
-     "source": "LinkedIn"
-    },
-    {
-     "title": "Global Planning Director",
-     "url": "https://il.linkedin.com/jobs/view/global-planning-director-at-medison-pharma-4478899716",
-     "location": "Petah Tikva, Center District, Israel",
-     "date": "2026-10-15",
-     "source": "LinkedIn"
-    },
-    {
-     "title": "Senior Director, Global Accounting, Finance",
-     "url": "https://il.linkedin.com/jobs/view/senior-director-global-accounting-finance-at-medison-pharma-4418856886",
-     "location": "Petah Tikva, Center District, Israel",
-     "date": "2026-10-29",
-     "source": "LinkedIn"
-    }
-   ],
+   "jobs": [],
    "others": [
     {
      "title": "Regulatory Affairs Specialist, Israel",
@@ -27086,10 +27041,31 @@ window.RADAR_DATA = {
      "source": "LinkedIn"
     },
     {
+     "title": "Director, Indirect Procurement & Facilities, Finance",
+     "url": "https://il.linkedin.com/jobs/view/director-indirect-procurement-facilities-finance-at-medison-pharma-4288811288",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-28",
+     "source": "LinkedIn"
+    },
+    {
      "title": "Senior Product Designer, Business Technology",
      "url": "https://il.linkedin.com/jobs/view/senior-product-designer-business-technology-at-medison-pharma-4466105592",
      "location": "Petah Tikva, Center District, Israel",
      "date": "2026-10-27",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Global Planning Director",
+     "url": "https://il.linkedin.com/jobs/view/global-planning-director-at-medison-pharma-4478899716",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-15",
+     "source": "LinkedIn"
+    },
+    {
+     "title": "Senior Director, Global Accounting, Finance",
+     "url": "https://il.linkedin.com/jobs/view/senior-director-global-accounting-finance-at-medison-pharma-4418856886",
+     "location": "Petah Tikva, Center District, Israel",
+     "date": "2026-10-29",
      "source": "LinkedIn"
     },
     {
@@ -29556,15 +29532,6 @@ window.RADAR_DATA = {
    "updated": "2026-10-31"
   },
   "v:Epic Endeavor": {
-   "checked": [
-    "LinkedIn"
-   ],
-   "open_total": 0,
-   "jobs": [],
-   "others": [],
-   "updated": "2026-10-31"
-  },
-  "v:------": {
    "checked": [
     "LinkedIn"
    ],
