@@ -1,5 +1,27 @@
-linkedin_jobs: 874 items
-drushim_jobs: 2039 items
+linkedin Chief of Staff insurtech 0 429
+linkedin Chief of Staff life sciences 0 429
+linkedin Chief Operating Officer medical device 0 429
+linkedin VP Operations biotech 0 429
+linkedin VP Operations pharma 0 429
+linkedin Head of Operations insurtech 0 429
+linkedin Head of Operations life sciences 0 429
+linkedin Head of Strategy health 0 429
+linkedin Head of Strategy digital health 0 429
+linkedin VP Strategy biotech 0 429
+linkedin Business Operations biotech 0 429
+linkedin Business Operations pharma 0 429
+linkedin Business Operations digital health 0 429
+linkedin VP Business Development medical device 0 429
+linkedin VP Business Development pharma 0 429
+linkedin VP Business Development digital health 0 429
+linkedin Chief Business Officer biotech 1 429
+linkedin Chief Business Officer life sciences 1 429
+linkedin Chief Business Officer 0 429
+linkedin Program Director 0 429
+linkedin Head of Partnerships 1 429
+linkedin Managing Director 1 429
+linkedin_jobs: 603 items
+drushim_jobs: 2091 items
 secret_tlv_jobs: 50 items
 techaviv chief of staff 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
 techaviv coo 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
@@ -18,9 +40,9 @@ techaviv partnerships 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b
 techaviv venture 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
 techaviv platform 500 {"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git
 techaviv_jobs: 0 items
-google_news: 84 items
+google_news: 85 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 1, 'detail_status': {200: 1}, 'kept_candidates': 0}
-radar published: 62 items (cache holds 2059)
+details: {'detail_ok': 0, 'detail_status': {}, 'kept_candidates': 0}
+radar published: 62 items (cache holds 2229)
