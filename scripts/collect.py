@@ -350,12 +350,9 @@ def secret_tlv_jobs():
     return items
 
 
-TECHAVIV_TERMS = ["chief of staff", "coo", "chief operating officer", "head of operations", "vp operations", "director of operations", "business operations", "bizops",
-                  "strategy", "head of strategy", "business development", "head of business development", "general manager", "partnerships", "venture", "platform"]
-
-
 def techaviv_jobs():
-    """Tech Aviv job board runs on Consider: read its CSRF token from the page, then use its JSON search endpoint."""
+    """Tech Aviv runs on Consider: read its CSRF token from the page, then page through the whole board (the search text is ignored by the API)
+    and keep the jobs located in Israel."""
     items = []
     try:
         ses = requests.Session()
@@ -366,32 +363,38 @@ def techaviv_jobs():
             log("techaviv: no csrf token")
             return items
         hdr = {"x-csrf-token": m.group(1), "Content-Type": "application/json", "Origin": "https://jobs.techaviv.com", "Referer": "https://jobs.techaviv.com/jobs"}
-        seen = set()
-        for term in TECHAVIV_TERMS:
-            for start in (0, 20):
-                body = {"meta": {"size": 20, "from": start}, "board": {"id": "techaviv", "isParent": True}, "query": {"promoted": False, "query": term}}
-                r = ses.post("https://jobs.techaviv.com/api-boards/search-jobs", json=body, headers=hdr, timeout=25)
-                if r.status_code != 200:
-                    log("techaviv", term, r.status_code, r.text[:400])
-                    break
-                data = r.json()
-                jobs = data.get("jobs") or []
-                if start == 0 and term == TECHAVIV_TERMS[0]:
-                    open(ROOT / "data" / "raw" / "techaviv_sample.json", "w").write(json.dumps(data)[:20000])
-                for j in jobs:
-                    jid = str(j.get("jobId") or j.get("id") or j.get("url") or j.get("title"))
-                    if jid in seen:
-                        continue
-                    seen.add(jid)
-                    locs = j.get("locations") or []
-                    loc = ", ".join(l if isinstance(l, str) else (l.get("name") or l.get("city") or "") for l in locs)[:80]
-                    url = j.get("url") or j.get("applyUrl") or "https://jobs.techaviv.com/jobs"
-                    items.append({"id": item_id("ta", jid), "kind": "job", "source": "Tech Aviv", "title": j.get("title", ""), "company": j.get("companyName", ""),
-                                  "location": loc or "Israel", "summary": (j.get("description") or j.get("summary") or "")[:700], "industry": ", ".join(j.get("industries") or []) if isinstance(j.get("industries"), list) else "",
-                                  "detail": True, "date": (j.get("timeStamp") or NOW.date().isoformat())[:10] if isinstance(j.get("timeStamp"), str) else NOW.date().isoformat(), "url": url, "query": term})
-                if len(jobs) < 20:
-                    break
-                time.sleep(0.8)
+        seq, size, seen, total_seen = None, 100, set(), 0
+        for page in range(80):
+            meta = {"size": size}
+            if seq:
+                meta["sequence"] = seq
+            body = {"meta": meta, "board": {"id": "techaviv", "isParent": True}, "query": {"promoted": False}}
+            r = ses.post("https://jobs.techaviv.com/api-boards/search-jobs", json=body, headers=hdr, timeout=40)
+            if r.status_code != 200:
+                log("techaviv", page, r.status_code, r.text[:300])
+                if page == 0 and size > 20:
+                    size = 20
+                    continue
+                break
+            data = r.json()
+            jobs = data.get("jobs") or []
+            seq = (data.get("meta") or {}).get("sequence")
+            total_seen += len(jobs)
+            for j in jobs:
+                jid = str(j.get("jobId") or j.get("url") or j.get("title"))
+                locs = [l if isinstance(l, str) else (l.get("label") or l.get("name") or "") for l in (j.get("locations") or [])]
+                loc = ", ".join(locs)[:80]
+                if jid in seen or not re.search(r"israel|tel[ -]aviv|herzliya|ramat gan|petah|haifa|jerusalem|netanya|raanana|ra'anana|rehovot|kfar saba|hod hasharon|yokneam|rosh ha'?ayin|holon|bnei brak|modi'?in|caesarea|lod\b|ness ziona", loc.lower()):
+                    continue
+                seen.add(jid)
+                inds = [x.get("label", "") for x in (j.get("markets") or []) if isinstance(x, dict)]
+                items.append({"id": item_id("ta", jid), "kind": "job", "source": "Tech Aviv", "title": j.get("title", ""), "company": j.get("companyName", ""),
+                              "location": loc or "Israel", "summary": "", "industry": ", ".join(inds)[:120], "detail": False,
+                              "date": (j.get("timeStamp") or "")[:10] or NOW.date().isoformat(), "url": j.get("url") or j.get("applyUrl") or "https://jobs.techaviv.com/jobs", "query": "techaviv"})
+            if len(jobs) < size or not seq:
+                break
+            time.sleep(0.5)
+        log(f"techaviv: read {total_seen} jobs, kept {len(items)} in Israel")
     except Exception as e:
         log("techaviv error", e)
     return items
