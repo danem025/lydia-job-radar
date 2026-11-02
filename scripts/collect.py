@@ -369,10 +369,10 @@ def techaviv_jobs():
         seen = set()
         for term in TECHAVIV_TERMS:
             for start in (0, 20):
-                body = {"meta": {"size": 20, "from": start}, "board": {"id": "techaviv", "isParentBoard": True}, "query": {"promoted": False, "query": term}}
+                body = {"meta": {"size": 20, "from": start}, "board": {"id": "techaviv", "isParent": True}, "query": {"promoted": False, "query": term}}
                 r = ses.post("https://jobs.techaviv.com/api-boards/search-jobs", json=body, headers=hdr, timeout=25)
                 if r.status_code != 200:
-                    log("techaviv", term, r.status_code, r.text[:120])
+                    log("techaviv", term, r.status_code, r.text[:400])
                     break
                 data = r.json()
                 jobs = data.get("jobs") or []
