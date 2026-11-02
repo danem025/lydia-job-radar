@@ -275,13 +275,12 @@ function radarView(){
       <label style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="rh" ${RF.hide?"checked":""}> Hide dismissed</label>
       <span class="note" style="margin-left:auto">Last update: ${esc(last)} · ${rows.length} items</span>
     </div>
-    ${rows.length ? `<table><thead><tr>${th("score","Score")}<th>Item</th><th class="hide-sm">Why</th>${th("posted","Posted")}${th("added","Added")}<th></th></tr></thead><tbody>
+    ${rows.length ? `<table><thead><tr>${th("score","Score")}<th>Item</th><th class="hide-sm">Why</th>${th("added","Added")}<th></th></tr></thead><tbody>
     ${rows.map(i=>{ const st=radarState(i); return `<tr class="rrow" data-id="${esc(i.id)}" style="cursor:pointer${st==="saved"?';background:#f3faf7':''}">
       <td>${pill(i.score, i.score>=70?"ok":(i.score>=50?"":"low"))}</td>
       <td><a class="name ri" data-id="${esc(i.id)}" style="color:inherit;cursor:pointer">${esc(i.title)}</a> <a href="${esc(i.url)}" target="_blank" rel="noopener" title="Open the posting" style="text-decoration:none">↗</a>
         <div class="sub">${pill(i.kind==="job"?"Job":i.kind==="news"?"News":"Post")} ${esc(i.company)} ${i.location?"· "+esc(i.location):""} · ${esc(i.source)}</div></td>
       <td class="why hide-sm">${esc(i.why)}</td>
-      <td class="sub">${esc(i.date||"")}</td>
       <td class="sub" style="white-space:nowrap">${esc(i.found||"")}${isNew(i)?` ${pill("NEW","ok")}`:""}</td>
       <td style="white-space:nowrap"><button class="rb" data-id="${esc(i.id)}" data-s="saved">${st==="saved"?"★ Saved":"☆ Save"}</button>
         <button class="rb" data-id="${esc(i.id)}" data-s="dismissed">✕</button></td></tr>`;}).join("")}</tbody></table>`
