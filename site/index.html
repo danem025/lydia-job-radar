@@ -251,7 +251,7 @@ function pipelineView(){
     <td class="name">${esc(r.name)}</td><td>${kind==="vcs"?"VC":"Company"}</td><td>${pill(s, s==="In discussion"||s==="Interview"?"ok":"")}</td>
     <td>${esc(t.followup||"")}</td><td class="why">${esc(t.notes||r.notes||"")}</td></tr>`;}).join("")}</tbody></table>`;
 }
-const RF = {kind:"", hide:true, min:0, sec:false};
+const RF = {kind:"", hide:true, min:0, sec:false, sort:"score", dir:-1};
 function radarState(it){ return (track["radar:"+it.id]||{}).state || ""; }
 function radarView(){
   const isJobs = view==="jobs";
@@ -260,7 +260,14 @@ function radarView(){
     <p>${isJobs?"Every morning, new jobs from LinkedIn, Drushim and company career pages land here, scored for Lydia.":"Israel news (funding rounds, FDA, partnerships) and LinkedIn hiring posts land here, scored for Lydia."}</p>
     <p class="note">${isJobs?"No jobs yet.":"Nothing yet. LinkedIn posts are paused to save Apify credit; news fills this tab each morning."}</p></div>`;
   const last = items.reduce((m,i)=>i.found>m?i.found:m,"");
+  const SK = {score:i=>i.score||0, added:i=>i.found||"", posted:i=>i.date||""};
+  const sk = SK[RF.sort] || SK.score;
+  const today = new Date().toISOString().slice(0,10);
+  const isNew = i => i.found && (Date.parse(today)-Date.parse(i.found)) <= 2*86400000;
+  const arrow = k => RF.sort===k ? (RF.dir<0?" ▼":" ▲") : "";
+  const th = (k,label) => `<th class="sortable" data-sort="${k}" style="cursor:pointer;user-select:none;white-space:nowrap" title="Click to sort">${label}${arrow(k)}</th>`;
   const rows = items.filter(i => (isJobs || !RF.kind || i.kind===RF.kind) && (!(isJobs&&RF.sec) || !/outside her sectors|sector unknown/.test(i.why||"")) && (!RF.hide || radarState(i)!=="dismissed") && (i.score||0)>=RF.min);
+  rows.sort((a,b)=>{ const x=sk(a), y=sk(b); if(x!==y) return (x<y?-1:1)*RF.dir; return (b.score||0)-(a.score||0); });
   return `<div class="filters">
       ${isJobs?"":`<select id="rk"><option value="">News + LinkedIn posts</option>${["news","post"].map(k=>`<option ${RF.kind===k?"selected":""} value="${k}">${k==="news"?"News only":"LinkedIn posts only"}</option>`).join("")}</select>`}
       <select id="rm">${[0,50,70].map(v=>`<option ${RF.min===v?"selected":""} value="${v}">${v?"Score ≥ "+v:"All scores"}</option>`).join("")}</select>
@@ -268,13 +275,14 @@ function radarView(){
       <label style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="rh" ${RF.hide?"checked":""}> Hide dismissed</label>
       <span class="note" style="margin-left:auto">Last update: ${esc(last)} · ${rows.length} items</span>
     </div>
-    ${rows.length ? `<table><thead><tr><th>Score</th><th>Item</th><th class="hide-sm">Why</th><th>Found</th><th></th></tr></thead><tbody>
+    ${rows.length ? `<table><thead><tr>${th("score","Score")}<th>Item</th><th class="hide-sm">Why</th>${th("posted","Posted")}${th("added","Added")}<th></th></tr></thead><tbody>
     ${rows.map(i=>{ const st=radarState(i); return `<tr class="rrow" data-id="${esc(i.id)}" style="cursor:pointer${st==="saved"?';background:#f3faf7':''}">
       <td>${pill(i.score, i.score>=70?"ok":(i.score>=50?"":"low"))}</td>
       <td><a class="name ri" data-id="${esc(i.id)}" style="color:inherit;cursor:pointer">${esc(i.title)}</a> <a href="${esc(i.url)}" target="_blank" rel="noopener" title="Open the posting" style="text-decoration:none">↗</a>
         <div class="sub">${pill(i.kind==="job"?"Job":i.kind==="news"?"News":"Post")} ${esc(i.company)} ${i.location?"· "+esc(i.location):""} · ${esc(i.source)}</div></td>
       <td class="why hide-sm">${esc(i.why)}</td>
-      <td class="sub">${esc(i.date||i.found)}</td>
+      <td class="sub">${esc(i.date||"")}</td>
+      <td class="sub" style="white-space:nowrap">${esc(i.found||"")}${isNew(i)?` ${pill("NEW","ok")}`:""}</td>
       <td style="white-space:nowrap"><button class="rb" data-id="${esc(i.id)}" data-s="saved">${st==="saved"?"★ Saved":"☆ Save"}</button>
         <button class="rb" data-id="${esc(i.id)}" data-s="dismissed">✕</button></td></tr>`;}).join("")}</tbody></table>`
     : `<div class="empty">Nothing matches these filters.</div>`}`;
@@ -285,6 +293,7 @@ function bindRadar(){
   if(rm) rm.onchange=()=>{RF.min=+rm.value;render();};
   const rs=document.getElementById("rs"); if(rs) rs.onchange=()=>{RF.sec=rs.checked;render();};
   if(rh) rh.onchange=()=>{RF.hide=rh.checked;render();};
+  document.querySelectorAll("th.sortable").forEach(h=>h.onclick=()=>{ const k=h.dataset.sort; if(RF.sort===k) RF.dir=-RF.dir; else {RF.sort=k; RF.dir=-1;} render(); });
   document.querySelectorAll(".rrow").forEach(tr=>tr.onclick=e=>{ if(e.target.closest("button")||e.target.closest("a[href]")) return; openRadarItem(tr.dataset.id); });
   document.querySelectorAll(".ri").forEach(a=>a.onclick=e=>{ e.stopPropagation(); openRadarItem(a.dataset.id); });
   document.querySelectorAll(".rb").forEach(b=>b.onclick=()=>{
