@@ -1,12 +1,16 @@
 sta_home.html: 200 485961 bytes, job-links=208
-sta_search.html: 200 91083 bytes, job-links=21
+sta_search.html: 200 91068 bytes, job-links=21
 sta_page2.html: 200 483018 bytes, job-links=208
-sta_rss.xml: 200 40184 bytes, job-links=100
-sta_job.html: 200 122123 bytes, job-links=11
+sta_rss.xml: 200 40125 bytes, job-links=100
+sta_job.html: 200 85876 bytes, job-links=4
 techaviv_jobs.html: 200 21816 bytes, job-links=0
 techaviv_q.html: 200 21816 bytes, job-links=0
-janglo_jobs.html: 200 271460 bytes, job-links=0
-janglo_mgmt.html: 200 271450 bytes, job-links=0
+janglo_jobs.html: 200 273824 bytes, job-links=0
+janglo_mgmt.html: 200 273777 bytes, job-links=0
 shushu.html: 200 26334 bytes, job-links=0
 consider api tech-aviv: 412 24 bytes '{"error":"INVALID_CSRF"}'
 consider api techaviv: 412 24 bytes '{"error":"INVALID_CSRF"}'
+variant A: 200 23971 bytes '{"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"}},"jobs":[{"applicationWindow":{"status":"accepting"},"applyUrl":"https://www.comeet.com/jobs/earnix/93.00B/insurance-data-science-consultant/F9.470","companyDomain":"earnix.com","companyLogos":{"manua'
+variant B: 200 23971 bytes '{"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"}},"jobs":[{"applicationWindow":{"status":"accepting"},"applyUrl":"https://www.comeet.com/jobs/earnix/93.00B/insurance-data-science-consultant/F9.470","companyDomain":"earnix.com","companyLogos":{"manua'
+variant C: 200 23971 bytes '{"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"}},"jobs":[{"applicationWindow":{"status":"accepting"},"applyUrl":"https://www.comeet.com/jobs/earnix/93.00B/insurance-data-science-consultant/F9.470","companyDomain":"earnix.com","companyLogos":{"manua'
+variant D: 500 101717 bytes '{"version":{"client":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"},"server":{"git":"3ecdc3c3f8834dd8efcd6c84b47ef14b967e2729","date":"2026-10-31T01:39:46.678Z"}},"jobs":[],"errors":[{"status":500,"code":"BOARDS_JOBS_ERROR","message":"422 - {\\"detail\\":[{\\"type\\":\\"missing\\",\\"loc\\":[\\"body\\",\\"board\\",\\"isParent\\"],\\"msg\\":\\"Field required\\",\\"input\\":{\\"id\\"'
