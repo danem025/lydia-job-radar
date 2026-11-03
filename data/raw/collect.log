@@ -1,12 +1,11 @@
-linkedin VP Business Development insurtech 0 429
-linkedin_jobs: 808 items
-drushim_jobs: 2040 items
+linkedin_jobs: 903 items
+drushim_jobs: 2063 items
 secret_tlv_jobs: 50 items
-techaviv: read 5717 jobs, kept 1298 in Israel
-techaviv_jobs: 1298 items
-google_news: 84 items
+techaviv: read 5708 jobs, kept 1307 in Israel
+techaviv_jobs: 1307 items
+google_news: 86 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 2, 'detail_status': {200: 2}, 'kept_candidates': 0}
-radar published: 84 items (cache holds 3928)
+details: {'detail_ok': 3, 'detail_status': {200: 3, 404: 1}, 'kept_candidates': 0}
+radar published: 91 items (cache holds 4245)
