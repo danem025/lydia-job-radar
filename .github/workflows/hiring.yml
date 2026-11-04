@@ -2,7 +2,7 @@ name: Open roles at mapped companies and VCs
 
 on:
   schedule:
-    - cron: "47 4 * * *"   # about 6:47am Israel (winter), before the work day
+    - cron: "47 5 * * *"   # about 7:47am Israel (winter), right after the morning radar
   workflow_dispatch:
     inputs:
       probe:

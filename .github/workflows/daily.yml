@@ -2,6 +2,7 @@ name: Daily radar
 
 on:
   schedule:
+    - cron: "13 4 * * *"    # starts ~6:15 Israel (winter time), results ready around 7:00
     - cron: "13 10 * * *"   # starts ~12:15 Israel (winter time), results ready around 13:00
     - cron: "13 16 * * *"   # starts ~18:15 Israel (winter time), results ready around 19:00
   workflow_dispatch:
