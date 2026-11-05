@@ -29645,6 +29645,19 @@ window.RADAR_DATA = {
  ],
  "radar": [
   {
+   "id": "723ac1ef09b42304",
+   "kind": "news",
+   "source": "citybiz",
+   "title": "Navina Appoints Former Salesforce Chief Medical Officer Dr. Joshua Newman as CMO - citybiz",
+   "date": "2026-11-05",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWlMY0dpazdvN3RSSUZqSnJoV3NNTjRVUExSdnNZQkhMRnlhWDlRbmU5NllpTmpKRmkza0FZc29kd1J2RTA5YVRlM1dtU01uV0NxS0ZFOC1KS0RXdUJ0bE9ta01YYUs2NDQtTmFKbHBYTGNtaF9RRFpCTzBucllMS3EtSWtOX19uQkNPTnJaWFZ3Q0lYdUxLV0RWU0Q0WWYzazhQUUNxM2tNZnhtbFhvX2tsbEhGVkdVbVE?oc=5",
+   "summary": "Navina Appoints Former Salesforce Chief Medical Officer Dr. Joshua Newman as CMO citybiz",
+   "found": "2026-11-05",
+   "query": "\"Navina\" OR \"Diagnostic Robotics\" OR \"Healthy.io\" OR \"TytoCare\" OR \"Biobeat\" OR \"Theranica\"",
+   "score": 60,
+   "why": "health: medical; on her map: Navina; signal: appoints"
+  },
+  {
    "id": "edc263ccb5eb1fb8",
    "kind": "job",
    "source": "LinkedIn",
@@ -29677,6 +29690,32 @@ window.RADAR_DATA = {
    "query": "VP Business Development medical device",
    "score": 45,
    "why": "target role: director of business development; near home: Tel Aviv; outside her sectors"
+  },
+  {
+   "id": "9ae8b722172b6d79",
+   "kind": "news",
+   "source": "HIT Consultant",
+   "title": "Former Salesforce CMO Dr. Joshua Newman Appointed Chief Medical Officer at Navina - HIT Consultant",
+   "date": "2026-11-05",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWngyRjcyem9lRkNDbGxVVW5ITVZhQzhUdm9fak0zQmhsbnlRcGlUTFRuMHJUOWV3Yk92S0hXb05UNmxUeUgwTjFxVHFnLXVmcmJNeWlNNGd1QnFCQVhUNC1NSVZQcWY5T1dzdGVxRG9ZSFdleVFrNlFlbXdueTFOVFh3UENvZDk2MmZlVklKeGNaM0MySEdacFpyRmIyMkRPcTdNdGI0dk9adlFfeUVzVg?oc=5",
+   "summary": "Former Salesforce CMO Dr. Joshua Newman Appointed Chief Medical Officer at Navina HIT Consultant",
+   "found": "2026-11-05",
+   "query": "\"Navina\" OR \"Diagnostic Robotics\" OR \"Healthy.io\" OR \"TytoCare\" OR \"Biobeat\" OR \"Theranica\"",
+   "score": 45,
+   "why": "health: medical; on her map: Navina"
+  },
+  {
+   "id": "53c59b7351bb010d",
+   "kind": "news",
+   "source": "PR Newswire",
+   "title": "Former Salesforce Chief Medical Officer Dr. Joshua Newman Joins Navina as CMO - PR Newswire",
+   "date": "2026-11-05",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZy1mTUNLTFVwY21QWnR2QjVGcW5ZZ0JWZDZxU1BqWENzU21INXZlMi1RVVVSdUdPNXhMNDhfRUJfWEttcVh0MTJvczNMdnRLeHY4RnFZanIzemkyc1QyUEJzQzRBUHQ1VDBlX0NXZnU5b0t3aVZDZkVDakZsSWZBVFdyOTBsYjBiY0RHcGhfMnJhQU0xN2diTlVPMjlQTms2WTRpanZ3Snl5Q0R6VlFqM09nT2N1ZEtZZHZ2Ri1aQmtEVUpCb3NnMXFKcHc?oc=5",
+   "summary": "Former Salesforce Chief Medical Officer Dr. Joshua Newman Joins Navina as CMO PR Newswire",
+   "found": "2026-11-05",
+   "query": "\"Navina\" OR \"Diagnostic Robotics\" OR \"Healthy.io\" OR \"TytoCare\" OR \"Biobeat\" OR \"Theranica\"",
+   "score": 45,
+   "why": "health: medical; on her map: Navina"
   },
   {
    "id": "c19621a348e7d996",
@@ -29727,6 +29766,39 @@ window.RADAR_DATA = {
    "query": "סמנכ\"ל מכשור רפואי",
    "score": 35,
    "why": "target role: מנכ\"ל; outside her sectors"
+  },
+  {
+   "id": "ccaf7e119c8b3b8a",
+   "kind": "job",
+   "source": "LinkedIn",
+   "title": "מנהל/ת ללשכת ססמנכ״לית התקשורת ודוברת החברה",
+   "company": "IAI - Israel Aerospace Industries",
+   "location": "Lod, Center District, Israel",
+   "date": "2026-11-05",
+   "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%9C%D7%9C%D7%A9%D7%9B%D7%AA-%D7%A1%D7%A1%D7%9E%D7%A0%D7%9B%D7%B4%D7%9C%D7%99%D7%AA-%D7%94%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA-%D7%95%D7%93%D7%95%D7%91%D7%A8%D7%AA-%D7%94%D7%97%D7%91%D7%A8%D7%94-at-iai-israel-aerospace-industries-4471911884",
+   "industry": "Defense and Space Manufacturing",
+   "summary": "קצת על התפקיד למחלקת התקשורת והאחריות החברתית של החברה דרוש/ה מנהל/ת ללשכת ססמנכ״לית התקשורת ודוברת החברה התפקיד כולל: תיאום וניהול כלל הפעילות השוטפת של הססמנכ״לית ריכוז וסיוע בהכנת חומרים לפגישות, ישיבות הנהלה ודיונים מקצועיים מעקב אחר משימות, החלטות ולוחות זמנים של מחלקת התקשורת עבודה שוטפת מול לשכת מנכ״ל החברה והנהלת החברה תיאום פעילות המחלקה מול גורמי חוץ, לרבות גורמי תקשורת, יועצים ושותפים מקצועיים תיאום ביקורים, אירוח משלחות ומפגשים עם גורמי תקשורת וגופי חוץ אחריות על התפעול האדמיניסטרטיב",
+   "detail": true,
+   "found": "2026-11-05",
+   "query": "Chief of Staff insurtech",
+   "score": 35,
+   "why": "target role: מנכ״ל; outside her sectors"
+  },
+  {
+   "id": "216d229cf971ef5b",
+   "kind": "job",
+   "source": "Drushim",
+   "title": "מנכ״ל/ית חברה כלכלית עירונית",
+   "company": "קפסולה פתרונות",
+   "location": "רחובות",
+   "date": "2026-11-05",
+   "url": "https://www.drushim.co.il/job/39002386/",
+   "summary": "ניהול אסטרטגי ועסקי: גיבוש אסטרטגיה עסקית ותוכניות פיתוח, איתור מנועי צמיחה והזדמנויות כלכליות, פיתוח מקורות הכנסה והבטחת איתנותה הפיננסית של החברה. ייזום וניהול פרויקטים: הובלת פרויקטים עירוניים רחבי היקף בתחומי תשתיות, נדל״ן, מבני ציבור, אזורי תעסוקה ומסחר, פיתוח עירוני והתחדשות עירונית, בהתאם לתחומי פעילות החברה. ניהול פיננסי ותקציבי: אחריות לתקציב החברה, תזרים המזומנים, תוכניות השקעה, בקרה תקציבית, ניהול סיכונים ועמידה ביעדים כלכליים ותפעוליים. פיתוח עסקי והשבחת נכסים: ייזום שיתופי פעולה עסק",
+   "detail": true,
+   "found": "2026-11-05",
+   "query": "שותפויות אסטרטגיות",
+   "score": 35,
+   "why": "target role: מנכ״ל; outside her sectors"
   },
   {
    "id": "f3ee2099754cda5d",
