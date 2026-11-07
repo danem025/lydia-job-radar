@@ -29662,6 +29662,22 @@ window.RADAR_DATA = {
    "why": "target role: strategy manager; outside her sectors"
   },
   {
+   "id": "45dd2d35fd59ccde",
+   "kind": "job",
+   "source": "Drushim",
+   "title": "General Manager- Business Unit",
+   "company": "RYB Technologies",
+   "location": "חיפה",
+   "date": "2026-11-07",
+   "url": "https://www.drushim.co.il/job/39008884/",
+   "summary": "Role Overview We are seeking a business-oriented, execution-driven General Manager to lead a Business Unit, with full accountability for its financial performance, commercial growth, customer satisfaction, operational delivery, and organizational effectiveness. The ideal candidate combines strong business acumen, operational excellence, and people leadership, with the ability to translate strategy into results, build high-performing teams, and drive sustainable growth. Key Responsibilities 1. Bu",
+   "detail": true,
+   "found": "2026-11-07",
+   "query": "סמנכ\"ל תפעול",
+   "score": 35,
+   "why": "target role: general manager; outside her sectors"
+  },
+  {
    "id": "05df0f99284d21b5",
    "kind": "job",
    "source": "Drushim",
