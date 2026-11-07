@@ -29645,6 +29645,23 @@ window.RADAR_DATA = {
  ],
  "radar": [
   {
+   "id": "9ea35ae8d031b025",
+   "kind": "job",
+   "source": "LinkedIn",
+   "title": "Senior Strategy Manager",
+   "company": "HP",
+   "location": "Ness Ziona, Center District, Israel",
+   "date": "2026-11-07",
+   "url": "https://il.linkedin.com/jobs/view/senior-strategy-manager-at-hp-4488484853",
+   "industry": "IT Services and IT Consulting",
+   "summary": "Description - About GSB HP Inc’s Graphics Solutions Business (GSB) is a global multi-billion-dollar business transforming one of the largest industrial markets in the world - print - by digitizing it. GSB combines industry-leading hardware, supplies annuities, SW & services, integrated partners and business solutions across commercial print, packaging, signage & decor, construction documents and emerging growth segments. The business is global, with business units based out of Israel, Spain and ",
+   "detail": true,
+   "found": "2026-11-07",
+   "query": "Chief of Staff biotech",
+   "score": 35,
+   "why": "target role: strategy manager; outside her sectors"
+  },
+  {
    "id": "05df0f99284d21b5",
    "kind": "job",
    "source": "Drushim",
