@@ -1,38 +1,11 @@
-linkedin Chief of Staff pharma 0 429
-linkedin COO health 0 429
-linkedin COO digital health 0 429
-linkedin Chief Operating Officer medical device 0 429
-linkedin Chief Operating Officer pharma 0 429
-linkedin Chief Operating Officer digital health 0 429
-linkedin VP Operations medical device 0 429
-linkedin Head of Operations medical device 0 429
-linkedin Head of Operations pharma 0 429
-linkedin VP Strategy health 0 429
-linkedin VP Strategy insurtech 1 429
-linkedin VP Strategy digital health 0 429
-linkedin Strategy Director pharma 0 429
-linkedin Business Operations medical device 0 429
-linkedin Business Operations insurtech 0 429
-linkedin Business Operations life sciences 0 429
-linkedin VP Business Development health 0 429
-linkedin VP Business Development biotech 0 429
-linkedin VP Business Development insurtech 1 429
-linkedin VP Business Development digital health 0 429
-linkedin Director Business Development medical device 0 429
-linkedin Director Business Development insurtech 0 429
-linkedin Director Business Development digital health 0 429
-linkedin Head of Operations 0 429
-linkedin Strategy Director 0 429
-linkedin VP Business Development 1 429
-linkedin Chief Business Officer 0 429
-linkedin_jobs: 751 items
-drushim_jobs: 1955 items
+linkedin_jobs: 889 items
+drushim_jobs: 2026 items
 secret_tlv_jobs: 50 items
-techaviv: read 6074 jobs, kept 1372 in Israel
-techaviv_jobs: 1372 items
+techaviv: read 6072 jobs, kept 1369 in Israel
+techaviv_jobs: 1369 items
 google_news: 110 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 3, 'detail_status': {200: 3, 429: 2, 404: 2}, 'kept_candidates': 0}
-radar published: 125 items (cache holds 5886)
+details: {'detail_ok': 3, 'detail_status': {200: 3, 404: 2}, 'kept_candidates': 0}
+radar published: 130 items (cache holds 6039)
