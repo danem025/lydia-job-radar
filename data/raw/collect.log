@@ -1,15 +1,13 @@
-linkedin Chief Operating Officer health 1 429
-linkedin Chief Business Officer health 1 429
-linkedin_jobs: 789 items
-drushim חברת תרופות 504
-drushim_jobs: 2043 items
+linkedin VP Operations medical device 0 429
+linkedin VP Operations pharma 0 429
+linkedin_jobs: 864 items
+drushim_jobs: 1982 items
 secret_tlv_jobs: 50 items
-techaviv 2 500 {"version":{"client":{"git":"842e2e8a29e5ebf1484e66d21d56e07e104b2103","date":"2026-11-06T22:39:31.679Z"},"server":{"git":"842e2e8a29e5ebf1484e66d21d56e07e104b2103","date":"2026-11-06T22:39:31.679Z"}},"jobs":[],"errors":[{"status":500,"code":"BOARDS_JOBS_ERROR","message":"POST https://be.api.prod.co
-techaviv: read 200 jobs, kept 33 in Israel
-techaviv_jobs: 33 items
-google_news: 96 items
+techaviv: read 6054 jobs, kept 1354 in Israel
+techaviv_jobs: 1354 items
+google_news: 98 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 0, 'detail_status': {}, 'kept_candidates': 0}
-radar published: 139 items (cache holds 6491)
+details: {'detail_ok': 6, 'detail_status': {200: 6}, 'kept_candidates': 0}
+radar published: 146 items (cache holds 6668)
