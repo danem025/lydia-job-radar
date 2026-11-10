@@ -17,6 +17,23 @@
   "why": "target role: operations manager; health: health; on her map: QuantHealth; sector ok"
  },
  {
+  "id": "d817a5f3d654ad58",
+  "kind": "job",
+  "source": "Greenhouse",
+  "title": "Operations Manager ",
+  "company": "QuantHealth",
+  "location": "Israel",
+  "date": "2026-11-10",
+  "url": "https://job-boards.eu.greenhouse.io/quanthealth/jobs/4941510101",
+  "industry": "Health / medtech (company on her map)",
+  "detail": true,
+  "found": "2026-11-10",
+  "map_boost": true,
+  "summary": "",
+  "score": 80,
+  "why": "target role: operations manager; health: health, medtech; on her map: QuantHealth; sector ok"
+ },
+ {
   "id": "f4ea85dfd73ad42e",
   "kind": "news",
   "source": "CASRAI",
