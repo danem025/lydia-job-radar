@@ -98,6 +98,21 @@
   "why": "health: medical; on her map: Alpha Tau Medical"
  },
  {
+  "id": "baf456d5a6318ea2",
+  "kind": "job",
+  "source": "LinkedIn",
+  "title": "עוזר/ת אישי/ת למנכ\"ל",
+  "company": "Elinnovation",
+  "location": "Tel Aviv District, Israel",
+  "date": "2026-11-11",
+  "url": "https://il.linkedin.com/jobs/view/%D7%A2%D7%95%D7%96%D7%A8-%D7%AA-%D7%90%D7%99%D7%A9%D7%99-%D7%AA-%D7%9C%D7%9E%D7%A0%D7%9B-%D7%9C-at-elinnovation-4488225406",
+  "found": "2026-11-11",
+  "query": "Chief of Staff health",
+  "summary": "",
+  "score": 45,
+  "why": "target role: מנכ\"ל; near home: Tel Aviv; sector unknown"
+ },
+ {
   "id": "f9a0bd7142a36afc",
   "kind": "job",
   "source": "Drushim",
@@ -128,6 +143,23 @@
   "query": "סמנכ\"ל בית חולים",
   "score": 35,
   "why": "target role: מנכל; outside her sectors"
+ },
+ {
+  "id": "2c8a31e056c87add",
+  "kind": "job",
+  "source": "LinkedIn",
+  "title": "Flight Operations Manager",
+  "company": "JobsSeek",
+  "location": "Lod, Center District, Israel",
+  "date": "2026-11-07",
+  "url": "https://il.linkedin.com/jobs/view/flight-operations-manager-at-jobsseek-4488702115",
+  "industry": "Aviation and Aerospace Component Manufacturing, Defense and Space Manufacturing, and Airlines and Aviation",
+  "summary": "אנו מחפשים סגן/ית מנהל/ת תפעול מטוסים מוכשר/ת להצטרף למפעל הסבות והשבחות בחטיבת תעופה. חטיבתנו מעניקה שירותי תחזוקה מקיפים ואיכותיים לכלי טיס, מנועים ורכיבים, תחת קורת גג אחת, ומהווה עמוד תווך בתעשייה הביטחונית והאזרחית. בתפקיד זה, תיקח/י חלק משמעותי בהכשרת מטוסים מחדש והחזרתם לקו הפעיל, תוך ניהול תפעולי מקצועי של תחזוקת מטוסי תובלה בבסיס חיל האוויר בנבטים. התפקיד כולל אחריות מלאה וישירה לביצוע עבודות תחזוקה באיכות ללא פשרות, תוך עמידה בסטנדרטים מחמירים ומתן מענה 24/7 לדרישות הלקוח. תחומי האחריו",
+  "detail": true,
+  "found": "2026-11-11",
+  "query": "VP Operations health",
+  "score": 35,
+  "why": "target role: operations manager; outside her sectors"
  },
  {
   "id": "4c4a471262d44fb2",
