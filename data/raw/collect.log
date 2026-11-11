@@ -1,14 +1,11 @@
-linkedin Head of Operations health 0 429
-linkedin Head of Strategy health 0 429
-linkedin Director Business Development digital health 0 429
-linkedin_jobs: 857 items
-drushim_jobs: 2032 items
+linkedin_jobs: 891 items
+drushim_jobs: 2082 items
 secret_tlv_jobs: 50 items
-techaviv: read 6057 jobs, kept 1356 in Israel
-techaviv_jobs: 1356 items
-google_news: 97 items
+techaviv: read 6069 jobs, kept 1366 in Israel
+techaviv_jobs: 1366 items
+google_news: 87 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 3, 'detail_status': {200: 3}, 'kept_candidates': 0}
-radar published: 151 items (cache holds 6800)
+details: {'detail_ok': 4, 'detail_status': {200: 4, 404: 2}, 'kept_candidates': 0}
+radar published: 159 items (cache holds 7056)
