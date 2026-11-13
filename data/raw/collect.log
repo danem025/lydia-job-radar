@@ -1,11 +1,12 @@
-linkedin_jobs: 890 items
-drushim_jobs: 2034 items
+linkedin_jobs: 902 items
+drushim_jobs: 2062 items
 secret_tlv_jobs: 50 items
-techaviv: read 6083 jobs, kept 1372 in Israel
-techaviv_jobs: 1372 items
-google_news: 97 items
+techaviv 22 500 {"version":{"client":{"git":"09ea3402ab2061f45f225d0a4cc69115520bf4bd","date":"2026-11-12T00:52:42.911Z"},"server":{"git":"09ea3402ab2061f45f225d0a4cc69115520bf4bd","date":"2026-11-12T00:52:42.911Z"}},"jobs":[],"errors":[{"status":500,"code":"BOARDS_JOBS_ERROR","message":"POST https://be.api.prod.co
+techaviv: read 2200 jobs, kept 392 in Israel
+techaviv_jobs: 392 items
+google_news: 94 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 0, 'detail_status': {}, 'kept_candidates': 0}
-radar published: 168 items (cache holds 7752)
+details: {'detail_ok': 6, 'detail_status': {200: 6}, 'kept_candidates': 0}
+radar published: 174 items (cache holds 7810)
