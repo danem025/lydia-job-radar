@@ -29645,6 +29645,23 @@ window.RADAR_DATA = {
  ],
  "radar": [
   {
+   "id": "51dd8f9dd352a270",
+   "kind": "job",
+   "source": "LinkedIn",
+   "title": "Databricks & AI Platform Lead",
+   "company": "EY",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "date": "2026-11-14",
+   "url": "https://il.linkedin.com/jobs/view/databricks-ai-platform-lead-at-ey-4444182136",
+   "industry": "Professional Services",
+   "summary": "EY is seeking a senior leader to establish and grow its Databricks practice . This is a unique opportunity to build and lead a strategic Data & AI capability within a leading consulting firm, shaping its vision, offerings, team, and market presence. The role combines business leadership, solution architecture, and client engagement, helping organizations leverage modern Data & AI platforms to drive transformation and innovation. Responsibilities Lead and expand EY's Databricks practice, includin",
+   "detail": true,
+   "found": "2026-11-14",
+   "query": "VP Strategy pharma",
+   "score": 45,
+   "why": "target role: platform lead; near home: Tel Aviv; outside her sectors"
+  },
+  {
    "id": "1057565097e68a3c",
    "kind": "job",
    "source": "LinkedIn",
