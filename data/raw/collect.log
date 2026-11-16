@@ -1,11 +1,35 @@
-linkedin_jobs: 888 items
-drushim_jobs: 1998 items
+linkedin Chief Operating Officer insurtech 0 429
+linkedin VP Operations health 0 429
+linkedin Head of Operations biotech 0 429
+linkedin Head of Operations pharma 0 429
+linkedin Head of Operations digital health 0 429
+linkedin Head of Strategy medical device 0 429
+linkedin Head of Strategy insurtech 0 429
+linkedin VP Strategy health 0 429
+linkedin Strategy Director insurtech 0 429
+linkedin Business Operations health 0 429
+linkedin Business Operations biotech 0 429
+linkedin Business Operations pharma 0 429
+linkedin Business Operations digital health 0 429
+linkedin Chief Business Officer digital health 0 429
+linkedin Venture Partner 0 429
+linkedin_jobs: 755 items
+drushim_jobs: 1984 items
 secret_tlv_jobs: 50 items
-techaviv: read 6088 jobs, kept 1367 in Israel
-techaviv_jobs: 1367 items
-google_news: 90 items
+techaviv 49 502 <html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome fr
+techaviv: read 4900 jobs, kept 967 in Israel
+techaviv_jobs: 967 items
+google_news: 94 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 0, 'detail_status': {}, 'kept_candidates': 0}
-radar published: 178 items (cache holds 8168)
+details: {'detail_ok': 2, 'detail_status': {200: 2, 429: 1, 404: 1}, 'kept_candidates': 0}
+radar published: 183 items (cache holds 8365)
