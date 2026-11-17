@@ -29692,6 +29692,23 @@ window.RADAR_DATA = {
    "why": "health: medical, patient; on her map: Alpha Tau Medical"
   },
   {
+   "id": "18f3e541abfa93ee",
+   "kind": "job",
+   "source": "LinkedIn",
+   "title": "מנכ״ל/ית סוכנות פרפורמנס גלובלית בוטיקית",
+   "company": "Companytech",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "date": "2026-11-17",
+   "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%9B%D7%B4%D7%9C-%D7%99%D7%AA-%D7%A1%D7%95%D7%9B%D7%A0%D7%95%D7%AA-%D7%A4%D7%A8%D7%A4%D7%95%D7%A8%D7%9E%D7%A0%D7%A1-%D7%92%D7%9C%D7%95%D7%91%D7%9C%D7%99%D7%AA-%D7%91%D7%95%D7%98%D7%99%D7%A7%D7%99%D7%AA-at-companytech-4488220170",
+   "industry": "Information Technology & Services",
+   "summary": "מנכ״ל/ית סוכנות פרפורמנס גלובלית בוטיקית – פוטנציאל שכר 35K+ (994429) תיאור המשרה 📍 מגדלי בסר, רמת גן | קו רכבת קלה משרד פרפורמנס בוטיקי עם פעילות בינלאומית ולקוחות מישראל, אירופה וארה״ב מחפש דמות ניהולית חזקה להובלת הפעילות העסקית, הצמיחה והניהול השוטף של החברה. סביבת עבודה איכותית עם השפעה אמיתית על כיוון החברה, התרבות הארגונית והאסטרטגיה העסקית, לצד עבודה עם מותגים ולקוחות גלובליים מגוונים. על התפקיד: 🚀 הובלת הפעילות העסקית והתפעולית של החברה מקצה לקצה 📈 אחריות על צמיחה, רווחיות, תהליכי עבודה",
+   "detail": true,
+   "found": "2026-11-17",
+   "query": "COO biotech",
+   "score": 45,
+   "why": "target role: מנכ״ל; near home: Tel Aviv; outside her sectors"
+  },
+  {
    "id": "3d90a6ff96493620",
    "kind": "job",
    "source": "LinkedIn",
@@ -29723,6 +29740,23 @@ window.RADAR_DATA = {
    "query": "סמנכ\"ל תפעול",
    "score": 35,
    "why": "target role: מנכ\"ל; outside her sectors"
+  },
+  {
+   "id": "eeb60fee917c61f7",
+   "kind": "job",
+   "source": "LinkedIn",
+   "title": "Business Development Manager",
+   "company": "ManpowerGroup",
+   "location": "Lod, Center District, Israel",
+   "date": "2026-11-17",
+   "url": "https://il.linkedin.com/jobs/view/business-development-manager-at-manpowergroup-4491566578",
+   "industry": "Staffing and Recruiting",
+   "summary": "Looking for your next challenge in technical sales and business development? We are seeking a Business Development & Sales Manager to lead growth initiatives, identify new business opportunities, and drive the acquisition of new clients and projects in the fields of facilities management, maintenance, infrastructure, and technical systems. Key Responsibilities: • Identify and secure new clients and projects in maintenance, infrastructure, and technical systems environments. • Develop business op",
+   "detail": true,
+   "found": "2026-11-17",
+   "query": "Director Business Development medical device",
+   "score": 35,
+   "why": "target role: business development manager; outside her sectors"
   },
   {
    "id": "181df8aae2d7a406",
