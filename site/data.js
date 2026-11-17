@@ -29645,6 +29645,23 @@ window.RADAR_DATA = {
  ],
  "radar": [
   {
+   "id": "e2a351add4ee0396",
+   "kind": "job",
+   "source": "LinkedIn",
+   "title": "Business Development Manager",
+   "company": "Huntrim",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "date": "2026-11-16",
+   "url": "https://il.linkedin.com/jobs/view/business-development-manager-at-huntrim-4489740912",
+   "industry": "Software Development",
+   "summary": "About Huntrim We’re building an AI powered recruiting platform that helps companies find, evaluate, and hire the right people faster, smarter, and with less friction. Huntrim brings the entire hiring journey into one intelligent platform, from sourcing and screening to interviews and hiring decisions. We’re turning what has traditionally been a fragmented, manual process into a modern, AI driven experience. About the Role This is not a role where you'll simply manage a list of leads or send out ",
+   "detail": true,
+   "found": "2026-11-17",
+   "query": "VP Business Development insurtech",
+   "score": 45,
+   "why": "target role: business development manager; near home: Tel Aviv; outside her sectors"
+  },
+  {
    "id": "181df8aae2d7a406",
    "kind": "job",
    "source": "LinkedIn",
