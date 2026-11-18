@@ -1,20 +1,14 @@
-linkedin Chief of Staff medical device 0 429
-linkedin Chief of Staff digital health 0 429
-linkedin COO pharma 0 429
 linkedin COO digital health 0 429
-linkedin Chief Operating Officer medical device 0 429
-linkedin Head of Strategy health 0 429
-linkedin Strategy Director medical device 0 429
 linkedin Strategy Director life sciences 0 429
-linkedin Director Business Development pharma 0 429
-linkedin_jobs: 861 items
-drushim_jobs: 2045 items
+linkedin VP Business Development biotech 0 429
+linkedin_jobs: 787 items
+drushim_jobs: 2094 items
 secret_tlv_jobs: 50 items
-techaviv: read 5871 jobs, kept 1270 in Israel
-techaviv_jobs: 1270 items
-google_news: 94 items
+techaviv: read 5859 jobs, kept 1267 in Israel
+techaviv_jobs: 1267 items
+google_news: 103 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 6, 'detail_status': {200: 6, 404: 1}, 'kept_candidates': 0}
-radar published: 197 items (cache holds 9000)
+details: {'detail_ok': 6, 'detail_status': {200: 6, 429: 1}, 'kept_candidates': 0}
+radar published: 203 items (cache holds 9000)
