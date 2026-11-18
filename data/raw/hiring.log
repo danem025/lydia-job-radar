@@ -1,12 +1,12 @@
 1106 rows, 891 with a LinkedIn company id
   linkedin batches 1/90: {'li_requests': 2, 'li_fail': 0, 'li_jobs': 3, 'ats_found': 0}
-  linkedin batches 11/90: {'li_requests': 18, 'li_fail': 0, 'li_jobs': 24, 'ats_found': 0}
-  linkedin batches 21/90: {'li_requests': 28, 'li_fail': 0, 'li_jobs': 24, 'ats_found': 0}
-  linkedin batches 31/90: {'li_requests': 40, 'li_fail': 0, 'li_jobs': 30, 'ats_found': 0}
-  linkedin batches 41/90: {'li_requests': 50, 'li_fail': 0, 'li_jobs': 30, 'ats_found': 0}
-  linkedin batches 51/90: {'li_requests': 66, 'li_fail': 0, 'li_jobs': 66, 'ats_found': 0}
-  linkedin batches 61/90: {'li_requests': 79, 'li_fail': 0, 'li_jobs': 80, 'ats_found': 0}
-  linkedin batches 71/90: {'li_requests': 89, 'li_fail': 0, 'li_jobs': 80, 'ats_found': 0}
-  linkedin batches 81/90: {'li_requests': 101, 'li_fail': 0, 'li_jobs': 100, 'ats_found': 0}
-radar published: 193 items (cache holds 8802)
-DONE {'li_requests': 110, 'li_fail': 0, 'li_jobs': 100, 'ats_found': 7} | companies hiring for her: 1 | VCs hiring: 1 | checked rows: 894/1106 | radar +0
+  linkedin batches 11/90: {'li_requests': 18, 'li_fail': 1, 'li_jobs': 17, 'ats_found': 0}
+  linkedin batches 21/90: {'li_requests': 29, 'li_fail': 1, 'li_jobs': 17, 'ats_found': 0}
+  linkedin batches 31/90: {'li_requests': 44, 'li_fail': 1, 'li_jobs': 24, 'ats_found': 0}
+  linkedin batches 41/90: {'li_requests': 54, 'li_fail': 1, 'li_jobs': 24, 'ats_found': 0}
+  linkedin batches 51/90: {'li_requests': 72, 'li_fail': 2, 'li_jobs': 62, 'ats_found': 0}
+  linkedin batches 61/90: {'li_requests': 86, 'li_fail': 2, 'li_jobs': 75, 'ats_found': 0}
+  linkedin batches 71/90: {'li_requests': 98, 'li_fail': 2, 'li_jobs': 75, 'ats_found': 0}
+  linkedin batches 81/90: {'li_requests': 111, 'li_fail': 2, 'li_jobs': 94, 'ats_found': 0}
+radar published: 197 items (cache holds 9000)
+DONE {'li_requests': 120, 'li_fail': 2, 'li_jobs': 94, 'ats_found': 8} | companies hiring for her: 1 | VCs hiring: 1 | checked rows: 894/1106 | radar +1
