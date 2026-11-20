@@ -1,36 +1,35 @@
+linkedin Chief of Staff health 0 429
 linkedin Chief of Staff life sciences 0 429
-linkedin COO biotech 0 429
-linkedin COO pharma 0 429
-linkedin COO digital health 0 429
+linkedin COO medical device 0 429
+linkedin COO insurtech 0 429
+linkedin COO life sciences 0 429
 linkedin Chief Operating Officer medical device 0 429
-linkedin Chief Operating Officer biotech 1 429
-linkedin Chief Operating Officer life sciences 0 429
-linkedin VP Operations medical device 0 429
-linkedin VP Operations life sciences 0 429
-linkedin Head of Operations health 0 429
-linkedin Head of Operations pharma 0 429
-linkedin Head of Strategy medical device 0 429
-linkedin Head of Strategy pharma 0 429
-linkedin Strategy Director medical device 1 429
-linkedin Strategy Director digital health 0 429
-linkedin Business Operations medical device 0 429
-linkedin Business Operations insurtech 0 429
-linkedin VP Business Development digital health 0 429
-linkedin Director Business Development medical device 0 429
-linkedin Director Business Development digital health 0 429
-linkedin Chief Business Officer medical device 0 429
-linkedin Head of Operations 0 429
-linkedin VP Strategy 0 429
+linkedin Chief Operating Officer insurtech 1 429
+linkedin Chief Operating Officer pharma 1 429
+linkedin VP Strategy medical device 0 429
+linkedin VP Strategy insurtech 0 429
+linkedin VP Strategy digital health 0 429
+linkedin Strategy Director medical device 0 429
+linkedin Strategy Director pharma 0 429
+linkedin Business Operations insurtech 1 429
+linkedin Business Operations digital health 0 429
+linkedin VP Business Development insurtech 0 429
+linkedin VP Business Development life sciences 0 429
+linkedin COO 1 429
+linkedin Chief Operating Officer 1 429
+linkedin VP Operations 1 429
+linkedin Head of Operations 1 429
+linkedin Director Business Development 0 429
 linkedin General Manager 0 429
-linkedin Managing Director 0 429
-linkedin_jobs: 547 items
-drushim_jobs: 2094 items
+linkedin Head of Partnerships 0 429
+linkedin_jobs: 488 items
+drushim_jobs: 2023 items
 secret_tlv_jobs: 50 items
-techaviv: read 5827 jobs, kept 1225 in Israel
+techaviv: read 5822 jobs, kept 1225 in Israel
 techaviv_jobs: 1225 items
-google_news: 95 items
+google_news: 92 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 0, 'detail_status': {404: 1}, 'kept_candidates': 0}
+details: {'detail_ok': 0, 'detail_status': {}, 'kept_candidates': 0}
 radar published: 209 items (cache holds 9000)
