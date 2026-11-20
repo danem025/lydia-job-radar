@@ -1,5 +1,34 @@
 [
  {
+  "id": "ea77caf1bc6d416f",
+  "kind": "news",
+  "source": "scanx.trade",
+  "title": "Alpha Tau Medical Q3FY26 Results: Loss widens to $(0.33) per share - scanx.trade",
+  "date": "2026-11-19",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYWJia1REajFGck56cGswTWpxRTNMSXJhME5NcVc1S3pDcmNmazB3d0tkeXZJeHN3NWhMYks2TEtjZGpheWlGTjNjb19ZUi1naHNFZWhZOHFvV1ZVNzBGR05tUUxOSUxwX0E5YkhaVTVIbzRDeEVEc1JIV2lGanlYWWQ5RFRHbVRCNFhIMlExZDdfalU3V2ktd3ZMQmlNWTRURlFFeW5JQTdKaEpic1FZd09Md20tQjA?oc=5",
+  "summary": "Alpha Tau Medical Q3FY26 Results: Loss widens to $(0.33) per share scanx.trade",
+  "found": "2026-11-20",
+  "query": "\"TailorMed\" OR \"PulseNmore\" OR \"Alpha Tau Medical\" OR \"IMMA Health\" OR \"NYX Technologies\" OR \"Guardoc Health\"",
+  "score": 45,
+  "why": "health: medical; on her map: Alpha Tau Medical"
+ },
+ {
+  "id": "f6f2636f646191cf",
+  "kind": "job",
+  "source": "Drushim",
+  "title": "סמנכ\"ל/ית תפעול לרשת מלונות בירושלים",
+  "company": "שני טרן HR",
+  "location": "מודיעין-מכבים-רעות",
+  "date": "2026-11-20",
+  "url": "https://www.drushim.co.il/job/39152296/",
+  "summary": "לרשת מלונות בוטיק דרוש/ה סמנכ\"ל/ית תפעול מנוסה, בעל/ת אוריינטציה ביצועית חזקה, להובלת כלל הפעילות התפעולית של מלונות הרשת. התפקיד מיועד למנהל/ת תפעול בעל/ת יכולת מוכחת להוביל תהליכים, לייעל מערכות, לפתור בעיות בשטח ולהבטיח תפעול מקצועי, יעיל ואיכותי של בתי המלון. תחומי אחריות: - אחריות כוללת על התפעול השוטף של מלונות הרשת, תוך הבטחת רציפות תפעולית ורמת שירות גבוהה. - הובלת מנהלי המלונות והצוותים התפעוליים, פיקוח על ביצועים ועמידה ביעדים. - איתור בעיות תפעוליות ומתן פתרונות מעשיים ומהירים בשטח. -",
+  "detail": true,
+  "found": "2026-11-20",
+  "query": "סמנכ\"ל תפעול",
+  "score": 35,
+  "why": "target role: מנכ\"ל; outside her sectors"
+ },
+ {
   "id": "8305f5eed1030698",
   "kind": "job",
   "source": "LinkedIn",
@@ -3393,37 +3422,5 @@
   "query": "מנכ\"ל",
   "score": 35,
   "why": "target role: מנכל; outside her sectors"
- },
- {
-  "id": "a54f6d8296ef9aff",
-  "kind": "job",
-  "source": "Drushim",
-  "title": "סמנכ\"ל /ית ביצוע לחברת בנייה יזמית",
-  "company": "לירוז נמני - מדייקת אנשים לארגונים.",
-  "location": "תל אביב",
-  "date": "2026-10-31",
-  "url": "https://www.drushim.co.il/job/38819378/",
-  "summary": "לחברה יזמית בתחום הבנייה, הנמצאת בתהליך התרחבות והקמת מערך ביצוע עצמאי, דרוש/ה סמנכ\"ל/ית ביצוע מנוסה לתפקיד בכיר, משמעותי ובעל השפעה רחבה. התפקיד כולל: אחריות כוללת על הקמה, ניהול והובלת פעילות הביצוע של החברה, לצד בנייה והטמעה של תהליכי עבודה, נהלים וסטנדרטים מקצועיים. ניהול והובלת פרויקטים בתחום הבנייה, משלב התכנון, דרך הביצוע ועד למסירה ואכלוס. אחריות כוללת לעמידה ביעדי לו\"ז, תקציב ואיכות. ניהול, פיקוח ובקרה על קבלנים, קבלני משנה וספקים. ניהול והובלת צוותים מקצועיים ומנהלי פרויקטים. מתן מענה ",
-  "detail": true,
-  "found": "2026-10-31",
-  "query": "סמנכ\"ל מכשור רפואי",
-  "score": 35,
-  "why": "target role: מנכ\"ל; outside her sectors"
- },
- {
-  "id": "a4f99ca1d9f0e7f3",
-  "kind": "job",
-  "source": "Drushim",
-  "title": "סמנכ\"ל/ית ספים  לחברה יצרנית ציבורית בשוק ביטחוני",
-  "company": "עץ השדה השמה",
-  "location": "ראש העין",
-  "date": "2026-10-31",
-  "url": "https://www.drushim.co.il/job/38784171/",
-  "summary": "עץ השדה- השמה עם שורשים , מגייסת לחברה יצרנית , בתחום תעשיות ביטחוניות סמנכ\"ל/ית כספים בקרו אותנו באתר הבית!",
-  "detail": true,
-  "found": "2026-10-31",
-  "query": "סמנכ\"ל בית חולים",
-  "score": 35,
-  "why": "target role: מנכ\"ל; outside her sectors"
  }
 ]
