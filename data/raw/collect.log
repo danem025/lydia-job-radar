@@ -1,35 +1,44 @@
-linkedin Chief of Staff health 0 429
-linkedin Chief of Staff life sciences 0 429
+linkedin Chief of Staff pharma 0 429
+linkedin Chief of Staff digital health 0 429
 linkedin COO medical device 0 429
 linkedin COO insurtech 0 429
 linkedin COO life sciences 0 429
-linkedin Chief Operating Officer medical device 0 429
-linkedin Chief Operating Officer insurtech 1 429
-linkedin Chief Operating Officer pharma 1 429
+linkedin Chief Operating Officer health 0 429
+linkedin Chief Operating Officer insurtech 0 429
+linkedin Chief Operating Officer digital health 0 429
+linkedin VP Operations biotech 0 429
+linkedin VP Operations pharma 0 429
+linkedin Head of Operations biotech 0 429
+linkedin Head of Operations life sciences 0 429
+linkedin Head of Strategy health 0 429
+linkedin Head of Strategy biotech 1 429
+linkedin Head of Strategy pharma 0 429
 linkedin VP Strategy medical device 0 429
-linkedin VP Strategy insurtech 0 429
-linkedin VP Strategy digital health 0 429
-linkedin Strategy Director medical device 0 429
-linkedin Strategy Director pharma 0 429
-linkedin Business Operations insurtech 1 429
+linkedin Business Operations medical device 0 429
+linkedin Business Operations insurtech 0 429
 linkedin Business Operations digital health 0 429
+linkedin VP Business Development medical device 0 429
 linkedin VP Business Development insurtech 0 429
 linkedin VP Business Development life sciences 0 429
-linkedin COO 1 429
-linkedin Chief Operating Officer 1 429
-linkedin VP Operations 1 429
-linkedin Head of Operations 1 429
-linkedin Director Business Development 0 429
-linkedin General Manager 0 429
-linkedin Head of Partnerships 0 429
-linkedin_jobs: 488 items
-drushim_jobs: 2023 items
+linkedin Director Business Development health 1 429
+linkedin Director Business Development insurtech 0 429
+linkedin Director Business Development life sciences 0 429
+linkedin Chief Business Officer health 0 429
+linkedin Chief Business Officer pharma 1 429
+linkedin COO 0 429
+linkedin Strategy Director 0 429
+linkedin VP Business Development 0 429
+linkedin Program Director 0 429
+linkedin Managing Director 0 429
+linkedin_jobs: 689 items
+drushim_jobs: 1922 items
 secret_tlv_jobs: 50 items
-techaviv: read 5822 jobs, kept 1225 in Israel
-techaviv_jobs: 1225 items
-google_news: 92 items
+techaviv 54 500 {"version":{"client":{"git":"7ad5ba514e411f45ad4dc089e6e1d0d2021a1c91","date":"2026-11-21T00:35:00.219Z"},"server":{"git":"7ad5ba514e411f45ad4dc089e6e1d0d2021a1c91","date":"2026-11-21T00:35:00.219Z"}},"jobs":[],"errors":[{"status":500,"code":"BOARDS_JOBS_ERROR","message":"POST https://be.api.prod.co
+techaviv: read 5400 jobs, kept 1120 in Israel
+techaviv_jobs: 1120 items
+google_news: 93 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
 details: {'detail_ok': 0, 'detail_status': {}, 'kept_candidates': 0}
-radar published: 209 items (cache holds 9000)
+radar published: 204 items (cache holds 9000)
