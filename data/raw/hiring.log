@@ -1,12 +1,12 @@
 1106 rows, 891 with a LinkedIn company id
-  linkedin batches 1/90: {'li_requests': 3, 'li_fail': 0, 'li_jobs': 4, 'ats_found': 0}
-  linkedin batches 11/90: {'li_requests': 20, 'li_fail': 1, 'li_jobs': 21, 'ats_found': 0}
-  linkedin batches 21/90: {'li_requests': 32, 'li_fail': 2, 'li_jobs': 21, 'ats_found': 0}
-  linkedin batches 31/90: {'li_requests': 46, 'li_fail': 4, 'li_jobs': 28, 'ats_found': 0}
-  linkedin batches 41/90: {'li_requests': 59, 'li_fail': 4, 'li_jobs': 28, 'ats_found': 0}
-  linkedin batches 51/90: {'li_requests': 79, 'li_fail': 6, 'li_jobs': 65, 'ats_found': 0}
-  linkedin batches 61/90: {'li_requests': 94, 'li_fail': 7, 'li_jobs': 77, 'ats_found': 0}
-  linkedin batches 71/90: {'li_requests': 106, 'li_fail': 8, 'li_jobs': 77, 'ats_found': 0}
-  linkedin batches 81/90: {'li_requests': 122, 'li_fail': 10, 'li_jobs': 97, 'ats_found': 0}
-radar published: 209 items (cache holds 9000)
-DONE {'li_requests': 133, 'li_fail': 11, 'li_jobs': 97, 'ats_found': 8} | companies hiring for her: 1 | VCs hiring: 1 | checked rows: 894/1106 | radar +0
+  linkedin batches 1/90: {'li_requests': 3, 'li_fail': 1, 'li_jobs': 4, 'ats_found': 0}
+  linkedin batches 11/90: {'li_requests': 23, 'li_fail': 1, 'li_jobs': 21, 'ats_found': 0}
+  linkedin batches 21/90: {'li_requests': 34, 'li_fail': 1, 'li_jobs': 21, 'ats_found': 0}
+  linkedin batches 31/90: {'li_requests': 46, 'li_fail': 1, 'li_jobs': 28, 'ats_found': 0}
+  linkedin batches 41/90: {'li_requests': 58, 'li_fail': 2, 'li_jobs': 28, 'ats_found': 0}
+  linkedin batches 51/90: {'li_requests': 79, 'li_fail': 4, 'li_jobs': 63, 'ats_found': 0}
+  linkedin batches 61/90: {'li_requests': 94, 'li_fail': 4, 'li_jobs': 75, 'ats_found': 0}
+  linkedin batches 71/90: {'li_requests': 107, 'li_fail': 5, 'li_jobs': 75, 'ats_found': 0}
+  linkedin batches 81/90: {'li_requests': 122, 'li_fail': 5, 'li_jobs': 95, 'ats_found': 0}
+radar published: 204 items (cache holds 9000)
+DONE {'li_requests': 132, 'li_fail': 5, 'li_jobs': 95, 'ats_found': 8} | companies hiring for her: 1 | VCs hiring: 1 | checked rows: 894/1106 | radar +0
