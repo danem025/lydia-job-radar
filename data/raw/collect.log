@@ -1,40 +1,19 @@
-linkedin Chief Operating Officer medical device 0 429
-linkedin Chief Operating Officer insurtech 0 429
-linkedin VP Operations life sciences 0 429
-linkedin Head of Operations health 0 429
-linkedin Head of Operations medical device 1 429
 linkedin Head of Operations insurtech 0 429
-linkedin Head of Operations digital health 0 429
-linkedin Head of Strategy biotech 1 429
-linkedin Head of Strategy pharma 1 429
-linkedin VP Strategy biotech 1 429
-linkedin VP Strategy insurtech 1 429
-linkedin VP Strategy life sciences 0 429
-linkedin Strategy Director medical device 0 429
-linkedin Strategy Director pharma 0 429
-linkedin Strategy Director digital health 0 429
-linkedin Business Operations medical device 0 429
-linkedin VP Business Development medical device 0 429
-linkedin VP Business Development insurtech 0 429
-linkedin VP Business Development life sciences 1 429
-linkedin Director Business Development health 0 429
-linkedin Director Business Development biotech 0 429
+linkedin VP Business Development digital health 0 429
 linkedin Chief Business Officer biotech 0 429
-linkedin Chief Business Officer life sciences 0 429
-linkedin COO 0 429
-linkedin Head of Operations 0 429
-linkedin VP Business Development 0 429
-linkedin Chief Business Officer 1 429
-linkedin Managing Director 0 429
-linkedin Venture Partner 1 429
-linkedin_jobs: 628 items
-drushim_jobs: 2082 items
+linkedin VP Operations 0 429
+linkedin Head of Strategy 1 429
+linkedin Business Operations 0 429
+linkedin_jobs: 805 items
+drushim אסטרטגיה ביטוח 504
+drushim בריאות דיגיטלית 504
+drushim_jobs: 1975 items
 secret_tlv_jobs: 50 items
-techaviv: read 5817 jobs, kept 1225 in Israel
-techaviv_jobs: 1225 items
-google_news: 92 items
+techaviv: read 5822 jobs, kept 1223 in Israel
+techaviv_jobs: 1223 items
+google_news: 89 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 0, 'detail_status': {}, 'kept_candidates': 0}
-radar published: 201 items (cache holds 9000)
+details: {'detail_ok': 0, 'detail_status': {429: 2, 404: 2}, 'kept_candidates': 0}
+radar published: 202 items (cache holds 9000)
