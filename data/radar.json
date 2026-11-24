@@ -1,5 +1,22 @@
 [
  {
+  "id": "b851a25af5cc7b2f",
+  "kind": "job",
+  "source": "LinkedIn",
+  "title": "Head of Business Development & Partnerships",
+  "company": "Givingtech",
+  "location": "Israel",
+  "date": "2026-11-20",
+  "url": "https://il.linkedin.com/jobs/view/head-of-business-development-partnerships-at-givingtech-4491622167",
+  "industry": "Fundraising",
+  "summary": "About us Givingtech is a fintech company that promotes philanthropy through technology. Founded in 2009 and based in Israel, we build the platforms that nonprofits, donors and financial institutions use to raise, manage and give money: Fundraising for nonprofits: donation pages, campaigns, receipts and donor management, including IsraelGives, our platform for Israeli nonprofits. Cross-border giving: donors in the US, UK, Canada and Europe give to causes abroad through our local partner organizat",
+  "detail": true,
+  "found": "2026-11-24",
+  "query": "VP Business Development insurtech",
+  "score": 35,
+  "why": "target role: head of business development; outside her sectors"
+ },
+ {
   "id": "8c42526bc594d4f3",
   "kind": "job",
   "source": "LinkedIn",
@@ -3191,23 +3208,6 @@
   "query": "VP Business Development digital health",
   "score": 45,
   "why": "target role: business development manager; near home: Tel Aviv; outside her sectors"
- },
- {
-  "id": "d9ece97d7e917d99",
-  "kind": "job",
-  "source": "LinkedIn",
-  "title": "Senior Field Operations Manager EMEA",
-  "company": "Cato Networks",
-  "location": "Tel Aviv District, Israel",
-  "date": "2026-10-29",
-  "url": "https://il.linkedin.com/jobs/view/senior-field-operations-manager-emea-at-cato-networks-4483051025",
-  "industry": "Computer and Network Security",
-  "summary": "Cato Networks is the converged network and security cloud for the AI era. As AI reshapes cybersecurity, enterprises face a dual challenge: unlocking AI’s potential while defending against AI-driven attacks. Cato addresses both through a unified, cloud-native platform, providing the visibility and context to prioritize risks and stop threats in real time across users, applications, data, and AI agents. Join us as we scale: take on ambitious technological challenges and shape the next generation o",
-  "detail": true,
-  "found": "2026-10-31",
-  "query": "Business Operations",
-  "score": 45,
-  "why": "target role: operations manager; near home: Tel Aviv; outside her sectors"
  },
  {
   "id": "d0d842957eb31791",
