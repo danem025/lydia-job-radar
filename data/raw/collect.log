@@ -1,17 +1,17 @@
-linkedin Chief Operating Officer biotech 0 429
-linkedin Head of Operations insurtech 0 429
-linkedin Head of Strategy health 0 429
-linkedin VP Strategy life sciences 0 429
-linkedin Director Business Development digital health 0 429
-linkedin Venture Partner 0 429
-linkedin_jobs: 716 items
+linkedin VP Operations biotech 0 429
+linkedin VP Operations life sciences 0 429
+linkedin VP Strategy insurtech 0 429
+linkedin Business Operations insurtech 0 429
+linkedin Chief Business Officer biotech 0 429
+linkedin Program Director 1 429
+linkedin_jobs: 772 items
 drushim_jobs: 2116 items
 secret_tlv_jobs: 50 items
-techaviv: read 5747 jobs, kept 1196 in Israel
-techaviv_jobs: 1196 items
-google_news: 87 items
+techaviv: read 5751 jobs, kept 1198 in Israel
+techaviv_jobs: 1198 items
+google_news: 86 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 2, 'detail_status': {200: 2}, 'kept_candidates': 0}
-radar published: 200 items (cache holds 9000)
+details: {'detail_ok': 2, 'detail_status': {200: 2, 404: 1}, 'kept_candidates': 0}
+radar published: 186 items (cache holds 9000)
