@@ -51,6 +51,23 @@
   "why": "target role: director of business; near home: Tel Aviv; sector ok"
  },
  {
+  "id": "945ca5deaafab224",
+  "kind": "job",
+  "source": "Tech Aviv",
+  "title": "Business Strategy Manager",
+  "company": "Moon Active",
+  "location": "Tel Aviv, Israel",
+  "date": "2026-09-01",
+  "url": "https://jobs.ashbyhq.com/moonactive/cc3c474c-6755-4fa2-9b3a-38328c03eeaf",
+  "industry": "Entertainment, Video Games",
+  "detail": false,
+  "found": "2026-11-26",
+  "query": "techaviv",
+  "summary": "",
+  "score": 45,
+  "why": "target role: strategy manager; near home: Tel Aviv; sector unknown"
+ },
+ {
   "id": "e3cad8f3dc2c3667",
   "kind": "job",
   "source": "LinkedIn",
@@ -115,6 +132,23 @@
   "query": "rss",
   "score": 35,
   "why": "target role: strategy & operations; outside her sectors"
+ },
+ {
+  "id": "9d57019adf1be4b9",
+  "kind": "job",
+  "source": "LinkedIn",
+  "title": "Senior Director of Business Development",
+  "company": "DRS RADA Technologies",
+  "location": "Netanya, Center District, Israel",
+  "date": "2026-11-26",
+  "url": "https://il.linkedin.com/jobs/view/senior-director-of-business-development-at-drs-rada-technologies-4495527828",
+  "industry": "Defense and Space Manufacturing",
+  "summary": "DRS RADA is a global pioneer of RADAR systems for active military protection, counter-drone applications, critical infrastructure protection, and border surveillance. We are seeking an experienced Senior Director of Business Development to play a key role in driving the company’s growth and expanding its presence across international Defense markets. This senior position will lead strategic business development initiatives, strengthen relationships with existing and prospective customers and par",
+  "detail": true,
+  "found": "2026-11-26",
+  "query": "VP Business Development health",
+  "score": 35,
+  "why": "target role: director of business development; outside her sectors"
  },
  {
   "id": "beaee4884d30f610",
@@ -3157,23 +3191,6 @@
   "summary": "",
   "score": 45,
   "why": "target role: business development manager; near home: Tel Aviv; sector unknown"
- },
- {
-  "id": "522c7a4be8535440",
-  "kind": "job",
-  "source": "Tech Aviv",
-  "title": "Technical Operations Manager",
-  "company": "Moon Active",
-  "location": "Tel Aviv, Israel, Tel Aviv",
-  "date": "2026-08-05",
-  "url": "https://jobs.ashbyhq.com/moonactive/c1b1b08c-eb05-46d1-bc85-a1d6098e8599",
-  "industry": "Entertainment, Video Games",
-  "detail": false,
-  "found": "2026-11-02",
-  "query": "techaviv",
-  "summary": "",
-  "score": 45,
-  "why": "target role: operations manager; near home: Tel Aviv; sector unknown"
  },
  {
   "id": "7e669aebc94ebf65",
