@@ -32768,23 +32768,6 @@ window.RADAR_DATA = {
    "why": "target role: strategy & ops; near home: Tel Aviv; sector ok"
   },
   {
-   "id": "66eca6474c5a1150",
-   "kind": "job",
-   "source": "LinkedIn",
-   "title": "Head of Platform",
-   "company": "Sensi.AI",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "date": "2026-10-26",
-   "url": "https://il.linkedin.com/jobs/view/head-of-platform-at-sensi-ai-4482990903",
-   "industry": "Software Development",
-   "summary": "What You’ll Do You’ll lead the platform group that every Sensi engineer builds on: a company-wide function that serves all our product squads, reporting directly to the VP R&D. Four domains, one team, and real room to shape how we build. Cloud, DevOps & Infrastructure Own our AWS and Kubernetes foundation: reliability, security, scalability and cost efficiency. Make Infrastructure as Code, automation and CI/CD the standard way we ship. Developer Platform Build the paved roads for our squads: sel",
-   "detail": true,
-   "found": "2026-11-02",
-   "query": "AI healthcare",
-   "score": 45,
-   "why": "target role: head of platform; near home: Tel Aviv; outside her sectors"
-  },
-  {
    "id": "7e669aebc94ebf65",
    "kind": "job",
    "source": "Drushim",

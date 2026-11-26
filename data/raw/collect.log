@@ -1,24 +1,19 @@
-linkedin COO pharma 0 429
-linkedin VP Operations pharma 0 429
-linkedin Head of Operations life sciences 1 429
-linkedin Head of Strategy pharma 0 429
-linkedin Head of Strategy life sciences 0 429
-linkedin VP Strategy medical device 1 429
-linkedin VP Strategy digital health 0 429
-linkedin Business Operations pharma 0 429
-linkedin VP Business Development health 0 429
-linkedin Chief Business Officer digital health 0 429
-linkedin Business Operations 1 429
+linkedin COO health 0 429
+linkedin Chief Operating Officer pharma 0 429
+linkedin Head of Operations digital health 0 429
+linkedin Business Operations pharma 1 429
+linkedin VP Business Development life sciences 1 429
 linkedin Chief Business Officer 0 429
-linkedin General Manager 1 429
-linkedin_jobs: 734 items
-drushim_jobs: 1988 items
+linkedin Venture Partner 0 429
+linkedin_jobs: 728 items
+drushim_jobs: 2032 items
 secret_tlv_jobs: 50 items
-techaviv: read 5752 jobs, kept 1200 in Israel
-techaviv_jobs: 1200 items
-google_news: 86 items
+techaviv 24 500 {"version":{"client":{"git":"7ad5ba514e411f45ad4dc089e6e1d0d2021a1c91","date":"2026-11-21T00:35:00.219Z"},"server":{"git":"7ad5ba514e411f45ad4dc089e6e1d0d2021a1c91","date":"2026-11-21T00:35:00.219Z"}},"jobs":[],"errors":[{"status":500,"code":"BOARDS_JOBS_ERROR","message":"POST https://be.api.prod.co
+techaviv: read 2400 jobs, kept 323 in Israel
+techaviv_jobs: 323 items
+google_news: 88 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 1, 'detail_status': {200: 1, 429: 1}, 'kept_candidates': 0}
-radar published: 194 items (cache holds 9000)
+details: {'detail_ok': 0, 'detail_status': {}, 'kept_candidates': 0}
+radar published: 193 items (cache holds 9000)
