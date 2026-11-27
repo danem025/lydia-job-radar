@@ -1,18 +1,23 @@
-linkedin Chief of Staff insurtech 1 429
 linkedin Chief of Staff life sciences 0 429
-linkedin COO medical device 0 429
-linkedin VP Operations life sciences 1 429
-linkedin Head of Operations medical device 0 429
-linkedin Head of Strategy biotech 0 429
-linkedin Strategy Director biotech 0 429
-linkedin_jobs: 837 items
-drushim_jobs: 2106 items
+linkedin COO health 0 429
+linkedin VP Operations health 1 429
+linkedin VP Operations medical device 1 429
+linkedin VP Operations insurtech 0 429
+linkedin VP Operations pharma 1 429
+linkedin Head of Operations pharma 0 429
+linkedin VP Strategy health 1 429
+linkedin Strategy Director insurtech 1 429
+linkedin Business Operations biotech 0 429
+linkedin VP Strategy 0 429
+linkedin Managing Director 0 429
+linkedin_jobs: 706 items
+drushim_jobs: 2124 items
 secret_tlv_jobs: 50 items
 techaviv: read 5754 jobs, kept 1192 in Israel
 techaviv_jobs: 1192 items
-google_news: 89 items
+google_news: 83 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 1, 'detail_status': {200: 1}, 'kept_candidates': 0}
+details: {'detail_ok': 0, 'detail_status': {}, 'kept_candidates': 0}
 radar published: 197 items (cache holds 9000)
