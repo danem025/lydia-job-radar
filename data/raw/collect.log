@@ -1,39 +1,53 @@
+linkedin Chief of Staff health 0 429
 linkedin Chief of Staff medical device 0 429
 linkedin Chief of Staff pharma 0 429
+linkedin COO health 0 429
 linkedin COO medical device 0 429
+linkedin COO insurtech 0 429
 linkedin COO life sciences 0 429
 linkedin Chief Operating Officer health 0 429
-linkedin Chief Operating Officer insurtech 0 429
-linkedin Chief Operating Officer life sciences 0 429
-linkedin VP Operations health 0 429
-linkedin VP Operations biotech 0 429
-linkedin VP Operations pharma 0 429
+linkedin Chief Operating Officer biotech 0 429
+linkedin Chief Operating Officer digital health 0 429
+linkedin VP Operations medical device 1 429
+linkedin VP Operations insurtech 0 429
+linkedin VP Operations pharma 1 429
 linkedin Head of Operations medical device 0 429
-linkedin Head of Operations insurtech 0 429
-linkedin Head of Strategy health 0 429
-linkedin Head of Strategy insurtech 0 429
+linkedin Head of Operations pharma 0 429
+linkedin Head of Operations digital health 0 429
+linkedin Head of Strategy medical device 0 429
+linkedin Head of Strategy insurtech 1 429
 linkedin Head of Strategy digital health 0 429
-linkedin VP Strategy insurtech 0 429
+linkedin VP Strategy insurtech 1 429
+linkedin VP Strategy life sciences 0 429
 linkedin Strategy Director health 0 429
-linkedin Strategy Director life sciences 0 429
-linkedin Business Operations health 0 429
-linkedin Business Operations pharma 0 429
+linkedin Strategy Director biotech 0 429
+linkedin Strategy Director pharma 0 429
+linkedin Strategy Director digital health 0 429
+linkedin Business Operations medical device 0 429
+linkedin Business Operations insurtech 0 429
+linkedin Business Operations life sciences 0 429
 linkedin VP Business Development health 0 429
-linkedin Director Business Development biotech 0 429
-linkedin Director Business Development pharma 0 429
-linkedin Chief Business Officer health 0 429
-linkedin Chief Business Officer biotech 0 429
-linkedin Chief Business Officer pharma 0 429
-linkedin Head of Strategy 0 429
-linkedin VP Business Development 0 429
+linkedin VP Business Development insurtech 0 429
+linkedin VP Business Development life sciences 0 429
+linkedin Director Business Development health 0 429
+linkedin Director Business Development insurtech 0 429
+linkedin Director Business Development digital health 0 429
+linkedin Chief Business Officer medical device 0 429
+linkedin Chief Business Officer biotech 1 429
+linkedin Chief Business Officer life sciences 1 429
+linkedin Chief Business Officer digital health 1 429
+linkedin COO 0 429
+linkedin Head of Operations 0 429
+linkedin VP Strategy 0 429
+linkedin VP Business Development 1 429
 linkedin General Manager 0 429
-linkedin Managing Director 0 429
-linkedin_jobs: 591 items
-drushim_jobs: 2114 items
+linkedin Head of Partnerships 0 429
+linkedin_jobs: 387 items
+drushim_jobs: 2056 items
 secret_tlv_jobs: 50 items
 techaviv: read 5758 jobs, kept 1192 in Israel
 techaviv_jobs: 1192 items
-google_news: 86 items
+google_news: 84 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
