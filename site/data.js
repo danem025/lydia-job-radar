@@ -29677,6 +29677,22 @@ window.RADAR_DATA = {
    "why": "target role: מנכל; outside her sectors"
   },
   {
+   "id": "fd29c4885ca35ec1",
+   "kind": "job",
+   "source": "Drushim",
+   "title": "סמנכ\"ל/ית בינוי לחברת קבלן ביצוע מובילה",
+   "company": "- חסוי -",
+   "location": "חולון",
+   "date": "2026-12-03",
+   "url": "https://www.drushim.co.il/job/38979757/",
+   "summary": "לחברת קבלן ביצוע מהגדולות בישראל דרוש/ה סמנכ\"ל/ית בינוי. התפקיד: • אחריות כוללת על חטיבת הבינוי – פרויקטים מורכבים בהיקפים של מאות מיליוני ש\"ח • ניהול מנהלי פרויקטים וצוותי ביצוע • ליווי פרויקטים מהזכייה ועד המסירה – לו\"ז, תקציב, איכות ובטיחות • עבודה מול לקוחות, יזמים, מתכננים וקבלני משנה מיקום: מרכז הארץ פנייה בדיסקרטיות מלאה.",
+   "detail": true,
+   "found": "2026-12-03",
+   "query": "מנכ\"ל",
+   "score": 35,
+   "why": "target role: מנכ\"ל; outside her sectors"
+  },
+  {
    "id": "70179d82ba4c0da7",
    "kind": "job",
    "source": "LinkedIn",
@@ -32995,23 +33011,6 @@ window.RADAR_DATA = {
    "query": "VP Operations insurtech",
    "score": 45,
    "why": "target role: operations manager; near home: Tel Aviv; sector ok"
-  },
-  {
-   "id": "9687c250877f5d4d",
-   "kind": "job",
-   "source": "LinkedIn",
-   "title": "Campaign Operations Manager",
-   "company": "PaybackTime",
-   "location": "Israel",
-   "date": "2026-11-02",
-   "url": "https://il.linkedin.com/jobs/view/campaign-operations-manager-at-paybacktime-4481440532",
-   "industry": "Advertising Services",
-   "summary": "PaybackTime is an AI-based growth solution for mobile gaming, built to lead the market. Some of the biggest names in mobile gaming already grow with us. We run lean on purpose - a small team powered by AI agents we built ourselves - and we're looking for the next person to help us scale. No gaming or coding experience needed - we teach the business. We care more about how you think than what you've done. This is an entry-level role, built for someone at the start of their career - ideally a firs",
-   "detail": true,
-   "found": "2026-11-04",
-   "query": "insurtech",
-   "score": 35,
-   "why": "target role: operations manager; outside her sectors"
   }
  ],
  "hiring": {
