@@ -1,5 +1,37 @@
 [
  {
+  "id": "4d53f764b1bbed50",
+  "kind": "job",
+  "source": "Drushim",
+  "title": "Head of Operations",
+  "company": "B-net ייעוץ והשמה",
+  "location": "קיסריה",
+  "date": "2026-12-03",
+  "url": "https://www.drushim.co.il/job/39103903/",
+  "summary": "Head of Operations to lead and manage the company's overall operations, including Production, Production Planning & Control (PPC), Procurement, Logistics, Maintenance, and Quality, with responsibility for approximately 60 employees. • Overall responsibility for the company's operations, including Production, Production Planning & Control (PPC), Procurement, Logistics, Maintenance, and Quality. • Developing production plans, prioritizing activities, and monitoring execution to ensure on-time deli",
+  "detail": true,
+  "found": "2026-12-03",
+  "query": "סמנכ\"ל תפעול",
+  "score": 35,
+  "why": "target role: head of operations; outside her sectors"
+ },
+ {
+  "id": "9b365eabebe3824a",
+  "kind": "job",
+  "source": "Drushim",
+  "title": "לחב' תקשורת דרוש.ה סמנכל.ית ציוד קצה וריטייל",
+  "company": "מאצ' השמה וניהול בע\"מ",
+  "location": "הרצליה",
+  "date": "2026-12-03",
+  "url": "https://www.drushim.co.il/job/39276594/",
+  "summary": "חברת תקשורת מובילה מגייסת סמנכ״ל.ית ציוד קצה וריטייל לתפקיד ניהולי בכיר, הכולל הובלת אחד ממנועי הצמיחה והפעילות המסחרית המרכזיים של החברה. התפקיד משלב אחריות כוללת על עולמות הסחר, ניהול מוצרים וקטגוריות, תמחור ורווחיות, מערכי מכירה וחנויות, פיתוח עסקי, שותפויות אסטרטגיות וחדשנות מסחרית. תחומי אחריות מרכזיים גיבוש והובלת אסטרטגיית ציוד הקצה והריטייל, בניית תוכניות עבודה, יעדים ומנועי צמיחה. אחריות על פורטפוליו המוצרים והקטגוריות, איתור הזדמנויות עסקיות, ניהול ספקים ויבואנים והובלת מו\"מ והתקשרויות",
+  "detail": true,
+  "found": "2026-12-03",
+  "query": "שותפויות אסטרטגיות",
+  "score": 35,
+  "why": "target role: מנכל; outside her sectors"
+ },
+ {
   "id": "70179d82ba4c0da7",
   "kind": "job",
   "source": "LinkedIn",
@@ -3320,23 +3352,6 @@
   "why": "target role: operations manager; near home: Tel Aviv; sector ok"
  },
  {
-  "id": "bc304c174fb71929",
-  "kind": "job",
-  "source": "Tech Aviv",
-  "title": "Program & Operations Manager- CEO's Office",
-  "company": "monday.com",
-  "location": "Tel Aviv, Tel Aviv, Israel, Tel Aviv",
-  "date": "2026-11-03",
-  "url": "https://jobs.ashbyhq.com/monday.com/d1e035b1-9e7b-4099-8ff0-7437ff6202cf",
-  "industry": "Enterprise Software, Future of Work, Productivity, SaaS",
-  "detail": false,
-  "found": "2026-11-04",
-  "query": "techaviv",
-  "summary": "",
-  "score": 45,
-  "why": "target role: operations manager; near home: Tel Aviv; sector unknown"
- },
- {
   "id": "9687c250877f5d4d",
   "kind": "job",
   "source": "LinkedIn",
@@ -3352,21 +3367,5 @@
   "query": "insurtech",
   "score": 35,
   "why": "target role: operations manager; outside her sectors"
- },
- {
-  "id": "fd29c4885ca35ec1",
-  "kind": "job",
-  "source": "Drushim",
-  "title": "סמנכ\"ל/ית בינוי לחברת קבלן ביצוע מובילה",
-  "company": "- חסוי -",
-  "location": "חולון",
-  "date": "2026-11-04",
-  "url": "https://www.drushim.co.il/job/38979757/",
-  "summary": "לחברת קבלן ביצוע מהגדולות בישראל דרוש/ה סמנכ\"ל/ית בינוי. התפקיד: • אחריות כוללת על חטיבת הבינוי – פרויקטים מורכבים בהיקפים של מאות מיליוני ש\"ח • ניהול מנהלי פרויקטים וצוותי ביצוע • ליווי פרויקטים מהזכייה ועד המסירה – לו\"ז, תקציב, איכות ובטיחות • עבודה מול לקוחות, יזמים, מתכננים וקבלני משנה מיקום: מרכז הארץ פנייה בדיסקרטיות מלאה.",
-  "detail": true,
-  "found": "2026-11-04",
-  "query": "מנכ\"ל",
-  "score": 35,
-  "why": "target role: מנכ\"ל; outside her sectors"
  }
 ]
