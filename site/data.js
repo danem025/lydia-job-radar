@@ -29645,6 +29645,21 @@ window.RADAR_DATA = {
  ],
  "radar": [
   {
+   "id": "137caa3b6eb56b27",
+   "kind": "job",
+   "source": "LinkedIn",
+   "title": "Middle Office & Investment Operations Manager",
+   "company": "Harel Insurance & Finance",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "date": "2026-12-02",
+   "url": "https://il.linkedin.com/jobs/view/middle-office-investment-operations-manager-at-harel-insurance-finance-4485080325",
+   "found": "2026-12-04",
+   "query": "VP Operations insurtech",
+   "summary": "",
+   "score": 45,
+   "why": "target role: operations manager; near home: Tel Aviv; sector ok"
+  },
+  {
    "id": "739d03a8bb59512a",
    "kind": "job",
    "source": "LinkedIn",
@@ -32978,22 +32993,6 @@ window.RADAR_DATA = {
    "detail": true,
    "found": "2026-11-05",
    "query": "Chief of Staff insurtech",
-   "score": 35,
-   "why": "target role: מנכ״ל; outside her sectors"
-  },
-  {
-   "id": "216d229cf971ef5b",
-   "kind": "job",
-   "source": "Drushim",
-   "title": "מנכ״ל/ית חברה כלכלית עירונית",
-   "company": "קפסולה פתרונות",
-   "location": "רחובות",
-   "date": "2026-11-05",
-   "url": "https://www.drushim.co.il/job/39002386/",
-   "summary": "ניהול אסטרטגי ועסקי: גיבוש אסטרטגיה עסקית ותוכניות פיתוח, איתור מנועי צמיחה והזדמנויות כלכליות, פיתוח מקורות הכנסה והבטחת איתנותה הפיננסית של החברה. ייזום וניהול פרויקטים: הובלת פרויקטים עירוניים רחבי היקף בתחומי תשתיות, נדל״ן, מבני ציבור, אזורי תעסוקה ומסחר, פיתוח עירוני והתחדשות עירונית, בהתאם לתחומי פעילות החברה. ניהול פיננסי ותקציבי: אחריות לתקציב החברה, תזרים המזומנים, תוכניות השקעה, בקרה תקציבית, ניהול סיכונים ועמידה ביעדים כלכליים ותפעוליים. פיתוח עסקי והשבחת נכסים: ייזום שיתופי פעולה עסק",
-   "detail": true,
-   "found": "2026-11-05",
-   "query": "שותפויות אסטרטגיות",
    "score": 35,
    "why": "target role: מנכ״ל; outside her sectors"
   }
