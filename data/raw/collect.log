@@ -1,41 +1,44 @@
-linkedin Chief of Staff insurtech 0 429
-linkedin Chief of Staff life sciences 0 429
+linkedin Chief of Staff medical device 0 429
+linkedin Chief of Staff insurtech 1 429
+linkedin Chief of Staff pharma 1 429
+linkedin Chief of Staff digital health 0 429
 linkedin COO medical device 0 429
-linkedin COO biotech 1 429
+linkedin COO biotech 0 429
 linkedin COO insurtech 1 429
-linkedin Chief Operating Officer health 0 429
-linkedin Chief Operating Officer biotech 1 429
-linkedin Chief Operating Officer insurtech 1 429
+linkedin Chief Operating Officer health 1 429
+linkedin Chief Operating Officer biotech 0 429
+linkedin Chief Operating Officer pharma 0 429
+linkedin Chief Operating Officer digital health 1 429
+linkedin VP Operations health 1 429
 linkedin VP Operations biotech 0 429
-linkedin VP Operations insurtech 1 429
 linkedin VP Operations life sciences 0 429
+linkedin Head of Operations health 0 429
+linkedin Head of Operations medical device 1 429
 linkedin Head of Operations pharma 0 429
-linkedin Head of Operations life sciences 1 429
-linkedin Head of Operations digital health 1 429
-linkedin Head of Strategy health 1 429
-linkedin Strategy Director medical device 1 429
+linkedin Head of Strategy health 0 429
+linkedin VP Strategy medical device 0 429
+linkedin VP Strategy life sciences 1 429
+linkedin Strategy Director health 0 429
+linkedin Strategy Director biotech 0 429
 linkedin Strategy Director pharma 0 429
-linkedin Business Operations health 0 429
-linkedin VP Business Development medical device 1 429
+linkedin Strategy Director digital health 1 429
+linkedin Business Operations health 1 429
+linkedin Business Operations pharma 0 429
+linkedin VP Business Development insurtech 0 429
 linkedin VP Business Development digital health 0 429
-linkedin Director Business Development health 0 429
-linkedin Chief Business Officer health 1 429
-linkedin Chief Business Officer digital health 1 429
+linkedin Director Business Development pharma 0 429
+linkedin Chief Business Officer health 0 429
 linkedin Chief of Staff 0 429
-linkedin Chief Operating Officer 1 429
-linkedin Head of Operations 1 429
-linkedin Strategy Director 0 429
-linkedin Director Business Development 0 429
-linkedin Head of Partnerships 0 429
-linkedin Venture Partner 1 429
-linkedin_jobs: 452 items
-drushim_jobs: 2060 items
+linkedin VP Operations 0 429
+linkedin General Manager 0 429
+linkedin_jobs: 470 items
+drushim_jobs: 1985 items
 secret_tlv_jobs: 50 items
-techaviv: read 5713 jobs, kept 1210 in Israel
-techaviv_jobs: 1210 items
-google_news: 81 items
+techaviv: read 5720 jobs, kept 1214 in Israel
+techaviv_jobs: 1214 items
+google_news: 93 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 1, 'detail_status': {200: 1}, 'kept_candidates': 0}
-radar published: 206 items (cache holds 9000)
+details: {'detail_ok': 2, 'detail_status': {200: 2}, 'kept_candidates': 0}
+radar published: 208 items (cache holds 9000)
