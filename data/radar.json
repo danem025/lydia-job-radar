@@ -1,5 +1,35 @@
 [
  {
+  "id": "d94e8f25a1d18e26",
+  "kind": "job",
+  "source": "LinkedIn",
+  "title": "Chief of Staff, office of the CEO",
+  "company": "mylo AI",
+  "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+  "date": "2026-12-06",
+  "url": "https://il.linkedin.com/jobs/view/chief-of-staff-office-of-the-ceo-at-mylo-ai-4498002126",
+  "industry": "Software Development",
+  "summary": "The Vibe: mylo is an AI matchmaker. Instead of endless swiping, mylo gets to know you and introduces you to people who actually fit you. We are a team of about 25 in Tel Aviv, living in Israel and growing in the US, with AI agents at the core of everything we build. The Vibe: This is a high-impact, strategic leadership role designed for a battle-tested startup veteran. As the CEO’s right hand, you will act as a force multiplier across the company - driving strategic execution, aligning cross-fun",
+  "detail": true,
+  "found": "2026-12-06",
+  "query": "Chief of Staff health",
+  "score": 45,
+  "why": "target role: chief of staff; near home: Tel Aviv; outside her sectors"
+ },
+ {
+  "id": "f2ec573c87ca0da2",
+  "kind": "news",
+  "source": "Barron's",
+  "title": "Alpha Tau Medical Ltd. Financials | H44 - Barron's",
+  "date": "2026-12-05",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObll2c3lFMXFjUHhuREltTWw2Sno3amJzRkFuUWlhMkRwV2hHb2RDcnpNd1JKakhacTBxR2tOcmxWQjhNU2ZRX0drcXJuWl9JV1I3OWJqdFlRT0Y3QzlobnJPTjJGZ2ZsZEtZaU1HTTc2X3g2VEpfVVZOU0ZMbU5ZUFJxVUxfeWFn?oc=5",
+  "summary": "Alpha Tau Medical Ltd. Financials | H44 Barron's",
+  "found": "2026-12-06",
+  "query": "\"TailorMed\" OR \"PulseNmore\" OR \"Alpha Tau Medical\" OR \"IMMA Health\" OR \"NYX Technologies\" OR \"Guardoc Health\"",
+  "score": 45,
+  "why": "health: medical; on her map: Alpha Tau Medical"
+ },
+ {
   "id": "89ab52a2d15acc4a",
   "kind": "job",
   "source": "LinkedIn",
@@ -3383,21 +3413,5 @@
   "query": "Director Business Development life sciences",
   "score": 35,
   "why": "target role: business development manager; outside her sectors"
- },
- {
-  "id": "a9e108309f455c84",
-  "kind": "job",
-  "source": "Drushim",
-  "title": "מנהל/ת לשכת מנכ\"ל וסמנכ\"ל",
-  "company": "האגודה למען החייל",
-  "location": "פתח תקווה",
-  "date": "2026-11-05",
-  "url": "https://www.drushim.co.il/job/38715999/",
-  "summary": "האגודה למען החייל מגייסת מנהל/ת לשכת מנכ\"ל וסמנכ\"ל כפיפות ישירה - מנכ\"ל וסמנכ\"לית הקרן. היקף משרה 100% משרדי הקרן ממוקמים בפתח תקוה הארגון הנו מפעל חיוני, נדרשת חובת נוכחות. המשרה מיועדת לנשים ולגברים כאחד. דרישות • מנהל.ת לשכה- לו\"ז מנכ\"ל וסמנכ\"לית • ריכוז, בקרה ומעקב תכנית עבודה שנתית של כלל מנהלי הגיוס • ניהול גאנט אירועים שנתי של הקרן . • רפרנט.ית משאבי אנוש. • הכנת חומרים ומצגות למנכ\"ל וסמנכ\"לית הקרן לכלל הדיונים בתוך ומחוץ לקרן . • ניהול קבלות, חוזים וחתימות למסמכים רלוונטיים אצל מנכ\"ל הקר",
-  "detail": true,
-  "found": "2026-11-05",
-  "query": "סמנכ\"ל מכשור רפואי",
-  "score": 35,
-  "why": "target role: מנכ\"ל; outside her sectors"
  }
 ]
