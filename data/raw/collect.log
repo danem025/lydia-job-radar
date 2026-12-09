@@ -1,36 +1,30 @@
-linkedin Chief of Staff medical device 0 429
-linkedin Chief of Staff insurtech 0 429
-linkedin COO insurtech 1 429
-linkedin COO life sciences 0 429
-linkedin Chief Operating Officer biotech 0 429
-linkedin Chief Operating Officer pharma 0 429
-linkedin VP Operations biotech 0 429
-linkedin Head of Operations pharma 0 429
+linkedin Chief of Staff pharma 0 429
+linkedin COO medical device 1 429
+linkedin COO digital health 0 429
+linkedin Chief Operating Officer medical device 0 429
+linkedin Chief Operating Officer insurtech 0 429
+linkedin VP Operations biotech 1 429
 linkedin Head of Strategy medical device 0 429
-linkedin Head of Strategy insurtech 0 429
-linkedin VP Strategy biotech 0 429
-linkedin Strategy Director medical device 0 429
-linkedin Strategy Director pharma 0 429
-linkedin Business Operations insurtech 0 429
-linkedin Business Operations digital health 0 429
-linkedin VP Business Development biotech 0 429
-linkedin VP Business Development digital health 0 429
-linkedin Director Business Development medical device 0 429
+linkedin Head of Strategy digital health 0 429
+linkedin VP Strategy biotech 1 429
+linkedin VP Strategy insurtech 1 429
+linkedin VP Strategy life sciences 0 429
+linkedin Strategy Director biotech 0 429
+linkedin Strategy Director insurtech 1 429
+linkedin Business Operations medical device 1 429
 linkedin Director Business Development insurtech 0 429
-linkedin Director Business Development digital health 0 429
-linkedin Chief Business Officer life sciences 0 429
-linkedin Chief Business Officer digital health 1 429
-linkedin Head of Strategy 0 429
-linkedin VP Business Development 1 429
-linkedin General Manager 0 429
-linkedin_jobs: 499 items
-drushim_jobs: 0 items
+linkedin Chief Business Officer life sciences 1 429
+linkedin VP Business Development 0 429
+linkedin Program Director 0 429
+linkedin Managing Director 0 429
+linkedin_jobs: 609 items
+drushim_jobs: 2133 items
 secret_tlv_jobs: 50 items
-techaviv: read 5601 jobs, kept 1179 in Israel
-techaviv_jobs: 1179 items
-google_news: 95 items
+techaviv: read 5556 jobs, kept 1168 in Israel
+techaviv_jobs: 1168 items
+google_news: 96 items
 ats_boards: 0 items
 apify: skipped (no token or actor configured)
 apify_posts: 0 items
-details: {'detail_ok': 2, 'detail_status': {200: 2, 429: 1}, 'kept_candidates': 0}
-radar published: 212 items (cache holds 9000)
+details: {'detail_ok': 1, 'detail_status': {429: 2, 200: 1, 404: 2}, 'kept_candidates': 0}
+radar published: 213 items (cache holds 9000)
