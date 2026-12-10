@@ -29675,6 +29675,22 @@ window.RADAR_DATA = {
    "why": "health: medical; on her map: Ibex Medical Analytics"
   },
   {
+   "id": "5f0b6e80f1747bd8",
+   "kind": "job",
+   "source": "Drushim",
+   "title": "סמנכ\"לית סחר לחברה קמעונאית בינלאומית בכפר סבא",
+   "company": "שדרוג מיון והשמה",
+   "location": "תל אביב",
+   "date": "2026-12-10",
+   "url": "https://www.drushim.co.il/job/39363215/",
+   "summary": "\"לחברה מובילה דרוש/ה סמנכ\"ל/ית סחר לחברה קמעונאית בינלאומית השמרה כוללת: הובלת האסטרטגיה המסחרית של החברה והפיכתה לתוצאות עסקיות וצמיחה רווחית לאורך זמן. ניהול המוצר, המגוון והקטגוריות בכלל ערוצי המכירה: חנויות, אונליין ו-B2B. הובלת מדיניות התמחור, המבצעים והרווחיות תוך יצירת הצעת ערך תחרותית ומבדלת ללקוח. ניהול ותכנון ביקושים, מלאי, הקצאות ורענון מלאי בשיתוף מחלקת שרשרת האספקה. ניהול הקשרים העסקיים עם מותגי הגלובליים ועם שותפים וספקים מקומיים. זיהוי מגמות שוק והזדמנויות מסחריות, ניתוח ביצועים ו",
+   "detail": true,
+   "found": "2026-12-10",
+   "query": "סמנכ\"ל פיתוח עסקי",
+   "score": 35,
+   "why": "target role: מנכ\"ל; outside her sectors"
+  },
+  {
    "id": "8fe820f6719d4f33",
    "kind": "job",
    "source": "LinkedIn",
@@ -33032,19 +33048,6 @@ window.RADAR_DATA = {
    "why": "target role: operations manager; near home: Tel Aviv; outside her sectors"
   },
   {
-   "id": "e00b96b45dd0f027",
-   "kind": "news",
-   "source": "Healthcare IT Today",
-   "title": "TailorMed Announces Majority Investment from GrowthCurve Capital | Heidi Secures US$340M - Healthcare IT Today",
-   "date": "2026-11-10",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTmJZLWo5SUdVRy1wU19lczNWcDR1cE93M1FWVVptdU5ObnRSaHQzTm1Dc0dwZFo3MTVBc0dMc1FUdkRmTkUwWm9vVnc2b2htUndKMjA2SVczdUFmRmxBQ2t4aFhtYTU3dXBaQVFPTjJyV1BVWjBUaVg2c2w0Y0Z4cVFZSlJrYTVjWTZkd2IyYUxySm1uamxnY0JrWUVadEM0WHNZUDZTZ29POGh0MV9NTEQ5a2lQc1Q3ajVYMXpPX0VuZUJXbTNYZVFnOA?oc=5",
-   "summary": "TailorMed Announces Majority Investment from GrowthCurve Capital | Heidi Secures US$340M Healthcare IT Today",
-   "found": "2026-11-10",
-   "query": "\"TailorMed\" OR \"PulseNmore\" OR \"Alpha Tau Medical\" OR \"IMMA Health\" OR \"NYX Technologies\" OR \"Guardoc Health\"",
-   "score": 45,
-   "why": "health: health, healthcare; on her map: TailorMed"
-  },
-  {
    "id": "a8b0ee585bbc80e5",
    "kind": "job",
    "source": "LinkedIn",
@@ -33093,57 +33096,6 @@ window.RADAR_DATA = {
    "query": "Head of Operations insurtech",
    "score": 35,
    "why": "target role: operations manager; outside her sectors"
-  },
-  {
-   "id": "81a3909067a36987",
-   "kind": "job",
-   "source": "LinkedIn",
-   "title": "Sodastream: Chief of Staff to the CEO",
-   "company": "PepsiCo",
-   "location": "Kfar Saba, Center District, Israel",
-   "date": "2026-11-08",
-   "url": "https://il.linkedin.com/jobs/view/sodastream-chief-of-staff-to-the-ceo-at-pepsico-4487105284",
-   "industry": "Manufacturing and Food and Beverage Services",
-   "summary": "Overview (English) At Sodastream, part of PepsiCo, we’re looking for a highly independent and strategic Chief of Staff to the CEO to help shape and advance the company’s strategic agenda and drive key business priorities from strategy through execution. Reporting directly to the CEO, the Chief of Staff will serve as a trusted advisor and strategic partner, connecting long-term strategy with near-term business priorities and execution. The role will play a key part in shaping priorities, driving ",
-   "detail": true,
-   "found": "2026-11-09",
-   "query": "Chief of Staff medical device",
-   "score": 45,
-   "why": "target role: chief of staff; near home: Kfar Saba; outside her sectors"
-  },
-  {
-   "id": "e8eb4dd6dd1c983c",
-   "kind": "job",
-   "source": "LinkedIn",
-   "title": "GTM Operations manager",
-   "company": "Kaltura",
-   "location": "Bnei Brak, Tel Aviv District, Israel",
-   "date": "2026-11-09",
-   "url": "https://il.linkedin.com/jobs/view/gtm-operations-manager-at-kaltura-4488861419",
-   "industry": "Software Development",
-   "summary": "This is us Kaltura (NYSE: KLTR) is a global software company on a mission to transform digital experiences from one-way interactions into intelligent, personalized conversations that move people forward. Founded in 2006, we started by making video more accessible to organizations around the world. Today, we're taking that foundation much further, combining conversational AI, rich media, enterprise knowledge, and data to build a new generation of intelligent digital experiences. Our technology he",
-   "detail": true,
-   "found": "2026-11-09",
-   "query": "VP Operations insurtech",
-   "score": 45,
-   "why": "target role: operations manager; near home: Tel Aviv; outside her sectors"
-  },
-  {
-   "id": "49df5b67b5c9fedd",
-   "kind": "job",
-   "source": "LinkedIn",
-   "title": "Ad Operations Manager",
-   "company": "Anzu.io",
-   "location": "Tel Aviv District, Israel",
-   "date": "2026-11-09",
-   "url": "https://il.linkedin.com/jobs/view/ad-operations-manager-at-anzu-io-4487140980",
-   "industry": "Advertising Services",
-   "summary": "We’re looking for a data-driven, detail-oriented Ad Operations Manager with analytical expertise to support business teams and build insights based on tracking and reporting. WHAT WILL YOU DO? Manage and monitor programmatic performance regularly, striving to consistently refine tactics and produce exceptional results for our customers Provide regular reports (weekly, monthly, and quarterly) for the internal teams with goals, performance, and insights Contribute to developing new strategies to i",
-   "detail": true,
-   "found": "2026-11-09",
-   "query": "VP Operations insurtech",
-   "score": 45,
-   "why": "target role: operations manager; near home: Tel Aviv; outside her sectors"
   }
  ],
  "hiring": {
