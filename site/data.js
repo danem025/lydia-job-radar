@@ -29662,6 +29662,19 @@ window.RADAR_DATA = {
    "why": "target role: operations manager; near home: Tel Aviv; sector unknown"
   },
   {
+   "id": "0095d977c869486e",
+   "kind": "news",
+   "source": "SelectScience",
+   "title": "Leica Biosystems and Ibex Medical Analytics bring Ibex AI applications to the Aperio AI Store - SelectScience",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTjVfcVlZaVl3OTZncW5wNk5yc2VDb1M5bXlxZlpzM0M3VTAxZ1lpcEJfOW5oRFNuRGlseEgzM3RybDBqS2hZbTJOOFZmQ2Y0WmtYRjhRZlRpVVQyNS05ZUZGdGNJLVZJUWJRbVJwd0dqUHpVOGM0XzBuOHE4aWFvN3RDRTFiUmQzcjlKMk9ibXFQdGtkdnlzQ2JrdUsybGtGaXR2MnZPNmZFVXRzNzJubDEwNVNydG5QVlZUeER0bjEtRVZrVG5TTnpRcw?oc=5",
+   "summary": "Leica Biosystems and Ibex Medical Analytics bring Ibex AI applications to the Aperio AI Store SelectScience",
+   "found": "2026-12-10",
+   "query": "\"QuantHealth\" OR \"FIZE Medical\" OR \"Scopio Labs\" OR \"Ibex Medical Analytics\" OR \"Fairtility\" OR \"Eleos Health\"",
+   "score": 45,
+   "why": "health: medical; on her map: Ibex Medical Analytics"
+  },
+  {
    "id": "8fe820f6719d4f33",
    "kind": "job",
    "source": "LinkedIn",
