@@ -2,19 +2,16 @@ name: Daily radar
 
 on:
   schedule:
-    # GitHub often delays or drops scheduled runs, so each slot has 3 attempts (+0h, +1h, +2h).
-    # The guard step below skips an attempt when its slot already has a run, so only one runs per slot.
-    # Slots (UTC): 04:00, 10:00, 16:00  ->  results about 7:00, 13:00, 19:00 Israel (winter time)
-    - cron: "13 4,5,6 * * *"
-    - cron: "13 10,11,12 * * *"
-    - cron: "13 16,17,18 * * *"
+    # Jobs once a day: starts 10:40 UTC so results are ready around 13:00 Israel (winter time).
+    # GitHub sometimes delays or drops scheduled runs, so there are 2 retries (+1h, +2h); the guard keeps only one run per day.
+    - cron: "40 10,11,12 * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "full (read the sites, ~25 min) or rescore (re-sort the cache with the current rules, ~30 s)"
-        default: "full"
+        description: "jobs (all job sites), news (Israel news only), full (both), rescore (re-sort the cache, ~30 s)"
+        default: "jobs"
         type: choice
-        options: [full, rescore]
+        options: [jobs, news, full, rescore]
 
 permissions:
   contents: write
@@ -26,23 +23,20 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 300
-      - name: Guard (one scheduled run per slot)
+      - name: Guard (one scheduled run per day)
         id: guard
         run: |
           skip=false
           if [ "${{ github.event_name }}" = "schedule" ]; then
-            h=$(date -u +%H); h=$((10#$h))
-            if [ $h -ge 16 ]; then slot=16; elif [ $h -ge 10 ]; then slot=10; elif [ $h -ge 4 ]; then slot=4; else slot=-1; fi
-            if [ $slot -ge 0 ]; then
-              start=$(date -u -d "$(date -u +%F) $(printf '%02d' $slot):00:00" +%s)
-              last=$(git log -1 --format=%ct --grep='^Daily radar' || echo 0)
-              if [ -n "$last" ] && [ "$last" -ge "$start" ]; then skip=true; echo "slot $slot already done"; fi
-            fi
+            start=$(date -u -d "$(date -u +%F) 10:00:00" +%s)
+            last=$(git log -1 --format=%ct --grep='^Daily radar' || echo 0)
+            if [ -n "$last" ] && [ "$last" -ge "$start" ]; then skip=true; echo "already done today"; fi
           fi
           echo "skip=$skip" >> "$GITHUB_OUTPUT"
       - if: steps.guard.outputs.skip != 'true'
@@ -57,7 +51,7 @@ jobs:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: |
           mkdir -p data/raw
-          python3 scripts/collect.py ${{ inputs.mode || 'full' }} > data/raw/collect.log 2>&1 || echo "FAILED $?" >> data/raw/collect.log
+          python3 scripts/collect.py ${{ inputs.mode || 'jobs' }} > data/raw/collect.log 2>&1 || echo "FAILED $?" >> data/raw/collect.log
           tail -12 data/raw/collect.log
       - name: Build site data
         if: steps.guard.outputs.skip != 'true'

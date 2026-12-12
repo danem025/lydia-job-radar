@@ -1,11 +1,11 @@
-# Lydia Job Radar
+# Job Radar
 
-A job-search companion for Lydia Katz: healthtech strategy and operations leader, targeting COO / Chief of Staff / BizOps roles in startups, platform or venture roles in VCs, and fractional strategy work.
+A job-search companion for a healthtech strategy and operations leader, targeting COO / Chief of Staff / BizOps roles in startups, platform or venture roles in VCs, and fractional strategy work.
 
 ## What it will do
 
 1. **Daily radar**: new jobs, funding rounds, FDA milestones, new CEOs, LinkedIn hiring posts, press articles (Calcalist, The Marker, Globes, Geektime, NoCamels). Each item is scored with a short "why you" line.
-2. **Company explorer**: healthtech companies within ~30 min of Tzahala (Tel Aviv, Ramat HaChayal, Herzliya, Ramat Gan, Petah Tikva, Hod HaSharon, Ra'anana, Kfar Saba, Rosh HaAyin, Airport City) plus remote/hybrid. Flags companies with no business leader next to the CEO.
+2. **Company explorer**: healthtech companies within ~30 min of Tel Aviv (Tel Aviv, Ramat HaChayal, Herzliya, Ramat Gan, Petah Tikva, Hod HaSharon, Ra'anana, Kfar Saba, Rosh HaAyin, Airport City) plus remote/hybrid. Flags companies with no business leader next to the CEO.
 3. **VC explorer**: health-focused funds, their portfolio, team, and openings. Linked to the companies.
 4. **Network map**: warm intro paths from her LinkedIn connections export.
 5. **Outreach helper**: cold email drafts based on a real signal and her background.

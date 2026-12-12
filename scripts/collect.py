@@ -209,6 +209,26 @@ def score(item):
 WINDOW = "r604800" if (OUT.exists() and json.loads(OUT.read_text() or "[]")) else "r2592000"
 
 
+_LI_429 = {"n": 0}
+
+
+def li_get(url):
+    """LinkedIn guest search with a circuit breaker: after 6 rate-limit answers in a row, stop asking for this run."""
+    if _LI_429["n"] >= 6:
+        return None
+    r = requests.get(url, headers=UA, timeout=20)
+    if r.status_code in (429, 999):
+        time.sleep(8)
+        r = requests.get(url, headers=UA, timeout=20)
+    if r.status_code in (429, 999):
+        _LI_429["n"] += 1
+        if _LI_429["n"] == 6:
+            log("linkedin: rate-limited 6 times in a row, skipping the rest of LinkedIn for this run")
+    else:
+        _LI_429["n"] = 0
+    return r
+
+
 def linkedin_jobs():
     items, seen_links = [], set()
     pages = int(CONFIG.get("linkedin_pages", 3))
@@ -217,10 +237,9 @@ def linkedin_jobs():
             url = ("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
                    f"?keywords={quote_plus(kw)}&location=Israel&f_TPR={WINDOW}&start={page * 25}")
             try:
-                r = requests.get(url, headers=UA, timeout=20)
-                if r.status_code in (429, 999):
-                    time.sleep(20)
-                    r = requests.get(url, headers=UA, timeout=20)
+                r = li_get(url)
+                if r is None:
+                    return items
                 if r.status_code != 200:
                     log("linkedin", kw, page, r.status_code)
                     break
@@ -259,10 +278,9 @@ def linkedin_jobs():
             url = ("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
                    f"?keywords={quote_plus(term)}&location=Israel&f_E=4%2C5%2C6&f_TPR={WINDOW}&start={page * 25}")
             try:
-                r = requests.get(url, headers=UA, timeout=20)
-                if r.status_code in (429, 999):
-                    time.sleep(20)
-                    r = requests.get(url, headers=UA, timeout=20)
+                r = li_get(url)
+                if r is None:
+                    return items
                 if r.status_code != 200:
                     break
             except Exception as e:
@@ -572,24 +590,37 @@ def main(mode="full"):
         cache_save(cache)
         publish_radar(cache)
         return
-    fetched = 0
-    for fn in (linkedin_jobs, drushim_jobs, secret_tlv_jobs, techaviv_jobs, google_news, ats_boards, apify_posts):
+    JOB_SOURCES = (linkedin_jobs, drushim_jobs, secret_tlv_jobs, techaviv_jobs, ats_boards)
+    NEWS_SOURCES = (google_news, apify_posts)
+    sources = {"jobs": JOB_SOURCES, "news": NEWS_SOURCES}.get(mode, JOB_SOURCES + NEWS_SOURCES)
+    log("mode:", mode, "sources:", [f.__name__ for f in sources])
+
+    def run(fn):
+        t0 = time.time()
         try:
             got = fn()
         except Exception as e:
             log(f"{fn.__name__} failed: {e}")
             got = []
-        log(f"{fn.__name__}: {len(got)} items")
+        log(f"{fn.__name__}: {len(got)} items in {time.time() - t0:.0f}s")
+        return got
+
+    # the sources talk to different sites, so they run side by side instead of one after the other
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=len(sources)) as ex:
+        results = list(ex.map(run, sources))
+    fetched = 0
+    for got in results:
         for it in got:
             if it["id"] in cache:
                 continue
             it["found"] = NOW.date().isoformat()
-            if it["kind"] == "job" and fetched < 320 and title_match(it):
+            if it["kind"] == "job" and fetched < 150 and title_match(it):
                 job_details(it)
                 fetched += 1
-                time.sleep(1.2)
+                time.sleep(0.6)
             cache_add(cache, it)
-        cache_save(cache)  # progress survives even if a later source fails
+        cache_save(cache)
     log("details:", STATS)
     publish_radar(cache)
 

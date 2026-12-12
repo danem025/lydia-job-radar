@@ -3,8 +3,8 @@
 // The site sits behind Cloudflare Access, so only the allowed emails can call this.
 
 const TARGETS = {
-  jobs:        { wf: "daily.yml",    inputs: { mode: "full" } },
-  news:        { wf: "daily.yml",    inputs: { mode: "full" } },
+  jobs:        { wf: "daily.yml",    inputs: { mode: "jobs" } },
+  news:        { wf: "daily.yml",    inputs: { mode: "news" } },
   hiring:      { wf: "hiring.yml",   inputs: {} },
   companies:   { wf: "discover.yml", inputs: { mode: "expand", budget_usd: "1.5" } },
   headhunters: { wf: "discover.yml", inputs: { mode: "headhunters", budget_usd: "1.0" } },
