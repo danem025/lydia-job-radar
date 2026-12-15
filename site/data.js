@@ -29724,6 +29724,22 @@ window.RADAR_DATA = {
    "why": "target role: מנכ\"ל; outside her sectors"
   },
   {
+   "id": "feb03c09abd4d741",
+   "kind": "job",
+   "source": "Drushim",
+   "title": "סמנכ\"ל/ית פיתוח עסקי וסינרגיה קבוצתית",
+   "company": "ESY",
+   "location": "יקנעם עילית",
+   "date": "2026-12-15",
+   "url": "https://www.drushim.co.il/job/39314442/",
+   "summary": "חברה בתחום ההנדסה האזרחית מחפשת סמנכ\"ל/ית פיתוח עסקי וסינרגיה קבוצתית, לתפקיד בכפיפות ישירה למנכ\"ל הקבוצה, ביקנעם. זה תפקיד שבו אתה בונה את מנוע הצמיחה של הקבוצה: מחבר בין היכולות, הידע והמשאבים של החברות השונות, יוצר מכפיל כוח עסקי ותפעולי – וכל זה תוך שמירה על עצמאות החברות ועמידה קפדנית ברגולציה. • לאיתור הזדמנויות עסקיות חדשות ולבניית קשרים אסטרטגיים ארוכי טווח • להובלת הצעות ערך משולבות שמרחיבות את סל השירותים ללקוחות קיימים ולחדשים • להרכבת צוותים רב-תחומיים וליווי הגשת הצעות משותפות • למי",
+   "detail": true,
+   "found": "2026-12-15",
+   "query": "סמנכ\"ל פיתוח עסקי",
+   "score": 35,
+   "why": "target role: מנכ\"ל; outside her sectors"
+  },
+  {
    "id": "e9298443ec9c5c92",
    "kind": "job",
    "source": "LinkedIn",
@@ -33109,23 +33125,6 @@ window.RADAR_DATA = {
    "query": "VP Strategy pharma",
    "score": 35,
    "why": "target role: מנכ״ל; outside her sectors"
-  },
-  {
-   "id": "cc4b6dcfb58cba93",
-   "kind": "job",
-   "source": "LinkedIn",
-   "title": "Business Operations (BizOps) Manager",
-   "company": "Neuray Labs",
-   "location": "Herzliya, Tel Aviv District, Israel",
-   "date": "2026-11-10",
-   "url": "https://il.linkedin.com/jobs/view/business-operations-bizops-manager-at-neuray-labs-4487801866",
-   "industry": "Software Development",
-   "summary": "About Company & Role neuRay Labs is an innovative technology company specializing in AI, sensor fusion, and advanced radar and electro-optical systems, developing next-generation solutions for sensing, detection, and tracking applications. Our goal is to revolutionize radar signal processing by leveraging AI and visual information to achieve unprecedented performance. As a BizOps Manager you will be working closely with senior management to support strategic business initiatives and day-to-day b",
-   "detail": true,
-   "found": "2026-11-11",
-   "query": "Chief of Staff health",
-   "score": 45,
-   "why": "target role: business operations; near home: Tel Aviv; outside her sectors"
   }
  ],
  "hiring": {
