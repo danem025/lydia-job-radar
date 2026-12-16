@@ -1,5 +1,22 @@
 [
  {
+  "id": "7fdf006490a9aa5e",
+  "kind": "job",
+  "source": "Tech Aviv",
+  "title": "Business Operations Manager",
+  "company": "Converge Bio",
+  "location": "Tel Aviv Area, Israel",
+  "date": "2026-03-16",
+  "url": "https://converge-bio.com/careers/business-operations-manager",
+  "industry": "Biotech/Pharma",
+  "detail": false,
+  "found": "2026-12-16",
+  "query": "techaviv",
+  "summary": "",
+  "score": 70,
+  "why": "target role: business operations; health: biotech, pharma; near home: Tel Aviv; sector ok"
+ },
+ {
   "id": "550d12d69e1ee3b8",
   "kind": "job",
   "source": "LinkedIn",
@@ -13,6 +30,39 @@
   "summary": "",
   "score": 45,
   "why": "target role: operations lead; near home: Tel Aviv; sector unknown"
+ },
+ {
+  "id": "09ed9632486cf7cd",
+  "kind": "job",
+  "source": "Tech Aviv",
+  "title": "Internal Operations Lead",
+  "company": "Kela Technologies",
+  "location": "Tel aviv",
+  "date": "2026-08-11",
+  "url": "https://www.comeet.com/jobs/kelatechnologies/2A.007/internal-operations-lead/4E.F6E",
+  "industry": "Defense & Space, Manufacturing",
+  "detail": false,
+  "found": "2026-12-16",
+  "query": "techaviv",
+  "summary": "",
+  "score": 45,
+  "why": "target role: operations lead; near home: Tel Aviv; sector unknown"
+ },
+ {
+  "id": "ebe61bd7356a3736",
+  "kind": "job",
+  "source": "Drushim",
+  "title": "סמנכ\"ל/ית תפעול לחברה בעולם הרכב",
+  "company": "- חסוי -",
+  "location": "תל אביב",
+  "date": "2026-12-16",
+  "url": "https://www.drushim.co.il/job/39419075/",
+  "summary": "חברה ותיקה בעולם הרכב- השכרה/מכירה/ליסינג הממוקמת באזור גלילות דרוש/ה סמנכ\"ל/ת תפעול. אחריות ניהולית ואסטרטגית כוללת על כלל מערכי התפעול בחברה, לרבות מערך ההפצה והשינוע, תפעול הליסינג, הכנת רכבים, מסירות רכבים ללקוחות, ניהול מלאי תפעולי ותהליכי עבודה חוצי ארגון. הובלת המערך התפעולי למצוינות, שיפור ביצועים, התייעלות, צמצום עלויות ושיפור רמת השירות, תוך עמידה ביעדים עסקיים, תקציביים ותפעוליים. תחומי אחריות מרכזיים: ניהול כולל של מערך התפעול • אחריות כוללת על כלל פעילות התפעול בחברה, לרבות השכרה, ל",
+  "detail": true,
+  "found": "2026-12-16",
+  "query": "סמנכ\"ל תפעול",
+  "score": 35,
+  "why": "target role: מנכ\"ל; outside her sectors"
  },
  {
   "id": "f20d40697fad78c7",
@@ -3386,19 +3436,6 @@
   "why": "target role: business development manager; near home: Tel Aviv; outside her sectors"
  },
  {
-  "id": "ef37cc3362c2d442",
-  "kind": "news",
-  "source": "Business Wire",
-  "title": "TytoCare Launches AI Care Enablement Platform and Unveils Tyto Health Hub™ to Manage High-Risk, High-Cost Patients at Home - Business Wire",
-  "date": "2026-11-12",
-  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOX0VZYmxTVEtiN2FCMkh0UERYVVNSLWQzQ0g5ejNscVdOdzZ4OUhXRjFKOF8wVGYweGlHbDU0cU94UlVEMllnV2EzWWhGekZvVU1zdGY0LV9Zdm5VTUVlS0FNcGotWVhPNjBLc3ZPTHg5S05BRWNFZl9LRkVrSVVvUnUtMGRuQUlPVUM4NkpsZ1RMNUxZb2dIUXRDQ3hRUVlNVGg1M2N1aE1IUy1jTjVqbWRoVnlUVUppT1NXX3VIemlqWWJZVXJiU1puaThzLTM2WllsTlZvbkxiN0hXTDlYX2RhdlNCcW14Ri1OYUl6akpRVkRMUjM4bEUzNU9zNGlMa0lVNjd2N2k?oc=5",
-  "summary": "TytoCare Launches AI Care Enablement Platform and Unveils Tyto Health Hub™ to Manage High-Risk, High-Cost Patients at Home Business Wire",
-  "found": "2026-11-12",
-  "query": "\"Navina\" OR \"Diagnostic Robotics\" OR \"Healthy.io\" OR \"TytoCare\" OR \"Biobeat\" OR \"Theranica\"",
-  "score": 60,
-  "why": "health: health, patient; on her map: TytoCare; signal: launches"
- },
- {
   "id": "fea4ca71d07bc694",
   "kind": "job",
   "source": "LinkedIn",
@@ -3414,19 +3451,6 @@
   "query": "Strategy Director medical device",
   "score": 45,
   "why": "target role: business development manager; near home: Kfar Saba; outside her sectors"
- },
- {
-  "id": "9d5a94ac0f13f5db",
-  "kind": "news",
-  "source": "CTech",
-  "title": "Elligint Health acquires Israeli startup Laguna in deal estimated to be worth tens of millions of dollars - CTech",
-  "date": "2026-11-12",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hTlhTbEtGejRQN2E3LW40U3ZzT2VoQkUtS0FNQ1o1RWFGcVo5bmpUZ3Rmd3oyOXg0dlpRdzdick80eVpHN2lINTIyZ1ZQYXhRcjJXQldrR2Z2RERiNl9ydXVNanU5Rm5VWUE?oc=5",
-  "summary": "Elligint Health acquires Israeli startup Laguna in deal estimated to be worth tens of millions of dollars CTech",
-  "found": "2026-11-12",
-  "query": "Israeli digital health startup funding",
-  "score": 40,
-  "why": "health: health; signal: acquires"
  },
  {
   "id": "4e8d956860f29962",
