@@ -4,16 +4,9 @@
    "LinkedIn",
    "Greenhouse"
   ],
-  "open_total": 2,
+  "open_total": 1,
   "jobs": [],
   "others": [
-   {
-    "title": "CISO",
-    "url": "https://il.linkedin.com/jobs/view/ciso-at-quanthealth-4492471453",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "date": "2026-11-19",
-    "source": "LinkedIn"
-   },
    {
     "title": "CISO",
     "url": "https://job-boards.eu.greenhouse.io/quanthealth/jobs/5042516101",
@@ -51,54 +44,22 @@
   "others": [],
   "updated": "2026-12-16"
  },
- "c:Theranica": {
+ "c:PulseNmore": {
   "checked": [
-   "Workable"
+   "LinkedIn"
   ],
   "open_total": 0,
   "jobs": [],
   "others": [],
   "updated": "2026-12-16"
  },
- "c:PulseNmore": {
-  "checked": [
-   "LinkedIn"
-  ],
-  "open_total": 2,
-  "jobs": [],
-  "others": [
-   {
-    "title": "FP&A",
-    "url": "https://il.linkedin.com/jobs/view/fp-a-at-pulsenmore-4487238804",
-    "location": "Ramat Gan, Tel Aviv District, Israel",
-    "date": "2026-11-30",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "נציג/ת מכירות ( טלפוניות ופרונטליות) וליווי לקוחות",
-    "url": "https://il.linkedin.com/jobs/view/%D7%A0%D7%A6%D7%99%D7%92-%D7%AA-%D7%9E%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%98%D7%9C%D7%A4%D7%95%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%A4%D7%A8%D7%95%D7%A0%D7%98%D7%9C%D7%99%D7%95%D7%AA-%D7%95%D7%9C%D7%99%D7%95%D7%95%D7%99-%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA-at-pulsenmore-4502637391",
-    "location": "Ramat Gan, Tel Aviv District, Israel",
-    "date": "2026-12-15",
-    "source": "LinkedIn"
-   }
-  ],
-  "updated": "2026-12-16"
- },
  "c:X-trodes": {
   "checked": [
    "LinkedIn"
   ],
-  "open_total": 1,
+  "open_total": 0,
   "jobs": [],
-  "others": [
-   {
-    "title": "Clinical Application Specialist",
-    "url": "https://il.linkedin.com/jobs/view/clinical-application-specialist-at-x-trodes-4492339796",
-    "location": "Herzliya, Tel Aviv District, Israel",
-    "date": "2026-11-22",
-    "source": "LinkedIn"
-   }
-  ],
+  "others": [],
   "updated": "2026-12-16"
  },
  "c:IMMA Health": {
@@ -204,80 +165,9 @@
   "checked": [
    "LinkedIn"
   ],
-  "open_total": 10,
+  "open_total": 0,
   "jobs": [],
-  "others": [
-   {
-    "title": "Cyber Methodologist – Information Security & Cyber 14296",
-    "url": "https://il.linkedin.com/jobs/view/cyber-methodologist-%E2%80%93-information-security-cyber-14296-at-meuhedet-health-services-%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA-4498976236",
-    "location": "Rishon LeZion, Center District, Israel",
-    "date": "2026-12-06",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "אח.ות למרפאת בת ים יוספטל 14185",
-    "url": "https://il.linkedin.com/jobs/view/%D7%90%D7%97-%D7%95%D7%AA-%D7%9C%D7%9E%D7%A8%D7%A4%D7%90%D7%AA-%D7%91%D7%AA-%D7%99%D7%9D-%D7%99%D7%95%D7%A1%D7%A4%D7%98%D7%9C-14185-at-meuhedet-health-services-%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA-4495283088",
-    "location": "Bat Yam, Tel Aviv District, Israel",
-    "date": "2026-11-26",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "מנהל.ת במרפאת ערד 14147",
-    "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%91%D7%9E%D7%A8%D7%A4%D7%90%D7%AA-%D7%A2%D7%A8%D7%93-14147-at-meuhedet-health-services-%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA-4496070431",
-    "location": "Arad, South District, Israel",
-    "date": "2026-11-29",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "מזיני.ות תוכן - למחלקת דיגיטל 13457",
-    "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%96%D7%99%D7%A0%D7%99-%D7%95%D7%AA-%D7%AA%D7%95%D7%9B%D7%9F-%D7%9C%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C-13457-at-meuhedet-health-services-%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA-4497608766",
-    "location": "Rishon LeZion, Center District, Israel",
-    "date": "2026-12-02",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "קלינאי.ת תקשורת במרפאת כרמיאל 13537",
-    "url": "https://il.linkedin.com/jobs/view/%D7%A7%D7%9C%D7%99%D7%A0%D7%90%D7%99-%D7%AA-%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA-%D7%91%D7%9E%D7%A8%D7%A4%D7%90%D7%AA-%D7%9B%D7%A8%D7%9E%D7%99%D7%90%D7%9C-13537-at-meuhedet-health-services-%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA-4495513015",
-    "location": "Karmiel, North District, Israel",
-    "date": "2026-11-26",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "מרפא.ה בעיסוק למכון בחדרה 14168",
-    "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A8%D7%A4%D7%90-%D7%94-%D7%91%D7%A2%D7%99%D7%A1%D7%95%D7%A7-%D7%9C%D7%9E%D7%9B%D7%95%D7%9F-%D7%91%D7%97%D7%93%D7%A8%D7%94-14168-at-meuhedet-health-services-%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA-4496732124",
-    "location": "Hadera, Haifa District, Israel",
-    "date": "2026-12-01",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "מנהל.ת מרפאת ברה.ן מכבים מודיעין 12922",
-    "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%9E%D7%A8%D7%A4%D7%90%D7%AA-%D7%91%D7%A8%D7%94-%D7%9F-%D7%9E%D7%9B%D7%91%D7%99%D7%9D-%D7%9E%D7%95%D7%93%D7%99%D7%A2%D7%99%D7%9F-12922-at-meuhedet-health-services-%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA-4499253373",
-    "location": "Modiin-Maccabim-Reut, Center District, Israel",
-    "date": "2026-12-07",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "מנהל.ת סיעוד עם כפיפים לאלעד נחלת יצחק 13772",
-    "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%A1%D7%99%D7%A2%D7%95%D7%93-%D7%A2%D7%9D-%D7%9B%D7%A4%D7%99%D7%A4%D7%99%D7%9D-%D7%9C%D7%90%D7%9C%D7%A2%D7%93-%D7%A0%D7%97%D7%9C%D7%AA-%D7%99%D7%A6%D7%97%D7%A7-13772-at-meuhedet-health-services-%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA-4499242782",
-    "location": "Elad, Center District, Israel",
-    "date": "2026-12-07",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "מנהל.ת סיעוד מרחבי.ת - מרחב השרון 13823",
-    "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%A1%D7%99%D7%A2%D7%95%D7%93-%D7%9E%D7%A8%D7%97%D7%91%D7%99-%D7%AA-%D7%9E%D7%A8%D7%97%D7%91-%D7%94%D7%A9%D7%A8%D7%95%D7%9F-13823-at-meuhedet-health-services-%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA-4498974206",
-    "location": "Netanya, Center District, Israel",
-    "date": "2026-12-07",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "מזכיר.ת מנהל תפעול מחוזי - מחוז מרכז 13656",
-    "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%96%D7%9B%D7%99%D7%A8-%D7%AA-%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA%D7%A4%D7%A2%D7%95%D7%9C-%D7%9E%D7%97%D7%95%D7%96%D7%99-%D7%9E%D7%97%D7%95%D7%96-%D7%9E%D7%A8%D7%9B%D7%96-13656-at-meuhedet-health-services-%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA-4495266626",
-    "location": "Rosh HaAyin, Center District, Israel",
-    "date": "2026-11-26",
-    "source": "LinkedIn"
-   }
-  ],
+  "others": [],
   "updated": "2026-12-16"
  },
  "c:HIU - Health Initiatives Unit": {
@@ -329,9 +219,23 @@
   "checked": [
    "LinkedIn"
   ],
-  "open_total": 4,
+  "open_total": 6,
   "jobs": [],
   "others": [
+   {
+    "title": "מנהל/ת מרכז חדשנות מוסדי לסורוקה מרכז רפואי אוניברסיטאי (50138)",
+    "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%9E%D7%A8%D7%9B%D7%96-%D7%97%D7%93%D7%A9%D7%A0%D7%95%D7%AA-%D7%9E%D7%95%D7%A1%D7%93%D7%99-%D7%9C%D7%A1%D7%95%D7%A8%D7%95%D7%A7%D7%94-%D7%9E%D7%A8%D7%9B%D7%96-%D7%A8%D7%A4%D7%95%D7%90%D7%99-%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%90%D7%99-50138-at-clalit-health-services-4502112789",
+    "location": "Be'er Sheva, South District, Israel",
+    "date": "2026-12-16",
+    "source": "LinkedIn"
+   },
+   {
+    "title": "מנהל/ת מחלקת יישומי מידע וארגון להנהלה הראשית (50587)",
+    "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%99%D7%99%D7%A9%D7%95%D7%9E%D7%99-%D7%9E%D7%99%D7%93%D7%A2-%D7%95%D7%90%D7%A8%D7%92%D7%95%D7%9F-%D7%9C%D7%94%D7%A0%D7%94%D7%9C%D7%94-%D7%94%D7%A8%D7%90%D7%A9%D7%99%D7%AA-50587-at-clalit-health-services-4502102085",
+    "location": "Bnei Brak, Tel Aviv District, Israel",
+    "date": "2026-12-16",
+    "source": "LinkedIn"
+   },
    {
     "title": "עובד/ת מנהל לגיוס משאבים ומסחר במרכז הרפואי העמק (50433)",
     "url": "https://il.linkedin.com/jobs/view/%D7%A2%D7%95%D7%91%D7%93-%D7%AA-%D7%9E%D7%A0%D7%94%D7%9C-%D7%9C%D7%92%D7%99%D7%95%D7%A1-%D7%9E%D7%A9%D7%90%D7%91%D7%99%D7%9D-%D7%95%D7%9E%D7%A1%D7%97%D7%A8-%D7%91%D7%9E%D7%A8%D7%9B%D7%96-%D7%94%D7%A8%D7%A4%D7%95%D7%90%D7%99-%D7%94%D7%A2%D7%9E%D7%A7-50433-at-clalit-health-services-4494799620",
@@ -650,17 +554,9 @@
   "checked": [
    "LinkedIn"
   ],
-  "open_total": 1,
+  "open_total": 0,
   "jobs": [],
-  "others": [
-   {
-    "title": "Marketing and Digital Coordinator",
-    "url": "https://il.linkedin.com/jobs/view/marketing-and-digital-coordinator-at-herzliya-medical-center-%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94-%D7%9E%D7%93%D7%99%D7%A7%D7%9C-%D7%A1%D7%A0%D7%98%D7%A8-4499902101",
-    "location": "Herzliya, Tel Aviv District, Israel",
-    "date": "2026-12-13",
-    "source": "LinkedIn"
-   }
-  ],
+  "others": [],
   "updated": "2026-12-16"
  },
  "c:The Institute of Innovation & Medicine of the Future": {
@@ -2620,9 +2516,17 @@
   "checked": [
    "LinkedIn"
   ],
-  "open_total": 0,
+  "open_total": 1,
   "jobs": [],
-  "others": [],
+  "others": [
+   {
+    "title": "Embedded SW & HW Team Leader",
+    "url": "https://il.linkedin.com/jobs/view/embedded-sw-hw-team-leader-at-humantouch-surgical-4495498635",
+    "location": "Netanya, Center District, Israel",
+    "date": "2026-12-03",
+    "source": "LinkedIn"
+   }
+  ],
   "updated": "2026-12-16"
  },
  "c:LapSpace Medical": {
@@ -2638,18 +2542,76 @@
   "checked": [
    "LinkedIn"
   ],
-  "open_total": 0,
+  "open_total": 3,
   "jobs": [],
-  "others": [],
+  "others": [
+   {
+    "title": "Assistant Controller",
+    "url": "https://il.linkedin.com/jobs/view/assistant-controller-at-nanox-vision-4481566543",
+    "location": "Petah Tikva, Center District, Israel",
+    "date": "2026-10-20",
+    "source": "LinkedIn"
+   },
+   {
+    "title": "IT Administrator",
+    "url": "https://il.linkedin.com/jobs/view/it-administrator-at-nanox-vision-4500442599",
+    "location": "Petah Tikva, Center District, Israel",
+    "date": "2026-12-09",
+    "source": "LinkedIn"
+   },
+   {
+    "title": "DevOps Engineer",
+    "url": "https://il.linkedin.com/jobs/view/devops-engineer-at-nanox-vision-4470995085",
+    "location": "Petah Tikva, Center District, Israel",
+    "date": "2026-09-23",
+    "source": "LinkedIn"
+   }
+  ],
   "updated": "2026-12-16"
  },
  "c:Pi-Cardia": {
   "checked": [
    "LinkedIn"
   ],
-  "open_total": 0,
+  "open_total": 5,
   "jobs": [],
-  "others": [],
+  "others": [
+   {
+    "title": "Maintenance Associate",
+    "url": "https://il.linkedin.com/jobs/view/maintenance-associate-at-pi-cardia-4496271616",
+    "location": "Rehovot, Center District, Israel",
+    "date": "2026-12-01",
+    "source": "LinkedIn"
+   },
+   {
+    "title": "Manufacturing Technician",
+    "url": "https://il.linkedin.com/jobs/view/manufacturing-technician-at-pi-cardia-4491827179",
+    "location": "Rehovot, Center District, Israel",
+    "date": "2026-11-18",
+    "source": "LinkedIn"
+   },
+   {
+    "title": "QC Technician",
+    "url": "https://il.linkedin.com/jobs/view/qc-technician-at-pi-cardia-4446739613",
+    "location": "Rehovot, Center District, Israel",
+    "date": "2026-11-27",
+    "source": "LinkedIn"
+   },
+   {
+    "title": "Process Quality Engineer",
+    "url": "https://il.linkedin.com/jobs/view/process-quality-engineer-at-pi-cardia-4496912543",
+    "location": "Rehovot, Center District, Israel",
+    "date": "2026-12-02",
+    "source": "LinkedIn"
+   },
+   {
+    "title": "Manufacturing Manager",
+    "url": "https://il.linkedin.com/jobs/view/manufacturing-manager-at-pi-cardia-4498691397",
+    "location": "Rehovot, Center District, Israel",
+    "date": "2026-12-08",
+    "source": "LinkedIn"
+   }
+  ],
   "updated": "2026-12-16"
  },
  "c:Momentis Surgical™": {
@@ -3071,17 +3033,9 @@
   "checked": [
    "LinkedIn"
   ],
-  "open_total": 1,
+  "open_total": 0,
   "jobs": [],
-  "others": [
-   {
-    "title": "Medical Device Sales Representative",
-    "url": "https://il.linkedin.com/jobs/view/medical-device-sales-representative-at-trupharm-ltd-4497604554",
-    "location": "Hod HaSharon, Center District, Israel",
-    "date": "2026-12-02",
-    "source": "LinkedIn"
-   }
-  ],
+  "others": [],
   "updated": "2026-12-16"
  },
  "c:Orimed GTD": {
@@ -4121,13 +4075,6 @@
     "source": "LinkedIn"
    },
    {
-    "title": "Director Corporate Development",
-    "url": "https://il.linkedin.com/jobs/view/director-corporate-development-at-teva-pharmaceuticals-4455730277",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "date": "2026-12-03",
-    "source": "LinkedIn"
-   },
-   {
     "title": "Site Security Officer, TLV & Natanya",
     "url": "https://il.linkedin.com/jobs/view/site-security-officer-tlv-natanya-at-teva-pharmaceuticals-4499899478",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
@@ -4167,6 +4114,13 @@
     "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A4%D7%A2%D7%99%D7%9C-%D7%94%D7%9B%D7%A0%D7%95%D7%AA-%D7%A1%D7%98%D7%A8%D7%99%D7%9C%D7%99-at-teva-pharmaceuticals-4490359473",
     "location": "Kfar Saba, Center District, Israel",
     "date": "2026-11-12",
+    "source": "LinkedIn"
+   },
+   {
+    "title": "Senior Director, Site Opex Lead",
+    "url": "https://il.linkedin.com/jobs/view/senior-director-site-opex-lead-at-teva-pharmaceuticals-4480970830",
+    "location": "Kfar Saba, Center District, Israel",
+    "date": "2026-12-03",
     "source": "LinkedIn"
    },
    {
@@ -4628,62 +4582,18 @@
   "checked": [
    "LinkedIn"
   ],
-  "open_total": 4,
+  "open_total": 0,
   "jobs": [],
-  "others": [
-   {
-    "title": "Research And Development Engineer",
-    "url": "https://il.linkedin.com/jobs/view/research-and-development-engineer-at-olympus-bioprotect-4458843358",
-    "location": "Netanya, Center District, Israel",
-    "date": "2026-11-25",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "Senior Device Quality Assurance Engineer",
-    "url": "https://il.linkedin.com/jobs/view/senior-device-quality-assurance-engineer-at-olympus-bioprotect-4465533754",
-    "location": "Netanya, Center District, Israel",
-    "date": "2026-12-13",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "Production Planner",
-    "url": "https://il.linkedin.com/jobs/view/production-planner-at-olympus-bioprotect-4458843407",
-    "location": "Netanya, Center District, Israel",
-    "date": "2026-11-25",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "Production Manager",
-    "url": "https://il.linkedin.com/jobs/view/production-manager-at-olympus-bioprotect-4490882812",
-    "location": "Netanya, Center District, Israel",
-    "date": "2026-11-18",
-    "source": "LinkedIn"
-   }
-  ],
+  "others": [],
   "updated": "2026-12-16"
  },
  "c:Compugen": {
   "checked": [
    "LinkedIn"
   ],
-  "open_total": 2,
+  "open_total": 0,
   "jobs": [],
-  "others": [
-   {
-    "title": "Computational Biologist",
-    "url": "https://il.linkedin.com/jobs/view/computational-biologist-at-compugen-4489772688",
-    "location": "Holon, Tel Aviv District, Israel",
-    "date": "2026-11-16",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "Senior Scientist,Antibody Engineering & Discovery",
-    "url": "https://il.linkedin.com/jobs/view/senior-scientist-antibody-engineering-discovery-at-compugen-4489780310",
-    "location": "Holon, Tel Aviv District, Israel",
-    "date": "2026-11-16",
-    "source": "LinkedIn"
-   }
-  ],
+  "others": [],
   "updated": "2026-12-16"
  },
  "c:Isotopia Molecular Imaging ltd": {
@@ -4717,35 +4627,63 @@
   "checked": [
    "LinkedIn"
   ],
-  "open_total": 4,
+  "open_total": 8,
   "jobs": [],
   "others": [
    {
-    "title": "Enterprise Resources Planning Developer",
-    "url": "https://il.linkedin.com/jobs/view/enterprise-resources-planning-developer-at-neopharm-group-4498110898",
-    "location": "Emek Hefer Regional Council, Center District, Israel",
-    "date": "2026-12-03",
+    "title": "Accounts Receivable Accountant",
+    "url": "https://il.linkedin.com/jobs/view/accounts-receivable-accountant-at-neopharm-group-4503088483",
+    "location": "Petah Tikva, Center District, Israel",
+    "date": "2026-12-16",
+    "source": "LinkedIn"
+   },
+   {
+    "title": "Junior Brand Manager",
+    "url": "https://il.linkedin.com/jobs/view/junior-brand-manager-at-neopharm-group-4503083791",
+    "location": "Petah Tikva, Center District, Israel",
+    "date": "2026-12-16",
     "source": "LinkedIn"
    },
    {
     "title": "Import Coordinator",
-    "url": "https://il.linkedin.com/jobs/view/import-coordinator-at-neopharm-group-4498117784",
+    "url": "https://il.linkedin.com/jobs/view/import-coordinator-at-neopharm-group-4503079858",
     "location": "Petah Tikva, Center District, Israel",
-    "date": "2026-12-03",
+    "date": "2026-12-16",
     "source": "LinkedIn"
    },
    {
     "title": "Trade Marketing Coordinator",
-    "url": "https://il.linkedin.com/jobs/view/trade-marketing-coordinator-at-neopharm-group-4498132190",
+    "url": "https://il.linkedin.com/jobs/view/trade-marketing-coordinator-at-neopharm-group-4503079869",
     "location": "Petah Tikva, Center District, Israel",
-    "date": "2026-12-03",
+    "date": "2026-12-16",
     "source": "LinkedIn"
    },
    {
-    "title": "Regional Nurse",
-    "url": "https://il.linkedin.com/jobs/view/regional-nurse-at-neopharm-group-4498126513",
-    "location": "South District, Israel",
-    "date": "2026-12-03",
+    "title": "Application Specialist",
+    "url": "https://il.linkedin.com/jobs/view/application-specialist-at-neopharm-group-4503094391",
+    "location": "Center District, Israel",
+    "date": "2026-12-16",
+    "source": "LinkedIn"
+   },
+   {
+    "title": "Plant Human Resources Manager",
+    "url": "https://il.linkedin.com/jobs/view/plant-human-resources-manager-at-neopharm-group-4503089654",
+    "location": "North District, Israel",
+    "date": "2026-12-16",
+    "source": "LinkedIn"
+   },
+   {
+    "title": "Recruitment Coordinator",
+    "url": "https://il.linkedin.com/jobs/view/recruitment-coordinator-at-neopharm-group-4503201162",
+    "location": "Petah Tikva, Center District, Israel",
+    "date": "2026-12-16",
+    "source": "LinkedIn"
+   },
+   {
+    "title": "Medical Representative",
+    "url": "https://il.linkedin.com/jobs/view/medical-representative-at-neopharm-group-4503086688",
+    "location": "Center District, Israel",
+    "date": "2026-12-16",
     "source": "LinkedIn"
    }
   ],
@@ -5607,52 +5545,9 @@
   "checked": [
    "LinkedIn"
   ],
-  "open_total": 6,
+  "open_total": 0,
   "jobs": [],
-  "others": [
-   {
-    "title": "Senior Software  Engineer -Platform Team",
-    "url": "https://il.linkedin.com/jobs/view/senior-software-engineer-platform-team-at-viz-ai-4437383686",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "date": "2026-12-06",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "Senior Backend Engineer - Edge Services",
-    "url": "https://il.linkedin.com/jobs/view/senior-backend-engineer-edge-services-at-viz-ai-4463889539",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "date": "2026-12-04",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "Senior Manager, Clinical AI",
-    "url": "https://il.linkedin.com/jobs/view/senior-manager-clinical-ai-at-viz-ai-4494342268",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "date": "2026-12-15",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "Bookkeeper & Payroll Controller",
-    "url": "https://il.linkedin.com/jobs/view/bookkeeper-payroll-controller-at-viz-ai-4497345842",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "date": "2026-12-03",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "Bookkeeper & Payroll Controller",
-    "url": "https://il.linkedin.com/jobs/view/bookkeeper-payroll-controller-at-viz-ai-4497356354",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "date": "2026-12-03",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "Senior System Engineer",
-    "url": "https://il.linkedin.com/jobs/view/senior-system-engineer-at-viz-ai-4474636462",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "date": "2026-12-09",
-    "source": "LinkedIn"
-   }
-  ],
+  "others": [],
   "updated": "2026-12-16"
  },
  "c:Life-Medic": {
@@ -5770,6 +5665,121 @@
   "open_total": 0,
   "jobs": [],
   "others": [],
+  "updated": "2026-12-16"
+ },
+ "c:ProPhet": {
+  "checked": [
+   "Greenhouse"
+  ],
+  "open_total": 17,
+  "jobs": [],
+  "others": [
+   {
+    "title": "Associate Intern",
+    "url": "https://job-boards.greenhouse.io/prophet/jobs/4745104005",
+    "location": "Berlin, Munich, Zurich",
+    "date": "2026-10-28",
+    "source": "Greenhouse"
+   },
+   {
+    "title": "Associate Media Director ",
+    "url": "https://job-boards.greenhouse.io/prophet/jobs/4746676005",
+    "location": "Atlanta, Georgia, United States, Austin, Texas, United States, Chicago, Illinois, United States, San Francisco, California, United States",
+    "date": "2026-12-11",
+    "source": "Greenhouse"
+   },
+   {
+    "title": "Business Development Senior Associate",
+    "url": "https://job-boards.greenhouse.io/prophet/jobs/4684975005",
+    "location": "New York, New York, United States, Richmond, Virginia, United States",
+    "date": "2026-04-14",
+    "source": "Greenhouse"
+   },
+   {
+    "title": "Design Intern",
+    "url": "https://job-boards.greenhouse.io/prophet/jobs/4297897005",
+    "location": "London",
+    "date": "2026-05-05",
+    "source": "Greenhouse"
+   },
+   {
+    "title": "Director, Social Media",
+    "url": "https://job-boards.greenhouse.io/prophet/jobs/4759590005",
+    "location": "Atlanta, Austin, Chicago",
+    "date": "2026-12-01",
+    "source": "Greenhouse"
+   },
+   {
+    "title": "Insights Associate",
+    "url": "https://job-boards.greenhouse.io/prophet/jobs/4661259005",
+    "location": "Austin",
+    "date": "2026-05-11",
+    "source": "Greenhouse"
+   },
+   {
+    "title": "Media Planner",
+    "url": "https://job-boards.greenhouse.io/prophet/jobs/4764264005",
+    "location": "Atlanta, Austin, Chicago, San Francisco",
+    "date": "2026-12-14",
+    "source": "Greenhouse"
+   },
+   {
+    "title": "Media Talent Network - All Levels",
+    "url": "https://job-boards.greenhouse.io/prophet/jobs/4730346005",
+    "location": "Atlanta, Austin, Chicago",
+    "date": "2026-09-02",
+    "source": "Greenhouse"
+   },
+   {
+    "title": "Paid Search Specialist",
+    "url": "https://job-boards.greenhouse.io/prophet/jobs/4756908005",
+    "location": "Atlanta, Austin, Chicago, San Francisco, New York City",
+    "date": "2026-11-19",
+    "source": "Greenhouse"
+   },
+   {
+    "title": "Production Designer",
+    "url": "https://job-boards.greenhouse.io/prophet/jobs/4763143005",
+    "location": "Chicago, Illinois, United States, New York, New York, United States",
+    "date": "2026-12-11",
+    "source": "Greenhouse"
+   },
+   {
+    "title": "Resource Coordinator",
+    "url": "https://job-boards.greenhouse.io/prophet/jobs/4693374005",
+    "location": "Austin, TX",
+    "date": "2026-05-07",
+    "source": "Greenhouse"
+   },
+   {
+    "title": "Senior Designer",
+    "url": "https://job-boards.greenhouse.io/prophet/jobs/4524469005",
+    "location": "London",
+    "date": "2026-04-02",
+    "source": "Greenhouse"
+   },
+   {
+    "title": "Senior Engagement Manager",
+    "url": "https://job-boards.greenhouse.io/prophet/jobs/4086801005",
+    "location": "Berlin, Munich",
+    "date": "2026-10-19",
+    "source": "Greenhouse"
+   },
+   {
+    "title": "Senior Media Director",
+    "url": "https://job-boards.greenhouse.io/prophet/jobs/4748006005",
+    "location": "Atlanta, Georgia, United States, Austin, Texas, United States, Chicago, Illinois, United States, San Francisco, California, United States",
+    "date": "2026-10-27",
+    "source": "Greenhouse"
+   },
+   {
+    "title": "Senior Product Manager — AI Foundry Team",
+    "url": "https://job-boards.greenhouse.io/prophet/jobs/4700579005",
+    "location": "New York",
+    "date": "2026-05-28",
+    "source": "Greenhouse"
+   }
+  ],
   "updated": "2026-12-16"
  },
  "c:Advanced Biotherapy Center (ABC), Sheba Tel HaShomer City of Health": {
@@ -6038,7 +6048,7 @@
    "LinkedIn",
    "Lever"
   ],
-  "open_total": 130,
+  "open_total": 122,
   "jobs": [
    {
     "title": "Senior Client Partner - ChatGPT Ads by Aleph",
@@ -6049,20 +6059,6 @@
    }
   ],
   "others": [
-   {
-    "title": "🎧 Senior Client Partner - Spotify Advertising",
-    "url": "https://jobs.lever.co/aleph/1c93c4b7-dbab-4c0a-9012-dc71a43477f5",
-    "location": "Singapore",
-    "date": "2026-10-07",
-    "source": "Lever"
-   },
-   {
-    "title": "Account Manager - Microsoft Ads",
-    "url": "https://jobs.lever.co/aleph/88ab16c4-c831-439d-a198-14095e84ae69",
-    "location": "Warsaw, Poland",
-    "date": "2026-09-29",
-    "source": "Lever"
-   },
    {
     "title": "Andean Head of Sales - ChatGPT Ads by Aleph",
     "url": "https://jobs.lever.co/aleph/71cc7fe4-bb6c-4797-bd1b-14474d706a31",
@@ -6152,6 +6148,20 @@
     "url": "https://jobs.lever.co/aleph/4707a06c-d24a-4495-bdd5-6080c8627410",
     "location": "Kyiv, Ukraine",
     "date": "2026-11-13",
+    "source": "Lever"
+   },
+   {
+    "title": "Client Partner - Aleph Connect",
+    "url": "https://jobs.lever.co/aleph/3da34b88-09bc-47b4-88c6-8c2d4381cdfb",
+    "location": "Bogotá, Colombia",
+    "date": "2026-10-20",
+    "source": "Lever"
+   },
+   {
+    "title": "Client Partner - ChatGPT Ads by Aleph",
+    "url": "https://jobs.lever.co/aleph/0acdf5d8-55f1-47ab-b62e-56cd8b977a47",
+    "location": "Dubai, UAE",
+    "date": "2026-11-15",
     "source": "Lever"
    }
   ],
@@ -7430,7 +7440,7 @@
   "checked": [
    "LinkedIn"
   ],
-  "open_total": 13,
+  "open_total": 10,
   "jobs": [],
   "others": [
    {
@@ -7501,27 +7511,6 @@
     "url": "https://il.linkedin.com/jobs/view/team8-stealth-cyber-startup-operations-employee-experience-manager-at-team8-4495615335",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "date": "2026-11-29",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "Charm Security-Senior Full Stack Software Engineer",
-    "url": "https://il.linkedin.com/jobs/view/charm-security-senior-full-stack-software-engineer-at-team8-4480787866",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "date": "2026-10-21",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "Espresso Clinical - Senior Full Stack Developer",
-    "url": "https://il.linkedin.com/jobs/view/espresso-clinical-senior-full-stack-developer-at-team8-4479905863",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "date": "2026-09-23",
-    "source": "LinkedIn"
-   },
-   {
-    "title": "Bluespine-AI Engineer",
-    "url": "https://il.linkedin.com/jobs/view/bluespine-ai-engineer-at-team8-4480775817",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "date": "2026-10-21",
     "source": "LinkedIn"
    }
   ],
