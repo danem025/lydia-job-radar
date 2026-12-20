@@ -1,52 +1,59 @@
 mode: jobs sources: ['linkedin_jobs', 'drushim_jobs', 'secret_tlv_jobs', 'techaviv_jobs', 'ats_boards']
 ats_boards: 0 items in 0s
-secret_tlv_jobs: 50 items in 3s
+secret_tlv_jobs: 50 items in 2s
+linkedin Chief of Staff medical device 1 429
 linkedin Chief of Staff insurtech 0 429
-linkedin Chief of Staff life sciences 1 429
-techaviv 52 500 {"version":{"client":{"git":"f4be28ec50231a323fdbb8440011e4d1379f7652","date":"2026-12-19T01:23:57.937Z"},"server":{"git":"f4be28ec50231a323fdbb8440011e4d1379f7652","date":"2026-12-19T01:23:57.937Z"}},"jobs":[],"errors":[{"status":500,"code":"BOARDS_JOBS_ERROR","message":"POST https://be.api.prod.co
-techaviv: read 5200 jobs, kept 1099 in Israel
-techaviv_jobs: 1099 items in 71s
-linkedin COO health 0 429
+linkedin Chief of Staff life sciences 0 429
+linkedin Chief of Staff digital health 1 429
 linkedin COO biotech 0 429
-linkedin COO pharma 0 429
-linkedin COO life sciences 1 429
-linkedin Chief Operating Officer biotech 0 429
+linkedin COO insurtech 1 429
+linkedin COO pharma 1 429
+techaviv: read 6064 jobs, kept 1341 in Israel
+techaviv_jobs: 1341 items in 139s
+linkedin Chief Operating Officer health 0 429
+linkedin Chief Operating Officer medical device 1 429
+linkedin Chief Operating Officer biotech 1 429
 linkedin Chief Operating Officer insurtech 1 429
-linkedin Chief Operating Officer pharma 1 429
+linkedin Chief Operating Officer digital health 0 429
 linkedin VP Operations medical device 0 429
+linkedin VP Operations insurtech 0 429
+linkedin VP Operations pharma 0 429
 linkedin VP Operations digital health 0 429
-linkedin Head of Operations medical device 0 429
-linkedin Head of Operations insurtech 1 429
-linkedin Head of Operations life sciences 0 429
-linkedin Head of Strategy health 0 429
-drushim_jobs: 2006 items in 370s
-linkedin Head of Strategy insurtech 0 429
-linkedin Head of Strategy life sciences 0 429
-linkedin VP Strategy health 1 429
-linkedin VP Strategy biotech 0 429
-linkedin VP Strategy digital health 0 429
-linkedin Strategy Director health 1 429
-linkedin Strategy Director digital health 1 429
-linkedin Business Operations medical device 0 429
+linkedin Head of Operations health 1 429
+linkedin Head of Operations biotech 0 429
+linkedin Head of Operations pharma 0 429
+linkedin Head of Operations digital health 0 429
+drushim_jobs: 2030 items in 359s
+linkedin Strategy Director health 0 429
+linkedin Strategy Director biotech 1 429
+linkedin Strategy Director pharma 0 429
+linkedin Business Operations health 0 429
+linkedin Business Operations biotech 1 429
 linkedin Business Operations insurtech 1 429
-linkedin VP Business Development medical device 0 429
-linkedin VP Business Development insurtech 0 429
+linkedin Business Operations life sciences 0 429
 linkedin VP Business Development life sciences 0 429
+linkedin VP Business Development digital health 1 429
 linkedin Director Business Development health 1 429
-linkedin Director Business Development insurtech 0 429
+linkedin Director Business Development biotech 0 429
+linkedin Director Business Development pharma 1 429
 linkedin Director Business Development digital health 0 429
-linkedin Chief Business Officer insurtech 1 429
-linkedin Chief Business Officer pharma 1 429
+linkedin Chief Business Officer health 1 429
+linkedin Chief Business Officer medical device 1 429
+linkedin Chief Business Officer insurtech 0 429
+linkedin Chief Business Officer life sciences 0 429
+linkedin Chief Business Officer digital health 1 429
 linkedin COO 0 429
 linkedin Chief Operating Officer 1 429
-linkedin VP Operations 1 429
 linkedin Head of Operations 0 429
-linkedin Strategy Director 0 429
+linkedin Head of Strategy 1 429
 linkedin Business Operations 1 429
 linkedin VP Business Development 1 429
 linkedin Chief Business Officer 0 429
-linkedin Head of Partnerships 1 429
-linkedin Venture Partner 0 429
-linkedin_jobs: 471 items in 1468s
-details: {'detail_ok': 4, 'detail_status': {200: 4, 429: 2, 404: 3}, 'kept_candidates': 0}
-radar published: 215 items (cache holds 9000)
+linkedin General Manager 1 429
+linkedin Head of Partnerships 0 429
+linkedin Managing Director 1 429
+linkedin Venture Partner 1 429
+linkedin Entrepreneur in Residence 1 429
+linkedin_jobs: 512 items in 1319s
+details: {'detail_ok': 2, 'detail_status': {200: 2}, 'kept_candidates': 0}
+radar published: 216 items (cache holds 9000)
