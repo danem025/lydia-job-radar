@@ -1,28 +1,19 @@
 mode: jobs sources: ['linkedin_jobs', 'drushim_jobs', 'secret_tlv_jobs', 'techaviv_jobs', 'ats_boards']
 ats_boards: 0 items in 0s
-secret_tlv_jobs: 50 items in 7s
-linkedin Chief of Staff biotech 0 429
-linkedin Chief of Staff pharma 0 429
-linkedin Chief of Staff digital health 0 429
-linkedin COO pharma 0 429
-techaviv 26 500 {"version":{"client":{"git":"66ccaa83382521d8bd293e56f8416c7f402103d4","date":"2026-12-23T20:23:59.203Z"},"server":{"git":"66ccaa83382521d8bd293e56f8416c7f402103d4","date":"2026-12-23T20:23:59.203Z"}},"jobs":[],"errors":[{"status":500,"code":"BOARDS_JOBS_ERROR","message":"POST https://be.api.prod.co
-techaviv: read 2600 jobs, kept 322 in Israel
-techaviv_jobs: 322 items in 78s
+secret_tlv_jobs: 50 items in 3s
+linkedin Chief of Staff health 1 429
+linkedin COO medical device 1 429
 linkedin COO digital health 0 429
-linkedin Chief Operating Officer health 1 429
-linkedin Chief Operating Officer digital health 0 429
-linkedin VP Operations insurtech 1 429
-linkedin VP Operations life sciences 1 429
-drushim_jobs: 1347 items in 252s
-linkedin Head of Operations health 0 429
-linkedin Head of Operations biotech 0 429
-linkedin VP Strategy medical device 1 429
-linkedin VP Strategy digital health 0 429
-linkedin Strategy Director digital health 0 429
-linkedin VP Business Development insurtech 0 429
-linkedin Chief Business Officer life sciences 1 429
-linkedin Chief of Staff 0 429
-linkedin COO 1 429
-linkedin_jobs: 769 items in 1075s
-details: {'detail_ok': 8, 'detail_status': {200: 8, 429: 1}, 'kept_candidates': 0}
-radar published: 213 items (cache holds 9000)
+techaviv: read 5859 jobs, kept 1197 in Israel
+techaviv_jobs: 1197 items in 185s
+drushim_jobs: 2014 items in 354s
+linkedin Strategy Director pharma 0 429
+linkedin Business Operations medical device 0 429
+linkedin VP Business Development health 0 429
+linkedin VP Business Development biotech 0 429
+linkedin Director Business Development health 0 429
+linkedin Director Business Development life sciences 0 429
+linkedin Chief Business Officer health 0 429
+linkedin_jobs: 783 items in 1312s
+details: {'detail_ok': 3, 'detail_status': {200: 3}, 'kept_candidates': 0}
+radar published: 210 items (cache holds 9000)
