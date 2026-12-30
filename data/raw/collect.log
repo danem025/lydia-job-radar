@@ -1,25 +1,42 @@
 mode: jobs sources: ['linkedin_jobs', 'drushim_jobs', 'secret_tlv_jobs', 'techaviv_jobs', 'ats_boards']
 ats_boards: 0 items in 0s
-secret_tlv_jobs: 50 items in 3s
-linkedin Chief of Staff pharma 1 429
-linkedin Chief of Staff digital health 1 429
-linkedin COO health 1 429
-linkedin COO biotech 0 429
-linkedin COO pharma 0 429
-linkedin COO life sciences 1 429
+secret_tlv_jobs: 50 items in 0s
+linkedin Chief of Staff insurtech 0 429
+linkedin Chief of Staff digital health 0 429
+linkedin COO insurtech 0 429
+linkedin COO life sciences 0 429
 linkedin Chief Operating Officer medical device 0 429
-linkedin Chief Operating Officer insurtech 0 429
-linkedin VP Operations insurtech 0 429
-techaviv: read 5851 jobs, kept 1190 in Israel
-techaviv_jobs: 1190 items in 207s
-linkedin Head of Operations life sciences 0 429
-drushim_jobs: 2034 items in 330s
-linkedin Head of Strategy digital health 0 429
-linkedin Strategy Director insurtech 1 429
-linkedin Business Operations digital health 0 429
-linkedin Director Business Development medical device 0 429
-linkedin Chief of Staff 0 429
-linkedin Chief Business Officer 0 429
-linkedin_jobs: 748 items in 966s
-details: {'detail_ok': 5, 'detail_status': {200: 5, 404: 1}, 'kept_candidates': 0}
-radar published: 215 items (cache holds 9000)
+linkedin Chief Operating Officer insurtech 1 429
+techaviv: read 5905 jobs, kept 1220 in Israel
+techaviv_jobs: 1220 items in 219s
+linkedin VP Operations medical device 0 429
+linkedin Head of Operations medical device 0 429
+drushim_jobs: 2051 items in 361s
+linkedin Head of Operations pharma 0 429
+linkedin Head of Operations digital health 0 429
+linkedin Head of Strategy health 1 429
+linkedin Head of Strategy biotech 0 429
+linkedin Head of Strategy life sciences 0 429
+linkedin VP Strategy health 0 429
+linkedin VP Strategy insurtech 0 429
+linkedin VP Strategy life sciences 0 429
+linkedin Strategy Director health 0 429
+linkedin Strategy Director life sciences 0 429
+linkedin Business Operations health 0 429
+linkedin VP Business Development pharma 1 429
+linkedin VP Business Development digital health 0 429
+linkedin Director Business Development insurtech 0 429
+linkedin Director Business Development digital health 0 429
+linkedin Chief Business Officer biotech 0 429
+linkedin COO 1 429
+linkedin VP Operations 1 429
+linkedin Head of Strategy 0 429
+linkedin Strategy Director 0 429
+linkedin Business Operations 1 429
+linkedin Director Business Development 0 429
+linkedin Chief Business Officer 1 429
+linkedin Program Director 0 429
+linkedin Venture Partner 0 429
+linkedin_jobs: 409 items in 1381s
+details: {'detail_ok': 1, 'detail_status': {429: 2, 200: 1, 404: 1}, 'kept_candidates': 0}
+radar published: 214 items (cache holds 9000)
